@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798037993873,
+  "publishedAt": 1798039794399,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.737106296250325,
-    "ethPct": 10.49535824089735,
-    "totalMcapUsd": 1737126447712.3423,
-    "totalMcapChange24hPct": -0.8035175730385268
+    "btcPct": 53.63569381079277,
+    "ethPct": 10.495978010023292,
+    "totalMcapUsd": 1729873033595.5261,
+    "totalMcapChange24hPct": -1.6947559111972093
   },
   "gov": [
     {
@@ -168,39 +168,141 @@
   ],
   "cryptoNews": [
     {
-      "title": "SpaceX(SPCX.O)股价上涨5.5%，创10月21日以来最高水平。",
-      "url": "https://flash.jin10.com/detail/20261223225714377800",
-      "ts": 1798037834000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "金十图示：2026年12月23日（周三）华尔街恐惧与贪婪指数（美盘初）",
-      "url": "https://flash.jin10.com/detail/20261223225302710800",
-      "ts": 1798037582000,
+      "title": "【美国新房销售跌至四年来最低水平，高房贷利率持续抑制购房需求】金十数据12月23日讯，由于抵押贷款利率持续处于高位，令潜在购房者望而却步，美国11月新房销售降幅超出预期，跌至2022年9月以来最低水平。美国政府周三公布的数据显示，11月美国独栋新房销售量环比下降11.1%，折合年化销售速度为56.2万套，低于市场国南部地区大幅下降的拖累。与此同时，美国新房销售中位价同比上涨2.3%，达到41.18万美元，结束了此前连续下跌的趋势。面对高融资成本，房地产开发商一直通过补贴抵押贷款利率、降价以及升级房屋设计等方式吸引买家。但最新数据表明，这些促销措施可能已不足以刺激购房需求。美国住宅建筑商信心指数已跌至2011年以来的低位。美国大型房地产开发商LennarCorp.也表示，此前依赖的销售优惠措施正在失去效果。",
+      "url": "https://flash.jin10.com/detail/20261223232655124800",
+      "ts": 1798039615000,
       "source": "金十快訊"
     },
     {
-      "title": "Anthropic(ANT.O)涨幅扩大至7%，此前两个交易日累跌逾11%。",
-      "url": "https://flash.jin10.com/detail/20261223225244430800",
-      "ts": 1798037564000,
+      "title": "Sky 联创 Rune：不会离开 DeFi 和 Sky，仍将参与其中",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151017",
+      "ts": 1798039395063,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美国至12月18日当周EIA原油库存、库欣原油库存、战略石油储备库存将于十分钟后公布。",
+      "url": "https://flash.jin10.com/detail/20261223232000002800",
+      "ts": 1798039200000,
       "source": "金十快訊・重要"
     },
     {
-      "title": "美国11月新屋销售总数年化将于十分钟后公布。",
-      "url": "https://flash.jin10.com/detail/20261223225000001800",
-      "ts": 1798037400000,
-      "source": "金十快訊・重要"
+      "title": "21Shares 从 Coinbase Prime 提取约 57939 枚 HYPE",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151016",
+      "ts": 1798039172000,
+      "source": "TechFlow 快訊"
     },
     {
-      "title": "印度外交部谴责巴基斯坦对阿富汗领土的空袭。",
-      "url": "https://flash.jin10.com/detail/20261223224710584800",
-      "ts": 1798037230000,
+      "title": "【机构：美国PCE数据证实通胀尚未改善，美联储仍可能继续加息】金十数据12月23日讯，Northlight Asset Management首席投资官Chris Zaccarelli在一份报告中表示，今年美国最后一项重要经济数据发布证实，通胀仍远高于目标，且似乎尚未改善。他说，与此同时，GDP数据表明经济表现良好，扩张仍在持续。Zaccarelli表示，因此美联储可能会继续加息以对抗通胀，而失业率仍处于低位。他说，这使美联储成为股市的逆风，而由于对AI热潮持续性的怀疑，股市近几个月已经举步维艰。Zaccarelli表示，加息过于激进将扼杀牛市，他主张采取更耐心的做法。",
+      "url": "https://flash.jin10.com/detail/20261223231546135800",
+      "ts": 1798038946000,
       "source": "金十快訊"
     },
     {
-      "title": "纳斯达克100指数涨0.5%，创盘中新高。标普500指数上涨0.4%。",
-      "url": "https://flash.jin10.com/detail/20261223224657975800",
-      "ts": 1798037217000,
+      "title": "Anthropic 涨幅扩大至 9%，现报 151.1 美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151015",
+      "ts": 1798038904529,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "巨鲸质押 42 万枚 HYPE，价值约 2763 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151014",
+      "ts": 1798038901180,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "金十数据整理：欧盘美盘重要新闻汇总（2026-12-23）",
+      "url": "https://flash.jin10.com/detail/20261223231158312800",
+      "ts": 1798038718000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "CI Global Asset Management 向新地址转移 10392 枚 BTC",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151013",
+      "ts": 1798038636816,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美联储明年停不停手，要看油价还是AI？",
+      "url": "https://flash.jin10.com/detail/20261223231006584800",
+      "ts": 1798038606000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伦敦金银市场协会（LBMA）：注意到部分LBMA会员可能收到冒充协会发出的可疑邮件。",
+      "url": "https://flash.jin10.com/detail/20261223231003493800",
+      "ts": 1798038603000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【经济学家：若能避免汽车关税，加拿大经济有望在2027年初反弹】金十数据12月23日讯，蒙特利尔银行资本市场经济学家Sal Guatieri表示，根据10月份GDP数据，加拿大第四季度经济增长将十分微弱。加拿大统计局称，10月行业产出环比增长0.2%，但估计11月下降0.1%。Guatieri表示，BMO预计加拿大2027年第一季度经济将反弹，年化增长率达到2%。但这一预测的前提是，美国和加拿大达成协议，取消特朗普原定于2027年1月1日起对加拿大制造汽车征收50%关税的计划。他还表示，近期经济放缓至少有助于加拿大央行暂时维持利率不变。",
+      "url": "https://flash.jin10.com/detail/20261223231002485800",
+      "ts": 1798038602000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Cielo 宣布关停交易与追踪服务，用户须在 2027 年 1 月 20 日前提取资金并导出数据",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151012",
+      "ts": 1798038453598,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "华尔街集体看空2027年油价，全球油市迎“海湾复产潮”？",
+      "url": "https://flash.jin10.com/detail/20261223230452810800",
+      "ts": 1798038292000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十图示：2026年12月23日（周三）全球股市指数-美洲市场（盘初）",
+      "url": "https://flash.jin10.com/detail/20261223230439438800",
+      "ts": 1798038279000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "爱丽舍宫：法国总统选举首轮投票定于4月11日举行，第二轮投票将于4月25日举行。",
+      "url": "https://flash.jin10.com/detail/20261223230343783800",
+      "ts": 1798038223000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "联合国秘书长古特雷斯：必须利用（俄乌）暂时停火来实现全面停火。",
+      "url": "https://flash.jin10.com/detail/20261223230300499800",
+      "ts": 1798038180000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据国会山报：美国总统特朗普将于当地时间周三下午在海湖庄园签署价值1.4万亿美元的农业法案。",
+      "url": "https://flash.jin10.com/detail/20261223230202259800",
+      "ts": 1798038122000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "SpaceX(SPCX.O) 股价上涨 5.5%，创 10月 21 日以来最高水平",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151011",
+      "ts": 1798038114880,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "BNB 跌破 450 美元，24 小时涨幅 1.33%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151010",
+      "ts": 1798038087221,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "截至23:00收盘，国内期货主力合约跌多涨少，低硫燃料油（LU）、纯苯、苯乙烯（EB）、燃料油、液化石油气（LPG）跌超3%，沥青跌近3%，乙二醇（EG）、短纤跌超2%。涨幅方面，焦煤涨超3%，焦炭涨近2%。",
+      "url": "https://flash.jin10.com/detail/20261223230037117800",
+      "ts": 1798038037000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "<b>美国11月新屋销售总数年化 56.2万户，预期65万户，前值由70.1万户修正为63.2万户。</b>",
+      "url": "https://flash.jin10.com/detail/20261223230002471800",
+      "ts": 1798038002000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美国11月新屋销售年化月率 -11.1%，前值由14.20%修正为2.8%。",
+      "url": "https://flash.jin10.com/detail/20261223230002355800",
+      "ts": 1798038002000,
       "source": "金十快訊"
     },
     {
@@ -208,18 +310,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151009",
       "ts": 1798037190339,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【波罗的海干散货运价指数下跌，从近两周高位回落】金十期货12月23日讯，据外媒报道，波罗的海干散货运价指数（BDI）从近两周最高水平回落，受巴拿马型和超灵便型船运价下跌拖累。波罗的海干散货运价指数（BDI）较前一交易日下跌18点，跌幅0.6%，至3259点；前一交易日曾触及12月9日以来最高水平。海岬型船运价指数（BCI）上涨1点，涨幅0.02%，至5411点，为9月25日以来最高水平。海岬型船日均获利增加12美元，至45572美元。该型船舶的运载量通常为15万吨，运载货物包括铁矿石和煤炭。巴拿马型船运价指数（BPI）下跌12点，跌幅0.5%，至2251点，为11月25日以来最低水平。巴拿马型船日均获利减少104美元，至20263美元。该型船舶的运载量为6-7万吨，运载货物通常为煤炭或谷物。超灵便型散货船运价指数（BSI）下跌40点，跌幅2.2%，至1815点，为11月30日以来最低水平，并连续第七个交易日下跌。灵便型船运价指数（BHSI）下跌15点，报1105点。",
-      "url": "https://flash.jin10.com/detail/20261223224222048800",
-      "ts": 1798036942000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【特朗普称暂无立即打击伊朗的计划，油价回吐涨幅】金十数据12月23日讯，在美国总统特朗普表示美国和以色列没有立即对伊朗采取军事行动的计划后，地缘政治风险溢价有所消退，油价期货周三走低。BOK Financial分析师Dennis Kissler在一份报告中表示：“再加上API石油库存数据显示原油库存大幅增加248万桶，汽油和馏分油库存也双双上升，这些因素进一步加大了油价的抛售压力。”",
-      "url": "https://flash.jin10.com/detail/20261223224125481800",
-      "ts": 1798036885000,
-      "source": "金十快訊"
     },
     {
       "title": "Blockaid 向 CFTC 提交加密市场链上安全建议",
@@ -234,52 +324,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "金十图示：2026年12月23日（周三）美盘市场行情一览",
-      "url": "https://flash.jin10.com/detail/20261223223830086800",
-      "ts": 1798036710000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【凯投宏观：加拿大经济或陷入停滞，央行明年年初料维持利率不变】金十数据12月23日讯，凯投宏观经济学家Stephen Brown表示，加拿大经济在第四季度难以找到增长动力。Brown在评论加拿大10月GDP数据时指出，10月工业产出环比增长0.2%，但加拿大统计局预计11月GDP将下降0.1%。10月经济增长主要来自大宗商品行业和制造业，而服务业表现疲弱。Brown指出，受住房建设活动下滑影响，建筑业产出下降，零售和批发业也出现明显回落。Brown表示，总体来看，加拿大经济第四季度似乎陷入停滞，这进一步支持加拿大央行在2027年初维持利率不变的判断。",
-      "url": "https://flash.jin10.com/detail/20261223223827037800",
-      "ts": 1798036707000,
-      "source": "金十快訊"
-    },
-    {
       "title": "香港证监会：从事虚拟资产相关活动的持牌人士须通过考试，每项活动须有至少两名合格负责人员监督",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151006",
       "ts": 1798036683706,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "金十图示：2026年12月23日（周三）美股热门股票行情一览",
-      "url": "https://flash.jin10.com/detail/20261223223641243800",
-      "ts": 1798036601000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十图示：2026年12月23日（周三）热门中概股行情一览",
-      "url": "https://flash.jin10.com/detail/20261223223609521800",
-      "ts": 1798036569000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "WTI原油日内跌幅扩大至4%，现报81.14美元/桶。",
-      "url": "https://flash.jin10.com/detail/20261223223520017800",
-      "ts": 1798036520000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "金十图示：2026年12月23日（周三）各大货币对表现",
-      "url": "https://flash.jin10.com/detail/20261223223342983800",
-      "ts": 1798036422000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "标普500指数12月23日（周三）开盘下跌10.75点，跌幅0.15%，报7307.35点；<br/>纳斯达克综合指数12月23日（周三）开盘下跌48.25点，跌幅0.20%，报24697.73点；<br/>道琼斯指数12月23日（周三）开盘上涨74.83点，涨幅0.15%，报49856.06点。",
-      "url": "https://flash.jin10.com/detail/20261223223339541800",
-      "ts": 1798036419000,
-      "source": "金十快訊"
     },
     {
       "title": "Hyperliquid Strategies 4 日累计解除委托约 37 万枚 HYPE",
@@ -298,68 +346,9 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151003",
       "ts": 1798035112733,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "「美联储传声筒」Nick Timiraos：美国 11 月核心 PCE 同比升至 3.4% 创三年新高，剔除住房的核心服务再度走强",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151002",
-      "ts": 1798034598606,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Polygon 完成销毁 8593 万枚 POL，已从供应中永久移除",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151001",
-      "ts": 1798034068094,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Altria 与日本烟草提出 386 亿美元最终收购报价",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151000",
-      "ts": 1798033937711,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美国三季度 GDP 终值增长 4.3% 符合预期，11 月耐用品订单降 1.6% 逊于预期",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150999",
-      "ts": 1798033569831,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美国民主党参议员沃纳：将继续调查英伟达",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150998",
-      "ts": 1798033404426,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "比特币 ETF 单日净流出约 1.53 亿美元，以太坊 ETF 净流出 2626 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150997",
-      "ts": 1798033081975,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美国 11 月核心 PCE 物价指数年率 3.4%，预期 3.4%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150996",
-      "ts": 1798032703499,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美银证券研报：重申软银公司「买入」评级，目标价上调至 287 日元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150995",
-      "ts": 1798032690574,
-      "source": "TechFlow 快訊"
     }
   ],
   "econ": [
-    {
-      "title": "美國 CB Consumer Confidence",
-      "country": "美國",
-      "ts": 1797951600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "101.6",
-      "previous": "103.3",
-      "actual": "—",
-      "source": "公開週曆（金十口徑整理）"
-    },
     {
       "title": "紐西蘭 ANZ – Roy Morgan Consumer Confidence",
       "country": "紐西蘭",
@@ -9356,7 +9345,7 @@
       "star": 2,
       "forecast": "0.652",
       "previous": "0.701",
-      "actual": "—",
+      "actual": "0.562",
       "source": "FXStreet 日曆"
     },
     {
@@ -12619,7 +12608,7 @@
       "total7d": 9618330928.650002,
       "total30d": 53313568775.58
     },
-    "tvlUsd": 2595396736
+    "tvlUsd": 2595376421
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12631,26 +12620,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-22"
     },
     "dominance": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12660,26 +12649,26 @@
       "latestTs": 1797330956253
     },
     "cryptoNews": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 4,
-        "金十快訊": 11,
-        "TechFlow 快訊": 15
+        "金十快訊": 10,
+        "TechFlow 快訊": 15,
+        "金十快訊・重要": 5
       },
-      "latestTs": 1798037834000,
+      "latestTs": 1798039615000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "經濟日曆多源合併",
-      "count": 32,
+      "count": 31,
       "stale": false,
       "sourceCounts": {
-        "公開週曆（金十口徑整理）": 2,
-        "FXStreet 日曆": 30
+        "FXStreet 日曆": 30,
+        "公開週曆（金十口徑整理）": 1
       },
       "latestTs": 1799847000000,
       "jin10Count": 0,
@@ -12687,7 +12676,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "經濟日曆累積合併",
       "count": 1081,
       "stale": false,
@@ -12698,19 +12687,19 @@
       "latestTs": 1799884200000
     },
     "uniBurn": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798037993873,
+      "fetchedAt": 1798039794399,
       "source": "Solana status",
       "count": 1,
       "stale": false
