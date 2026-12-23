@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798000509811,
+  "publishedAt": 1798000524458,
   "etf": [
     {
       "asset": "BTC",
@@ -166,7 +166,15 @@
       "source": "OKX 公告"
     }
   ],
-  "uniBurn": null,
+  "uniBurn": {
+    "deadBalance": 116225734.57028443,
+    "netSupply": 883774265.4297156,
+    "burnPrevDay": 122153.35648147762,
+    "burn7d": 350153.3564814776,
+    "burn30d": 1746153.3564814776,
+    "annualPct": 2.4038792108142535,
+    "circulating": null
+  },
   "uniProto": {
     "fees": {
       "total24h": 1967444,
