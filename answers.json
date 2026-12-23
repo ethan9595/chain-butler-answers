@@ -1,0 +1,337 @@
+{
+  "answers": {
+    "updatedAt": 1797934029513,
+    "coins": [
+      {
+        "symbol": "BTC",
+        "status": "準備買",
+        "headline": "回調還沒完，但底就在 43,300–44,700、這幾天內打完",
+        "bottomText": "43,300–44,700",
+        "buyText": "44,050 以下開始接，主買區 43,300–44,050",
+        "sellText": "反彈 47,000–47,500 先了結一段",
+        "flipLine": "BTC 日線收破 42,835",
+        "nextAction": "已站回 45,387，下一關 47,478 裁決站",
+        "extraText": "跌深反彈進行中、進度約三成；回踩低點墊高 40,842→42,512→44,667",
+        "prob": 65,
+        "probLabel": "見底",
+        "probMissLabel": "未見底"
+      },
+      {
+        "symbol": "UNI",
+        "status": "抱著",
+        "headline": "探底進行中，已探 4.169 反彈回 4.27，抱著等反彈",
+        "bottomText": "4.05–4.32（已探 4.169）",
+        "buyText": "4.22–4.32 買入區；跌到 4.05–4.22 是加碼區",
+        "sellText": "主賣區 5.30–5.50；4.62 不預先賣、到價裁決",
+        "flipLine": "BTC 日線收破 42,835",
+        "nextAction": "續抱等 4.62 裁決；再探 4.08–4.15 不賣",
+        "extraText": "這波反彈主目標 5.30–5.50",
+        "prob": 62,
+        "probLabel": "底部成立",
+        "probMissLabel": "未成立"
+      },
+      {
+        "symbol": "SOL",
+        "status": "等",
+        "headline": "已摸 56.49 反彈，誘多未解除不追",
+        "bottomText": "56.49–56.8（深 54.2–54.7）",
+        "buyText": "56.8 附近才開始看第一筆",
+        "sellText": "61.6",
+        "flipLine": "BTC 日線收破 42,835",
+        "nextAction": "誘多解除＋站回 58.49 才看第一筆",
+        "extraText": "散戶多單還沒清完，不搶跑、不追",
+        "prob": 58,
+        "probLabel": "止穩",
+        "probMissLabel": "未止穩"
+      }
+    ]
+  },
+  "scenario": {
+    "version": 2,
+    "updatedAt": 1797891417533,
+    "headline": "這次是超跌反彈，不是主升段。",
+    "mainKey": "A",
+    "scenarios": [
+      {
+        "key": "A",
+        "name": "反彈完再跌一波",
+        "prob": 55,
+        "desc": "彈到 47,478–52,000 受阻，回落再探 40,842、甚至破低。"
+      },
+      {
+        "key": "B",
+        "name": "反彈後不破低、橫盤磨底",
+        "prob": 30,
+        "desc": "守住 40,842 上方磨幾個月再決定方向。"
+      },
+      {
+        "key": "C",
+        "name": "直接轉主升段",
+        "prob": 15,
+        "desc": "須先過改判門檻：週線收上 52,000–53,000、站穩日線 200 均線、ETF 連續淨流入。"
+      }
+    ],
+    "upTriggers": [
+      "BTC 週線收上 52,000–53,000：先調高 C 機率",
+      "連兩週站穩＋站穩日線 200 均線＋ETF 連續淨流入：三項齊正式改判主升段"
+    ],
+    "downTriggers": [
+      "BTC 日線收破 42,835：反彈提前結束，UNI 防守改看 4.05–4.22 → 3.90"
+    ],
+    "linkage": [
+      {
+        "cond": "第 1 階・現況（A 主導）",
+        "effect": "UNI 主賣區 5.30–5.50 照賣"
+      },
+      {
+        "cond": "第 2 階・週線收上 52–53k（C 調高、未改判）",
+        "effect": "主賣區改到價裁決；續抱下一區 6.40–6.80"
+      },
+      {
+        "cond": "第 3 階・主升段正式改判",
+        "effect": "不賣，改「趨勢壞了才賣」：週線頂背離＋放量長黑或跌破前週低點才分批出"
+      }
+    ],
+    "currentStep": 1,
+    "stepNote": "第 1 階（A 主導）：UNI 主賣區 5.30–5.50 照賣",
+    "rules": "盤中噪音不改；每日日線收盤複查有新證據才改、硬條件觸發立刻改；一般調整每次 ±10–15%，硬條件才整組重排；改版留紀錄。",
+    "stage": {
+      "phase": "超跌反彈",
+      "progressText": "進度約三成",
+      "reboundNote": "反彈自 12/5 低點 40,842 起、最高 +16% 到 47,478；歷史同型平均 +47%／8 週，進度約三成，未結束、未確認轉牛。",
+      "bearEndVerdict": "還不是熊末牛初",
+      "bearEndConditions": [
+        {
+          "label": "BTC 週線收上 52,000–53,000",
+          "met": false
+        },
+        {
+          "label": "站穩日線 200 均線",
+          "met": false
+        },
+        {
+          "label": "ETF 連續淨流入",
+          "met": false
+        }
+      ],
+      "mainLegVerdict": "主升段還沒來（機率 15%）",
+      "altseasonVerdict": "山寨季未到",
+      "altseasonNote": "主升段（C）成立後最快一兩個月起跳、ETH 先動。走 A 不是這一輪沒有山寨季，是延後：反彈完再跌那一段沒有山寨季，跌完打完底、下一輪主升段成立後山寨季照樣來，粗估往後推好幾個月（可能落在 2027 下半年那一帶，條件式、看底打多快）。"
+    }
+  },
+  "timeline": {
+    "updatedAt": 1797874571248,
+    "voidCondition": "BTC 日線收破 42,835 → 本時間表作廢，老孫當天改判",
+    "items": [
+      {
+        "label": "回調收尾・見底",
+        "when": "2026-12-23 至 12-24 前後",
+        "note": "底在現在這帶打完；可能還有最後一甩 BTC 43,300–44,700，那是收尾不是新跌勢"
+      },
+      {
+        "label": "攻第一站",
+        "when": "2026-12-27 至 12-31",
+        "note": "BTC 47,478、UNI 4.62 到價裁決點，跨年前後"
+      },
+      {
+        "label": "主目標",
+        "when": "2027-01 中下旬",
+        "note": "UNI 主賣區 5.30–5.50，需 BTC 續攻 52,000–53,000；約 3–5 週"
+      }
+    ]
+  },
+  "altcoins": {
+    "coins": [
+      {
+        "symbol": "ETH",
+        "cgId": "ethereum",
+        "status": "推薦",
+        "target": "3,000–3,500／強勢 4,500",
+        "window": "主升段確認當下",
+        "risk": "質押收益主要增發",
+        "monitor": "每日 ETF、ETH/BTC"
+      },
+      {
+        "symbol": "SOL",
+        "cgId": "solana",
+        "status": "推薦",
+        "target": "150–180／極強 220",
+        "window": "主升段確認當下",
+        "risk": "散戶做多擁擠時誘多",
+        "monitor": "每月 11 日解鎖、每日 ETF"
+      },
+      {
+        "symbol": "UNI",
+        "cgId": "uniswap",
+        "status": "推薦",
+        "target": "12–15",
+        "window": "主升段確認當下",
+        "risk": "銷毀與 Labs 領幣大致打平",
+        "monitor": "提案 103/104/105 已生效、每週銷毀量"
+      },
+      {
+        "symbol": "AAVE",
+        "cgId": "aave",
+        "status": "推薦",
+        "target": "2.5–3.5 倍",
+        "window": "主升段確認當下",
+        "risk": "rsETH 壞帳清理提案待投票、回購暫停",
+        "monitor": "壞帳提案投票、回購重啟"
+      },
+      {
+        "symbol": "PENDLE",
+        "cgId": "pendle",
+        "status": "推薦",
+        "target": "3–5 倍",
+        "window": "主升段確認當下",
+        "risk": "TVL 一週跌約三成（贖回動能）",
+        "monitor": "每週 TVL／回購"
+      },
+      {
+        "symbol": "HYPE",
+        "cgId": "hyperliquid",
+        "status": "觀察",
+        "target": "2.5–4 倍",
+        "window": "確認後 1–3 週",
+        "risk": "每月解鎖靠團隊自制、訴訟未決",
+        "monitor": "每月 6 日領取量"
+      },
+      {
+        "symbol": "LINK",
+        "cgId": "chainlink",
+        "status": "觀察",
+        "target": "3–4 倍",
+        "window": "確認後 1–3 週",
+        "risk": "每年釋放總量 7%",
+        "monitor": "每月釋放／Reserve"
+      },
+      {
+        "symbol": "SUI",
+        "cgId": "sui",
+        "status": "觀察",
+        "target": "3–5 倍",
+        "window": "確認後 1–3 週",
+        "risk": "52% 總量 2030 年後待釋放",
+        "monitor": "每月初解鎖約 0.5%"
+      },
+      {
+        "symbol": "ENA",
+        "cgId": "ethena",
+        "status": "觀察",
+        "target": "4–6 倍",
+        "window": "確認後 1–3 週",
+        "risk": "USDe 合規、fee switch 未啟動",
+        "monitor": "每月 5 日解鎖、USDe 規模"
+      },
+      {
+        "symbol": "JUP",
+        "cgId": "jupiter-exchange-solana",
+        "status": "觀察",
+        "target": "3–5 倍",
+        "window": "確認後 1–3 週",
+        "risk": "半數供應多簽、合約可升級",
+        "monitor": "2027-01-31 再鎖定歸還"
+      },
+      {
+        "symbol": "TAO",
+        "cgId": "bittensor",
+        "status": "觀察",
+        "target": "3–5 倍",
+        "window": "確認後 1–3 週",
+        "risk": "創辦人控制爭議",
+        "monitor": "2027-12 交權"
+      },
+      {
+        "symbol": "RENDER",
+        "cgId": "render-token",
+        "status": "觀察",
+        "target": "3–5 倍",
+        "window": "確認後 1–3 週",
+        "risk": "收入進代幣有限",
+        "monitor": "每月用量／燃燒"
+      },
+      {
+        "symbol": "NEAR",
+        "cgId": "near",
+        "status": "觀察",
+        "target": "3–4 倍",
+        "window": "確認後 1–3 週",
+        "risk": "基金會揭露未回覆、驗證者攻擊已修補",
+        "monitor": "官方報告"
+      },
+      {
+        "symbol": "AVAX",
+        "cgId": "avalanche-2",
+        "status": "觀察",
+        "target": "2.5–4 倍",
+        "window": "確認後 1–3 週",
+        "risk": "國庫公司槓桿貸款 2027-06-10 到期",
+        "monitor": "貸款到期"
+      },
+      {
+        "symbol": "ARB",
+        "cgId": "arbitrum",
+        "status": "觀察",
+        "target": "3–4 倍",
+        "window": "確認後 1–3 週",
+        "risk": "每月解鎖至 2027-03-16 結束",
+        "monitor": "每月 16 日解鎖、2027-04 歸零評估"
+      },
+      {
+        "symbol": "INJ",
+        "cgId": "injective-protocol",
+        "status": "觀察",
+        "target": "4–6 倍",
+        "window": "確認後 2–4 週",
+        "risk": "淨通膨約 3%/年、閉源",
+        "monitor": "每月淨供應"
+      },
+      {
+        "symbol": "XRP",
+        "cgId": "ripple",
+        "status": "觀察",
+        "target": "2–3 倍",
+        "window": "確認後 2–4 週",
+        "risk": "每月 escrow 淨留出",
+        "monitor": "每月 1 日回鎖比例"
+      },
+      {
+        "symbol": "ADA",
+        "cgId": "cardano",
+        "status": "觀察",
+        "target": "2–3 倍",
+        "window": "確認後 2–4 週",
+        "risk": "治理僵局、Blockfrost 停服",
+        "monitor": "2027-01-31 Blockfrost"
+      },
+      {
+        "symbol": "DOGE",
+        "cgId": "dogecoin",
+        "status": "觀察",
+        "target": "2–3 倍",
+        "window": "確認後 2–4 週",
+        "risk": "無收入進代幣、熱度驅動",
+        "monitor": "每週熱度／費率"
+      },
+      {
+        "symbol": "PEPE",
+        "cgId": "pepe",
+        "status": "觀察",
+        "target": "5–10 倍（歸零風險並存）",
+        "window": "確認後 2–4 週、山寨季末段",
+        "risk": "meme 最後一棒、籌碼集中",
+        "monitor": "每週持幣／活躍／巨鯨五項觸發"
+      },
+      {
+        "symbol": "ONDO",
+        "cgId": "ondo-finance",
+        "status": "地雷",
+        "target": "不碰，2027-03 後重審",
+        "window": "—",
+        "risk": "創辦人遺產訴訟、遺產稅 2027-02-24、2027-01-18 大額解鎖",
+        "monitor": "解鎖／開庭／稅務三連環"
+      }
+    ]
+  },
+  "publishedAt": 1797990368859
+}
