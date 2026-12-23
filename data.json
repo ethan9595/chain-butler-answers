@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798056003496,
+  "publishedAt": 1798057792063,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.78206019077002,
-    "ethPct": 10.511538845662749,
-    "totalMcapUsd": 1758483866550.2744,
-    "totalMcapChange24hPct": 0.05435066974554669
+    "btcPct": 53.806398969723865,
+    "ethPct": 10.51908146227605,
+    "totalMcapUsd": 1760616842833.1157,
+    "totalMcapChange24hPct": -0.25471262715085813
   },
   "gov": [
     {
@@ -168,6 +168,54 @@
   ],
   "cryptoNews": [
     {
+      "title": "【美元指数23日上涨】金十数据12月24日讯，美元指数23日上涨。衡量美元对六种主要货币的美元指数当天上涨0.24%，在汇市尾市收于106.37。截至纽约汇市尾市，1欧元兑换1.07美元，低于前一交易日的1.07美元；1英镑兑换1.27美元，低于前一交易日的1.28美元。1美元兑换161.86日元，高于前一交易日的161.67日元；1美元兑换0.8658瑞士法郎，高于前一交易日的0.8649瑞士法郎；1美元兑换1.44加元，高于前一交易日的1.43加元；1美元兑换10.51瑞典克朗，高于前一交易日的10.51瑞典克朗。",
+      "url": "https://flash.jin10.com/detail/20261224042756812800",
+      "ts": 1798057676000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【伦敦金银市场协会调查其网站可疑活动 暂停历史贵金属价格数据访问】金十数据12月24日讯，伦敦金银市场协会（LBMA）12月23日发布通知称，正在调查其网站遭遇的可疑活动。作为预防措施，协会已暂时暂停LBMA门户网站访问，包括历史贵金属价格数据服务，目前正努力在确保安全的前提下尽快恢复服务。此外，该协会还提醒会员警惕钓鱼邮件。",
+      "url": "https://flash.jin10.com/detail/20261224042430915800",
+      "ts": 1798057470000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "CoinDesk：约 71% 的 ZEC 位于透明地址",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151030",
+      "ts": 1798057301501,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【养老金基金警告：网络安全支出将侵蚀企业利润】金十数据12月24日讯，澳大利亚多家大型养老金机构投资负责人警告，全球网络攻击频发及AI技术发展，正迫使企业加大网络安全投入，短期内可能挤压盈利空间。Colonial First State首席投资官Jonathan Armitage表示，持续升级数字防御体系将对企业利润率形成压力，但考虑到当前企业利润率接近历史高位，预计多数公司仍具备成本承受能力。Gartner预计，澳大利亚企业今年信息安全支出将超过75亿澳元，同比增长9.5%。业内还警示，AI和量子计算发展可能威胁现有加密体系，企业需加强协作与风险防范。",
+      "url": "https://flash.jin10.com/detail/20261224042139947800",
+      "ts": 1798057299000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "联合国大会23日任命主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长。",
+      "url": "https://flash.jin10.com/detail/20261224041713281800",
+      "ts": 1798057033000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "乌拉圭央行将利率设定为6.25%。",
+      "url": "https://flash.jin10.com/detail/20261224041653244800",
+      "ts": 1798057013000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国运通 CEO 遭保安起诉，涉歧视性言论指控",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151029",
+      "ts": 1798056955317,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【葡萄牙因AI网络攻击激增启动国家网络警戒】金十数据12月24日讯，葡萄牙政府宣布，因近期AI驱动的网络攻击大幅增加，已启动国家网络危机响应计划的第二级警戒模式。此次决定是在12月20日葡萄牙最大银行、国有银行葡萄牙储蓄总行遭网络攻击后作出的。",
+      "url": "https://flash.jin10.com/detail/20261224041315660800",
+      "ts": 1798056795000,
+      "source": "金十快訊"
+    },
+    {
       "title": "美国财政部发布 GENIUS 法案州级监管最终规则",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151028",
       "ts": 1798055976656,
@@ -225,42 +273,6 @@
       "title": "克里姆林宫：普京与俄罗斯商界代表举行了传统的新年前夕会晤。",
       "url": "https://flash.jin10.com/detail/20261224032914580800",
       "ts": 1798054154000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据Axios：美国总统特朗普表示，他曾在圣诞节前要求俄罗斯方面不要升级局势。",
-      "url": "https://flash.jin10.com/detail/20261224032640833800",
-      "ts": 1798054000000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据Axios：乌克兰总统泽连斯基称，美国总统特朗普承诺加快向乌克兰交付爱国者拦截导弹。",
-      "url": "https://flash.jin10.com/detail/20261224032543255800",
-      "ts": 1798053943000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【泽连斯基称乌方将采取一切必要措施确保停火】金十数据12月24日讯，乌克兰总统泽连斯基当地时间23日表示，乌俄第一阶段停火预计于基辅时间当天23时开始实施。停火计划分为三个阶段，分别安排在岁末年初不同时间，每个阶段持续48小时，总计144小时。泽连斯基表示，乌克兰准备采取一切必要措施确保停火。如果俄罗斯方面违反停火安排，乌方将采取对等回应。泽连斯基还表示，乌方希望近期按照此前达成的安排推进新一轮战俘交换，目前相关准备工作正在进行。",
-      "url": "https://flash.jin10.com/detail/20261224032512337800",
-      "ts": 1798053912000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据Axios：乌克兰总统泽连斯基称乌克兰已向特朗普政府提议，将乌俄停火延长至1月8日之后。",
-      "url": "https://flash.jin10.com/detail/20261224032408528800",
-      "ts": 1798053848000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据Axios：乌克兰总统泽连斯基周三表示，他曾警告美国总统特朗普，俄罗斯正计划在圣诞节停火前对乌克兰发动大规模袭击，并敦促他进行干预。",
-      "url": "https://flash.jin10.com/detail/20261224032357795800",
-      "ts": 1798053837000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "以色列总理办公室：总理埃森科特强调，以色列公民的安全要求解除哈马斯的行政和军事能力，并防止来自伊朗的非传统威胁。",
-      "url": "https://flash.jin10.com/detail/20261224030947423800",
-      "ts": 1798052987000,
       "source": "金十快訊"
     },
     {
@@ -333,18 +345,6 @@
       "title": "21Shares 从 Coinbase Prime 提取约 57939 枚 HYPE",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151016",
       "ts": 1798039172000,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Anthropic 涨幅扩大至 9%，现报 151.1 美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151015",
-      "ts": 1798038904529,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "巨鲸质押 42 万枚 HYPE，价值约 2763 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151014",
-      "ts": 1798038901180,
       "source": "TechFlow 快訊"
     }
   ],
@@ -12608,7 +12608,7 @@
       "total7d": 9618330928.650002,
       "total30d": 53313568775.58
     },
-    "tvlUsd": 2584276849
+    "tvlUsd": 2584282404
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12620,26 +12620,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-22"
     },
     "dominance": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12649,19 +12649,20 @@
       "latestTs": 1797330956253
     },
     "cryptoNews": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 15,
-        "金十快訊": 15
+        "金十快訊": 14,
+        "金十快訊・重要": 1,
+        "TechFlow 快訊": 15
       },
-      "latestTs": 1798055976656,
+      "latestTs": 1798057676000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "經濟日曆多源合併",
       "count": 31,
       "stale": false,
@@ -12675,7 +12676,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "經濟日曆累積合併",
       "count": 1081,
       "stale": false,
@@ -12686,19 +12687,19 @@
       "latestTs": 1799884200000
     },
     "uniBurn": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798056003496,
+      "fetchedAt": 1798057792063,
       "source": "Solana status",
       "count": 1,
       "stale": false
