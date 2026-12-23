@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798000539822,
+  "publishedAt": 1798003535203,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.86614901206599,
-    "ethPct": 10.575149106506139,
-    "totalMcapUsd": 1758684082632.9382,
-    "totalMcapChange24hPct": -1.028385266831282
+    "btcPct": 53.875839614025764,
+    "ethPct": 10.569434809579167,
+    "totalMcapUsd": 1754068964080.2175,
+    "totalMcapChange24hPct": -0.7772392528944907
   },
   "gov": [
     {
@@ -166,6 +166,220 @@
       "source": "OKX 公告"
     }
   ],
+  "cryptoNews": [
+    {
+      "title": "深证成指日内跌幅达1%，创业板指跌1.42%，沪指跌0.43%。",
+      "url": "https://flash.jin10.com/detail/20261223132211382800",
+      "ts": 1798003331000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "澳大利亚S&P/ASX200指数12月23日（周三）收盘上涨79.30点，涨幅0.89%，报8969.90点。",
+      "url": "https://flash.jin10.com/detail/20261223132148919800",
+      "ts": 1798003308000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【金十整理：机构前瞻美国11月核心PCE物价指数月率（前值：+0.3%；预期值：+0.2%）】<br/><span class=\"section-news\">1. 花旗：+0.2%；法巴银行：+0.2%；加鼎集团：+0.2%；劳埃德银行：+0.2%；牛津经济研究院：+0.2%；</span><br/><span class=\"section-news\">2. 高盛：+0.2%；荷兰国际：+0.2%；摩根大通：+0.2%；桑坦德银行：+0.2%；爱尔兰联合银行：+0.2%；</span><br/><span class=\"section-news\">3. 瑞银：+0.2%；道明证券：+0.2%；富国银行：+0.2%；德意志银行：+0.2%；斯巴达资本证券：+0.2%；</span><br/><span class=\"section-news\">4. 穆迪：+0.2%；裕信银行：+0.2%；汇丰银行：+0.2%；蒙特利尔银行：+0.2%；大和资本市场：+0.2%；</span><br/><span class=\"section-news\">5. 渣打集团：+0.2%；丰业银行：+0.2%；五三银行：+0.2%；巴克莱：+0.3%；加拿大帝国商业银行：+0.3%；</span><br/><span class=\"section-news\">6. 美国银行：+0.3%；德商银行：+0.3%；日兴证券：+0.3%；摩根士丹利：+0.3%；澳洲联邦银行：+0.3%；</span><br/><span class=\"section-news\">7. 凯投宏观：+0.3%；德卡银行：+0.3%；瑞穗证券：+0.3%；野村证券：+0.3%；万神殿宏观经济：+0.3%。</span>",
+      "url": "https://flash.jin10.com/detail/20261223131924574800",
+      "ts": 1798003164000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【中国互联网金融协会发布两项团体标准】金十数据12月23日讯，经中国互联网金融协会第二届常务理事会2026年第三次会议审议通过，协会正式发布《金融大模型应用风险治理指南》（T/NIFA 36—2026）、《金融数据中台建设指南》（T/NIFA 37—2026）两项团体标准。两项标准分别聚焦金融大模型“怎么管好”和数据中台“怎么建好”，为金融机构规范开展人工智能应用、系统推进数据基础设施建设提供了统一的行业语言和可操作的实施指引。两项标准相互衔接、互为支撑。数据中台为金融大模型提供高质量数据供给和知识支撑，大模型风险治理为数据智能应用划定安全边界，共同构成“数据基础—智能应用—风险治理”的完整链条，有助于金融机构在守住安全底线的前提下充分释放数据要素价值。",
+      "url": "https://flash.jin10.com/detail/20261223131916483800",
+      "ts": 1798003156000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "以色列总理埃森科特：伊朗统治者已“走投无路”，正寻求非常规武器。",
+      "url": "https://flash.jin10.com/detail/20261223131828084800",
+      "ts": 1798003108000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "A股CPO、半导体等算力硬件股午后走低，联创电子触及跌停，光库科技跌超9%，景旺电子、长芯博创、东田微多股下挫。",
+      "url": "https://flash.jin10.com/detail/20261223131729352800",
+      "ts": 1798003049000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【埃森科特向特朗普谈以色列国内局势】金十数据12月23日讯，以色列总理埃森科特表示，在与特朗普举行单独会谈期间，特朗普询问了以色列的政治局势、国内抗议活动以及对阿拉伯裔公民的态度。埃森科特告诉特朗普，抗议活动是正当的，但政治煽动必须停止。他还表示，以色列政府已指示警方对暴力行为采取强硬措施。",
+      "url": "https://flash.jin10.com/detail/20261223131700630800",
+      "ts": 1798003020000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "日本10年期国债收益率上升2.0个基点，至2.730%。",
+      "url": "https://flash.jin10.com/detail/20261223131617313800",
+      "ts": 1798002977000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "香港金融机构加强网络安全防御，部分员工取消圣诞假期待命",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150929",
+      "ts": 1798002973103,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【金十整理：机构前瞻美国11月核心PCE物价指数年率（前值：+3.3%；预期值：+3.4%）】<br/><span class=\"section-news\">1. 斯巴达资本证券：+3.2%；丰业银行：+3.3%；加鼎集团：+3.3%；富国银行：+3.3%；摩根大通：+3.3%；汇丰银行：+3.3%；</span><br/><span class=\"section-news\">2. 瑞银：+3.3%；渣打银行：+3.3%；裕信银行：+3.3%；德意志银行：+3.3%；蒙特利尔银行：+3.3%；贝伦贝格银行：+3.3%；</span><br/><span class=\"section-news\">3. 高盛：+3.3%；法巴银行：+3.3%；荷兰国际：+3.3%；劳埃德银行：+3.3%；爱尔兰联合银行：+3.3%；加拿大皇家银行：+3.3%；</span><br/><span class=\"section-news\">4. LBBW银行：+3.3%；五三银行：+3.4%；日兴证券：+3.4%；道明证券：+3.4%；北欧斯安银行：+3.4%；美国合众银行：+3.4%；</span><br/><span class=\"section-news\">5. 野村证券：+3.4%；巴克莱：+3.4%；凯投宏观：+3.4%；德卡银行：+3.4%；万神殿宏观经济：+3.4%；第一地平线金融：+3.4%；</span><br/><span class=\"section-news\">6. 花旗：+3.4%；德商银行：+3.4%；美国银行：+3.4%；摩根士丹利：+3.4%；澳洲联邦银行：+3.4%；加拿大帝国商业银行：+3.4%。</span>",
+      "url": "https://flash.jin10.com/detail/20261223131609615800",
+      "ts": 1798002969000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【CNH同业拆息利率多数续升，两周期拆息创近六个月新高】金十数据12月23日讯，离岸人民币香港银行同业拆息(CNH HIBOR)周三显示：主要期限利率多数续升；其中两周期HIBOR升至1.64091%，创6月29日以来高点。隔夜HIBOR回落3个基点至1.37818%；一周期的HIBOR小升至1.53030%，触及7月7日以来高位；一年期HIBOR小涨至1.83000%。点击链接查看历史数据>>",
+      "url": "https://flash.jin10.com/detail/20261223131509212800",
+      "ts": 1798002909000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【埃森科特：若美国2027年突然终止对以军事援助，以军将面临严重问题】金十数据12月23日讯，据AXIOS网站，埃森科特表示，在特朗普就任总统之前，内塔尼亚胡就已与其就终止美国对以色列的军事援助协议达成了谅解。埃森科特表示，他打算向内塔尼亚胡核实双方究竟达成了什么共识，并强调，以色列国防军明年的规划是以美国继续提供军事援助为前提制定的。他警告称，如果美国在2027年突然停止军事援助，将造成严重问题。",
+      "url": "https://flash.jin10.com/detail/20261223131332712800",
+      "ts": 1798002812000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【埃森科特：以色列愿与叙利亚对话，但仍需要在叙设立安全区】金十数据12月23日讯，据AXIOS网站报道，埃森科特表示，特朗普在双方会晤期间提议推动以色列与叙利亚展开对话，他对此作出了积极回应。目前，两国领导人尚未就会谈形式达成一致。埃森科特告诉特朗普，以色列仍需要在叙利亚境内设立一个安全区，但对叙利亚没有领土诉求。",
+      "url": "https://flash.jin10.com/detail/20261223131041832800",
+      "ts": 1798002641000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "WTI原油日内跌幅达1.00%，现报83.68美元/桶。",
+      "url": "https://flash.jin10.com/detail/20261223130954455800",
+      "ts": 1798002594000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "俄罗斯国防部：打击了乌克兰的能源、交通、仓库和港口基础设施。",
+      "url": "https://flash.jin10.com/detail/20261223130942580800",
+      "ts": 1798002582000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "以色列总理埃森科特：以色列愿与叙利亚展开对话。",
+      "url": "https://flash.jin10.com/detail/20261223130858147800",
+      "ts": 1798002538000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Garrett 向 Binance 存入 3050 枚 BNB",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150928",
+      "ts": 1798002141990,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Tether 的安全垫，还剩 19 亿还是 60 亿？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36353",
+      "ts": 1798001822532,
+      "source": "TechFlow"
+    },
+    {
+      "title": "TRON 近 7 日链费用达 430 万美元，排名第一",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150927",
+      "ts": 1798001763568,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "不要被“庞大”的 ETH 退出队列吓住了，因为排队取钱的人，可能是买家而非卖家",
+      "url": "https://www.techflowpost.com/zh-CN/article/36352",
+      "ts": 1798001728179,
+      "source": "TechFlow"
+    },
+    {
+      "title": "真格基金戴雨森通关 GTA 6 后谈 AI：有些体验无法被加速，也不该被压缩",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150926",
+      "ts": 1798001640312,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": " KiloEx 完成 Base 网络服务关闭，其他网络不受影响",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150925",
+      "ts": 1798000055417,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "黄仁勋最新访谈：公开致歉后“100% 回归”，芯片改为“只租不卖”并用行动重建信任",
+      "url": "https://www.techflowpost.com/zh-CN/article/36351",
+      "ts": 1797999958187,
+      "source": "TechFlow"
+    },
+    {
+      "title": "硅谷 AI 精英，正在排队找女巫算命",
+      "url": "https://www.techflowpost.com/zh-CN/article/36350",
+      "ts": 1797999893333,
+      "source": "TechFlow"
+    },
+    {
+      "title": "纳斯达克上市公司 Antalpha 旗下 AI 交易助手 Nina 升级为 Reticle，并上线交易机器人",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150924",
+      "ts": 1797999070211,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "OKX 的 Simple Options 支持 BTC、ETH 及代币化股票",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150923",
+      "ts": 1797996865057,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Anthropic 开始帮忙保护比特币了，但谁来拯救我的仓位？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36349",
+      "ts": 1797996477651,
+      "source": "TechFlow"
+    },
+    {
+      "title": "Paribu 遭遇安全事件并暂停充提，交易继续",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150922",
+      "ts": 1797996461876,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "谷歌大规模取消黑五优惠 Google AI Pro 订阅，用户申诉难恢复",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150921",
+      "ts": 1797995803601,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Alliance 联创：AI 巨头收购区块链安全公司，或意在布局链上安全基础设施",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150920",
+      "ts": 1797995619497,
+      "source": "TechFlow 快訊"
+    }
+  ],
+  "econ": [
+    {
+      "title": "美國核心PCE物價指數月率",
+      "ts": 1798032600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "美國GDP季率終值",
+      "ts": 1798032600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "4.3%",
+      "previous": "4.3%",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "美國 Final GDP Price Index q/q",
+      "ts": 1798032600000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "1.9%",
+      "previous": "1.9%",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    }
+  ],
   "uniBurn": {
     "deadBalance": 116225734.57028443,
     "netSupply": 883774265.4297156,
@@ -187,11 +401,11 @@
       "total30d": 6341761
     },
     "volume": {
-      "total24h": 1687829966,
+      "total24h": 1697060076,
       "total7d": 9618330524.650002,
       "total30d": 53313568371.58
     },
-    "tvlUsd": 2602433739
+    "tvlUsd": 2602447826
   },
   "solStatus": "All Systems Operational"
 }
