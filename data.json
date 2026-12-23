@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798048803487,
+  "publishedAt": 1798050623531,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.82508821362689,
-    "ethPct": 10.53245560805361,
-    "totalMcapUsd": 1756531521054.4822,
-    "totalMcapChange24hPct": -0.07678943747084366
+    "btcPct": 53.73636591922586,
+    "ethPct": 10.527374571219246,
+    "totalMcapUsd": 1752497483638.7104,
+    "totalMcapChange24hPct": 0.20449456003391672
   },
   "gov": [
     {
@@ -168,10 +168,100 @@
   ],
   "cryptoNews": [
     {
-      "title": "【乌拉圭宣布明年1月1日起对中国公民实施免签政策】金十数据12月24日讯，当地时间12月22日，乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。根据该决定，符合免签条件的中国公民可经五个指定口岸入境，最长停留期限为90天，并可申请延长90天。",
-      "url": "https://flash.jin10.com/detail/20261224015502298800",
-      "ts": 1798048502000,
+      "title": "法国总统马克龙谴责俄罗斯袭击位于基辅市中心的国际红十字委员会总部。",
+      "url": "https://flash.jin10.com/detail/20261224022456541800",
+      "ts": 1798050296000,
       "source": "金十快訊"
+    },
+    {
+      "title": "<b>石油和港口消息人士称，尽管油轮遭到袭击，伊拉克南部码头的石油出口作业仍在继续。</b>",
+      "url": "https://flash.jin10.com/detail/20261224022000829800",
+      "ts": 1798050000000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "加拿大央行将于十分钟后公布货币政策会议纪要。",
+      "url": "https://flash.jin10.com/detail/20261224022000000800",
+      "ts": 1798050000000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美联储在固定利率逆回购操作中总计接纳了2个对手方的14.15亿美元。",
+      "url": "https://flash.jin10.com/detail/20261224021713234800",
+      "ts": 1798049833000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "OpenAI 寻求上市，900 亿美元算力账单或成推动因素",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151026",
+      "ts": 1798049717135,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "秘鲁总统藤森庆子：将不会参与“美洲之盾”会议。",
+      "url": "https://flash.jin10.com/detail/20261224021205119800",
+      "ts": 1798049525000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "乌克兰总统泽连斯基：与教皇利奥谈及俄罗斯袭击、节日停火以及即将进行的乌俄战俘新一轮交换。",
+      "url": "https://flash.jin10.com/detail/20261224020905145800",
+      "ts": 1798049345000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【SpaceX披露此前对乌克兰星链实施限速是因为无人机违规使用规模较大】金十数据12月24日讯，SpaceX(SPCX.O)表示，今年10月发现星链网络存在大规模未经授权的无人机使用后，曾对乌克兰境内通信实施限速。公司随后主动取消乌克兰控制区内的相关限制，以保护当地平民，但在俄罗斯控制区仍保留限速措施。SpaceX称，美国空军此前签订的Starshield Roaming服务合同明确限定线路仅用于陆地和海上通信，不允许用于无人机或其他航空用途，也只允许通过授权军用终端接入。此次未经授权的使用主要涉及通过零售渠道购买的民用Starlink终端。此次声明发布前一周，美国众议院民主党议员提出法案，拟在相关事件调查完成前暂停向SpaceX提供联邦资金及发射许可。",
+      "url": "https://flash.jin10.com/detail/20261224020604023800",
+      "ts": 1798049164000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<b>英伟达(NVDA.O)涨至盘中高点，涨幅达3%。</b>",
+      "url": "https://flash.jin10.com/detail/20261224020501888800",
+      "ts": 1798049101000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国联邦贸易委员会将要求谷歌(GOOG.O)支付创纪录的10亿美元，以了结其违反儿童隐私法的指控。",
+      "url": "https://flash.jin10.com/detail/20261224020347932800",
+      "ts": 1798049027000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "贝克休斯：美国能源企业连续第三周增加钻机数量。",
+      "url": "https://flash.jin10.com/detail/20261224020255628800",
+      "ts": 1798048975000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伦敦金银市场协会：作为预防措施，伦敦金银市场协会门户网站的访问已暂时暂停，包括历史伦敦金银市场协会贵金属价格数据。",
+      "url": "https://flash.jin10.com/detail/20261224020144834800",
+      "ts": 1798048904000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伦敦金银市场协会：目前正在调查影响其网站的可疑活动。",
+      "url": "https://flash.jin10.com/detail/20261224020138636800",
+      "ts": 1798048898000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国至12月25日当周天然气钻井总数 127口，前值126口。",
+      "url": "https://flash.jin10.com/detail/20261224020115124800",
+      "ts": 1798048875000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国至12月25日当周总钻井总数 614口，前值612口。",
+      "url": "https://flash.jin10.com/detail/20261224020111616800",
+      "ts": 1798048871000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<b>美国至12月25日当周石油钻井总数 477口，前值476口。</b>",
+      "url": "https://flash.jin10.com/detail/20261224020104236800",
+      "ts": 1798048864000,
+      "source": "金十快訊・重要"
     },
     {
       "title": "币安：部分 P2P 功能问题已解决，服务恢复正常",
@@ -180,94 +270,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "美国至12月25日当周石油钻井总数将于十分钟后公布。",
-      "url": "https://flash.jin10.com/detail/20261224015000001800",
-      "ts": 1798048200000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "OpenAI：目前正通过Voyager向部分企业和研究机构提供提前体验，希望借此降低动画制作门槛，让个人创作者和小型团队也能完成以往需要大型制作团队才能实现的项目。",
-      "url": "https://flash.jin10.com/detail/20261224014805167800",
-      "ts": 1798048085000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "OpenAI：模型还支持生成与画面动作同步的音效。",
-      "url": "https://flash.jin10.com/detail/20261224014744414800",
-      "ts": 1798048064000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "OpenAI：GPT-Ada能够模拟布料运动、流体、重力及光线反射等物理效果，并可根据文字指令持续调整动画内容，甚至将动画场景转化为可交互游戏。",
-      "url": "https://flash.jin10.com/detail/20261224014734018800",
-      "ts": 1798048054000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "OpenAI：GPT-Ada模型可以利用代码和专业3D工具，创建动画角色、场景及镜头运动。",
-      "url": "https://flash.jin10.com/detail/20261224014702038800",
-      "ts": 1798048022000,
-      "source": "金十快訊"
-    },
-    {
       "title": "美股盘中：标普 500 与纳斯达克 100 由跌转涨，英伟达涨约 2.2%，稀土股大涨",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151024",
       "ts": 1798047984546,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "OpenAI发布新一轮动画技术预览，展示旗下Voyager项目中的GPT-Ada模型的动画创作能力。",
-      "url": "https://flash.jin10.com/detail/20261224014610514800",
-      "ts": 1798047970000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "惠誉评级：2027年全球信用展望总体温和，但深层不确定性犹存。",
-      "url": "https://flash.jin10.com/detail/20261224014446354800",
-      "ts": 1798047886000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "乌克兰外交部长西比哈：俄罗斯军队袭击了红十字国际委员会位于基辅的办公场所。",
-      "url": "https://flash.jin10.com/detail/20261224014440208800",
-      "ts": 1798047880000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据塔斯社：俄罗斯安全会议秘书谢尔盖·绍伊古表示，俄罗斯正在探索与埃及在和平利用核能领域进一步互动的机会。",
-      "url": "https://flash.jin10.com/detail/20261224014215976800",
-      "ts": 1798047735000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【乌克兰袭击减少助俄炼油厂恢复生产 俄罗斯汽油价格涨幅放缓至五周最低】金十数据12月24日讯，据外媒报道，乌克兰对俄罗斯炼油厂的袭击减少，部分受损炼厂得以维修并恢复加工，俄罗斯汽油零售价格涨幅因此放缓。截至12月21日当周，俄罗斯汽油均价环比上涨0.4%至每升76.68卢布，创五周来最小涨幅。南部和北高加索联邦区汽油均价更是分别出现六周和五周以来首次下跌。12月以来，俄罗斯仅有5家炼油厂遭袭，炼油能力逐步恢复，但仍低于袭击前同期水平。俄罗斯今年以来汽油价格累计上涨近19%，远高于同期约7.8%的通胀率。俄副总理诺瓦克表示，俄罗斯计划2027年1月继续进口汽油，以保障国内供应。",
-      "url": "https://flash.jin10.com/detail/20261224013700932800",
-      "ts": 1798047420000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国法官暂时阻止特朗普政府将索马里难民驱逐出美国的行动。",
-      "url": "https://flash.jin10.com/detail/20261224013510537800",
-      "ts": 1798047310000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【芬兰称在东部边境领空击落一个不明飞行物】金十数据12月24日讯，芬兰国防军23日说，芬兰空军当天在芬东部边境领空击落一个不明飞行物，该飞行物可能是无人机或导弹。芬兰空军在当天举行的新闻发布会上说，该飞行物在云层中飞行，难以目视辨认。其具体类型和来源尚未查明，也无法确定其是否携带爆炸物。据芬兰媒体报道，这是第二次世界大战结束以来芬兰首次在本国领空击落空中目标。",
-      "url": "https://flash.jin10.com/detail/20261224013355522800",
-      "ts": 1798047235000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "利比亚国家石油公司主席表示，阿祖维耶-哈马达（Az Zawiyah-Hamada）输油管道已重新开放并恢复运营。",
-      "url": "https://flash.jin10.com/detail/20261224013239445800",
-      "ts": 1798047159000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十图示：2026年12月23日（周三）美股热门股票行情一览（美股盘中）",
-      "url": "https://flash.jin10.com/detail/20261224013112720800",
-      "ts": 1798047072000,
-      "source": "金十快訊"
     },
     {
       "title": "马斯克：Cybercab 首次向外部客户交付",
@@ -339,12 +345,6 @@
       "title": "Cielo 宣布关停交易与追踪服务，用户须在 2027 年 1 月 20 日前提取资金并导出数据",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151012",
       "ts": 1798038453598,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SpaceX(SPCX.O) 股价上涨 5.5%，创 10月 21 日以来最高水平",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151011",
-      "ts": 1798038114880,
       "source": "TechFlow 快訊"
     }
   ],
@@ -9415,17 +9415,6 @@
       "source": "公開週曆（金十口徑整理）"
     },
     {
-      "title": "美國 20-Year Bond Auction",
-      "country": "美國",
-      "ts": 1798048800000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "—",
-      "previous": "5.459%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
       "title": "美國 5-year TIPS Auction",
       "country": "美國",
       "ts": 1798048800000,
@@ -9433,7 +9422,7 @@
       "star": 2,
       "forecast": "—",
       "previous": "2.367%",
-      "actual": "—",
+      "actual": "2.712%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9444,6 +9433,17 @@
       "star": 2,
       "forecast": "—",
       "previous": "476",
+      "actual": "477",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 20-Year Bond Auction",
+      "country": "美國",
+      "ts": 1798048800000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "—",
+      "previous": "5.459%",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
@@ -12604,11 +12604,11 @@
       "total30d": 6341761
     },
     "volume": {
-      "total24h": 1563984948,
+      "total24h": 1548467621,
       "total7d": 9618330928.650002,
       "total30d": 53313568775.58
     },
-    "tvlUsd": 2595382967
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12620,26 +12620,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-22"
     },
     "dominance": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12649,20 +12649,20 @@
       "latestTs": 1797330956253
     },
     "cryptoNews": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "TechFlow 快訊": 15,
-        "金十快訊・重要": 1
+        "金十快訊": 13,
+        "金十快訊・重要": 2,
+        "TechFlow 快訊": 15
       },
-      "latestTs": 1798048502000,
+      "latestTs": 1798050296000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "經濟日曆多源合併",
       "count": 31,
       "stale": false,
@@ -12676,7 +12676,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "經濟日曆累積合併",
       "count": 1081,
       "stale": false,
@@ -12687,19 +12687,19 @@
       "latestTs": 1799884200000
     },
     "uniBurn": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798048803487,
+      "fetchedAt": 1798050623531,
       "source": "Solana status",
       "count": 1,
       "stale": false
