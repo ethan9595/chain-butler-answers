@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798032610537,
+  "publishedAt": 1798034384202,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.91805206910318,
-    "ethPct": 10.534409781207831,
-    "totalMcapUsd": 1757144372456.725,
-    "totalMcapChange24hPct": 0.14384150285942351
+    "btcPct": 53.846178958556855,
+    "ethPct": 10.5252017794121,
+    "totalMcapUsd": 1750202581934.6597,
+    "totalMcapChange24hPct": -0.38380287962117
   },
   "gov": [
     {
@@ -168,34 +168,154 @@
   ],
   "cryptoNews": [
     {
-      "title": "【芬兰空军击落一架疑似侵入领空的无人机】金十数据12月23日讯，芬兰空军周三在该国领空内击落一架疑似无人机。此前，芬兰军方已从边境方向开始对该目标进行追踪。芬兰空军表示，F/A-18“大黄蜂”战斗机对该目标进行了监控，并于当地时间上午11时55分在哈武坎迈基地区将其击落。事发地点位于皮赫蒂普达斯东北方向约20公里处。选择这一地点是为了尽可能降低对公众的安全威胁。芬兰国防部长安蒂·哈卡宁表示，他已根据芬兰《领土监视法》授权使用武力。他还称，芬兰领导层正密切参与事件处置，相关信息已立即与盟友共享。",
-      "url": "https://flash.jin10.com/detail/20261223212644499800",
-      "ts": 1798032404000,
+      "title": "PCE数据公布后金银持续走低，现货白银日内跌超2%，现报40.74美元/盎司。现货黄金向下触及3580美元/盎司，日内跌0.56%。",
+      "url": "https://flash.jin10.com/detail/20261223215842201800",
+      "ts": 1798034322000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【路透调查：预计俄罗斯2027年通胀率将高于央行目标】金十数据12月23日讯，路透社周三对12位分析师进行的调查显示，俄罗斯2027年通胀率预计将比央行目标高出1.7个百分点，而基准利率下调的步伐也将放缓。分析师预计，俄罗斯经济2027年将增长1.1%，仅比2026年的预期增速高出0.4个百分点。与此同时，预计未来12个月卢布兑美元汇率将贬至90卢布，目前约为83卢布。分析师预计，俄罗斯2026年全年通胀率将达到7.8%，高于央行此前预测的7.1%至7.6%区间。他们预计，到2027年底，通胀率将降至5.7%，但仍高于央行4%的目标。",
+      "url": "https://flash.jin10.com/detail/20261223215818353800",
+      "ts": 1798034298000,
       "source": "金十快訊"
     },
     {
-      "title": "万斯遭嘘只是表象，31个百分点的难题正摆在共和党面前",
-      "url": "https://flash.jin10.com/detail/20261223212547353800",
-      "ts": 1798032347000,
+      "title": "【美国11月PCE通胀月率如期放缓，但核心价格压力依然顽固】金十数据12月23日讯，受能源成本下降影响，美国11月份月度通胀有所放缓，符合市场预期，但潜在价格压力依然存在，进一步强化了金融市场对美联储明年1月再次加息的预期。美国商务部经济分析局周三公布，11月PCE环比上涨0.1%，符合市场预期，同时也低于10月份未经修正的0.3%涨幅；同比上涨3.8%，高于预期的3.7%，但低于前值3.9%。剔除波动较大的食品和能源价格后，11月核心PCE环比上涨0.2%，同比上涨3.4%。经济学家认为，核心通胀之所以表现出较强的黏性，部分原因在于企业并未将能源成本下降带来的节省充分传递给消费者。FHN Financial首席经济学家Chris Low表示：“显然，美国企业从海湾地区夏季停火破裂，以及随后能源价格在6月、7月和8月出现反转中吸取的教训是：在确定成本能够持续维持低位之前，暂缓将成本节省传递给消费者。”",
+      "url": "https://flash.jin10.com/detail/20261223215613984800",
+      "ts": 1798034173000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Polygon 完成销毁 8593 万枚 POL，已从供应中永久移除",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151001",
+      "ts": 1798034068094,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "ICE数据显示，荷兰近月批发天然气合约下跌5%，至66.58欧元/兆瓦时。",
+      "url": "https://flash.jin10.com/detail/20261223215346305800",
+      "ts": 1798034026000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【冰轮环境：订单交付压力下 已启动三地产能协同的扩产布局】金十数据12月23日讯，冰轮环境近日在路演活动中表示，在订单交付重压下，公司已启动“中国烟台+马来西亚+北美”三地产能协同的系统性扩产布局。在北美采用厂房租赁模式，计划2027年初投产。在马来西亚采取新建工厂模式，一期建设计划于2027年末完成。",
+      "url": "https://flash.jin10.com/detail/20261223215330798800",
+      "ts": 1798034010000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "以色列国防军击毙加沙地带伊斯兰圣战组织海军部队负责人。",
+      "url": "https://flash.jin10.com/detail/20261223215330745800",
+      "ts": 1798034010000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美国上周初请失业金人数持平，仍处历史低位】金十数据12月23日讯，美国上周首次申请失业救济金人数维持在18.1万人不变，市场预期为19万人。但多个州的失业保险系统遭受网络攻击，干扰了相关数据，使市场难以准确判断美国劳动力市场的真实状况。自6月初升至23万人后，初请失业金人数整体呈下降趋势，目前处于1969年以来的低位。经济学家仍认为，美国劳动力市场总体保持稳定。包括马里兰州、新泽西州、宾夕法尼亚州和得克萨斯州在内，至少有17个州受到网络攻击影响，部分州已暂时关闭失业保险申请门户网站。美国劳工部已对此展开刑事调查。经济学家预计，随着相关系统问题得到解决，初请失业金人数可能出现回升。此外，假日季也可能加剧数据波动。",
+      "url": "https://flash.jin10.com/detail/20261223215237070800",
+      "ts": 1798033957000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Altria 与日本烟草提出 386 亿美元最终收购报价",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151000",
+      "ts": 1798033937711,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "“美联储传声筒”Nick Timiraos：核心商品通胀率在疫情前约为零，并在2024年一度回到该水平，而截至11月的一年中上涨了2.4%。",
+      "url": "https://flash.jin10.com/detail/20261223215154984800",
+      "ts": 1798033914000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【成都先导：与辉瑞签署研究合作与许可协议，单个项目潜在付款总额超2.5亿美元】金十数据12月23日讯，成都先导公告，公司近日与辉瑞公司达成一项研究合作与许可协议，公司将在多个研究项目中利用其专有技术平台，与辉瑞共同发现和优化针对多个靶点的潜在临床前候选化合物(PCC)，辉瑞将负责后续的临床开发、生产及商业化相关工作。合同包含合计数百万美元的首付款，且每个项目有资格获得后续研究、开发和销售里程碑付款，以及基于净销售额的分级特许权使用费，单个项目的潜在付款总额超过2.5亿美元。",
+      "url": "https://flash.jin10.com/detail/20261223215058796800",
+      "ts": 1798033858000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【济高发展：因主要银行账户被冻结 12月25日起复牌并被实施其他风险警示】金十数据12月23日讯，济高发展公告称，因公司主要银行账户被冻结且仍处于冻结状态，触及《股票上市规则》第9.8.1条第一款第(五)项规定情形，上交所将对公司股票实施其他风险警示。公司股票将于2026年12月24日停牌一日，12月25日起复牌并被实施其他风险警示，股票简称变更为“ST高发”。截至目前，公司银行账户累计被冻结67097.89万元，占最近一期经审计货币资金余额的82.41%。公司表示将积极与债权人及相关法院沟通，争取尽快解除账户冻结。",
+      "url": "https://flash.jin10.com/detail/20261223214924173800",
+      "ts": 1798033764000,
       "source": "金十快訊・重要"
     },
     {
-      "title": "据伊拉克国家通讯社援引安全部门消息称，两艘油轮在巴士拉港附近海域遇袭。其中一艘油轮无人员伤亡，损失有限。",
-      "url": "https://flash.jin10.com/detail/20261223212536643800",
-      "ts": 1798032336000,
+      "title": "美国三季度 GDP 终值增长 4.3% 符合预期，11 月耐用品订单降 1.6% 逊于预期",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150999",
+      "ts": 1798033569831,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美国民主党参议员沃纳：将继续调查英伟达",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150998",
+      "ts": 1798033404426,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【油气开采业反弹支撑加拿大10月GDP增长0.2%，11月经济料收缩0.1%】金十数据12月23日讯，加拿大经济在10月环比增长0.2%，11月料将下降0.1%。10月增长由采矿、采石及油气开采业推动。加拿大统计局周三公布，10月商品生产行业的扩张抵消了服务生产行业的下降。当月实际GDP增长主要受采矿、采石及油气行业增长3.2%推动，为2020年12月以来最大增幅。制造业也增长1.3%，受机械制造反弹推动，为4月以来最大扩张。10月增长扭转了前月0.3%的收缩，符合经济学家的预期。与此同时，11月初值数据显示，采矿、采石及油气开采以及公用事业的下降，部分被建筑、批发贸易和零售贸易的增长所抵消。",
+      "url": "https://flash.jin10.com/detail/20261223214322527800",
+      "ts": 1798033402000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "黄金下跌受挫，但同时反弹无力，多空再次陷入僵局？金十VIP小文师兄正在直播，立即i观看>><font class=\"important-text\"></font>",
+      "url": "https://flash.jin10.com/detail/20261223214015893800",
+      "ts": 1798033215000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美国11月消费支出回升，经济年末保持增长动能】金十数据12月23日讯，美国消费者支出在11月份有所回升，而一项衡量潜在通胀水平的指标则有所降温。这表明，稳健的假日购物季帮助美国经济在年末最后几周继续保持增长势头。美国经济分析局周三公布的数据显示，经通胀调整后的个人支出环比增长0.3%，与市场预估中值一致。剔除食品和能源的个人消费支出价格指数环比上涨0.2%。这份报告表明，随着消费者继续推动经济增长，再加上汽油价格下跌，美国经济有望以较为稳健的态势结束2026年。汽油价格下降也有助于控制整体物价指标。不过，该指标仍较去年同期上涨3.8%；同期，核心通胀指标上涨3.4%，为2023年末以来的最高水平。市场普遍预计，美联储未来几个月将继续加息，以推动通胀率回落至2%的政策目标。",
+      "url": "https://flash.jin10.com/detail/20261223214008500800",
+      "ts": 1798033208000,
       "source": "金十快訊・重要"
+    },
+    {
+      "title": "【ST华谊：子公司签署AI电影片单合作协议 预计投资1500万元—2000万元】金十数据12月23日讯，ST华谊公告，公司全资子公司华谊兄弟电影有限公司现根据实际经营的需要和安排，与张汉生和挖金客签署《片单合作协议》。协议约定预计投资不低于1500万元，且不超过2000万元，根据《狄仁杰》影视系列IP进行改编创作，制作AI电影，项目名称为《狄仁杰之持械入唐》（暂定名）。",
+      "url": "https://flash.jin10.com/detail/20261223213959084800",
+      "ts": 1798033199000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "比特币 ETF 单日净流出约 1.53 亿美元，以太坊 ETF 净流出 2626 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150997",
+      "ts": 1798033081975,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美国民主党参议员沃纳：将继续调查英伟达(NVDA.O)。",
+      "url": "https://flash.jin10.com/detail/20261223213757392800",
+      "ts": 1798033077000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美国 11 月核心 PCE 物价指数年率 3.4%，预期 3.4%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150996",
+      "ts": 1798032703499,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美银证券研报：重申软银公司「买入」评级，目标价上调至 287 日元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150995",
+      "ts": 1798032690574,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美银证券研报解读：软银企业业务驱动稳健，AI 机房与金融发力，目标价上调至 287 日元",
+      "url": "https://www.techflowpost.com/zh-CN/article/36368",
+      "ts": 1798032689331,
+      "source": "TechFlow"
+    },
+    {
+      "title": "美国至 12月 19 日当周初请失业金人数 18.1 万人，预期 19 万人",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150994",
+      "ts": 1798032667416,
+      "source": "TechFlow 快訊"
     },
     {
       "title": "Coinbase 已将 Dawn (DAWN) 添加至上币路线图",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/150993",
       "ts": 1798032254609,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "黄金震荡下行，空头能否发力？多头仍有机会？金十研究员Steven正在直播，立即观看>><font class=\"important-text\"></font>",
-      "url": "https://flash.jin10.com/detail/20261223212306643800",
-      "ts": 1798032186000,
-      "source": "金十快訊"
     },
     {
       "title": "Four Pillars：复盘 12 家机构 2026 加密年度展望，哪些预测成真了？",
@@ -210,28 +330,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "路透社计算显示，俄罗斯2026年油气收入预计同比下降6%，至7.9万亿卢布。12月石油和天然气收入预计同比增长63%。",
-      "url": "https://flash.jin10.com/detail/20261223212114143800",
-      "ts": 1798032074000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Anthropic 发布 Claude 关于 Zcash 的后量子研究笔记",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/150991",
       "ts": 1798032035251,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美国上周初请数据、三季度实际个人消费支出季率终值、实际GDP及核心PCE物价指数年化季率终值、11月耐用品订单月率、个人支出月率、核心PCE物价指数月率及年率将于十分钟后公布。",
-      "url": "https://flash.jin10.com/detail/20261223212000001800",
-      "ts": 1798032000000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【宁吉喆：房地产真正筑底，需要三个变量同时收敛，拐点信号则要盯四项硬指标】金十数据12月23日讯，国家发展改革委原副主任宁吉喆接受采访表示：稳住市场，稳的是三个变量的收敛：看库存，待售面积能否持续下降、去化周期能否回到合理区间；看销售，新房销售同比降幅能否持续收窄、二手房成交能否稳定过半；看投资，房地产开发投资降幅能否明显收窄、新开工面积能否止跌。三条同时成立，才算真正筑底。",
-      "url": "https://flash.jin10.com/detail/20261223211907847800",
-      "ts": 1798031947000,
-      "source": "金十快訊"
     },
     {
       "title": "特朗普：限制对华芯片出口法案可能引发贸易战",
@@ -240,111 +342,9 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "VIP年终85折·赠AI终端机",
-      "url": "https://flash.jin10.com/detail/20261223211448961800",
-      "ts": 1798031688000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【丰田与日产据称正在洽谈合作，或涉及丰田入股日产】金十数据12月23日讯，据日本《日经新闻》周三报道，丰田汽车正与陷入困境的竞争对手日产汽车洽谈潜在合作事宜，合作内容可能包括丰田入股日产。这项交易可能重塑日本汽车行业格局，帮助日本车企应对中国汽车品牌日益激烈的竞争。报道指出，双方正在考虑由丰田向日产供应混合动力系统。日本汽车制造商正寻求加强合作，以降低成本，并巩固其在美国市场的地位。潜在合作也将释放出对日产的信心。近年来，日产一直通过削减成本和业务重组，努力恢复盈利能力，并在销量持续下滑多年后重回增长轨道。日产发言人表示，公司对传闻或猜测不予置评。",
-      "url": "https://flash.jin10.com/detail/20261223211410416800",
-      "ts": 1798031650000,
-      "source": "金十快訊"
-    },
-    {
       "title": "QCP：比特币现货 ETF 五个交易日净流出 8.258 亿美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/150989",
       "ts": 1798031501064,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【期货热点追踪】印尼棕榈油10月出口骤降34.8%却难撼价格高位？单门户出口新政重塑贸易流，政策巨变与生柴需求交织，棕榈油后市将如何演绎？",
-      "url": "https://flash.jin10.com/detail/20261223210729050800",
-      "ts": 1798031249000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "最高12亿元！千亿稀土龙头控股股东拟大手笔增持 | 盘后公告精选",
-      "url": "https://flash.jin10.com/detail/20261223210608458800",
-      "ts": 1798031168000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "金十图示：2026年12月23日（周三）投机情绪指数",
-      "url": "https://flash.jin10.com/detail/20261223210556880800",
-      "ts": 1798031156000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "贝莱德向 Coinbase Prime 转入约 2.17 万枚 ETH",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150988",
-      "ts": 1798031155916,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "泽连斯基签署乌克兰虚拟资产流通监管法案",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150987",
-      "ts": 1798031105543,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "谢家印：Omnibus 托管模式，安全和交易体验两手抓",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150986",
-      "ts": 1798030989553,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "路透调查：预计到2027年底俄罗斯关键利率将降至13%（前次调查为12.25%）。预计美元兑俄罗斯卢布12个月后将走弱至90（前次调查为92）。预计俄罗斯经济2027年增长1.1%。",
-      "url": "https://flash.jin10.com/detail/20261223210146016800",
-      "ts": 1798030906000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "波罗的海干散货运价指数跌0.55%，至3259点。",
-      "url": "https://flash.jin10.com/detail/20261223210021714800",
-      "ts": 1798030821000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "乌克兰基辅市军事管理部门称，俄罗斯导弹袭击基辅造成五人死亡。",
-      "url": "https://flash.jin10.com/detail/20261223210015520800",
-      "ts": 1798030815000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "HappyWan 视频模型系列登陆 B.AI API，调用享低至 8 折优惠",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150985",
-      "ts": 1798030684318,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SOL Strategies 2026 财年净亏损 1.021 亿加元，可转换票据违约已获豁免",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150984",
-      "ts": 1798030018921,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美股盘前：三大股指期货微涨，稀土股大涨，市场静待 11 月 PCE 与 GDP 数据",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150983",
-      "ts": 1798029993693,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Aster 提出 $ASTER 代币经济模型升级提案，拟强化结构性通缩",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150982",
-      "ts": 1798029659593,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "越南检方起诉两名韩国籍男子，被控杀害老板并劫走逾 28 万枚 USDT",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150981",
-      "ts": 1798028912864,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "某交易者近三周 29 笔交易全胜，现持有 350 枚 BTC 多单",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150980",
-      "ts": 1798028340758,
       "source": "TechFlow 快訊"
     }
   ],
@@ -401,7 +401,7 @@
       "star": 5,
       "forecast": "0.2%",
       "previous": "0.3%",
-      "actual": "—",
+      "actual": "0.2%",
       "source": "FXStreet 日曆"
     },
     {
@@ -412,7 +412,7 @@
       "star": 5,
       "forecast": "3.4%",
       "previous": "3.3%",
-      "actual": "—",
+      "actual": "3.4%",
       "source": "FXStreet 日曆"
     },
     {
@@ -423,7 +423,7 @@
       "star": 3,
       "forecast": "2.5%",
       "previous": "2.5%",
-      "actual": "—",
+      "actual": "2.6%",
       "source": "FXStreet 日曆"
     },
     {
@@ -445,7 +445,7 @@
       "star": 3,
       "forecast": "4.3%",
       "previous": "4.3%",
-      "actual": "—",
+      "actual": "4.3%",
       "source": "FXStreet 日曆"
     },
     {
@@ -456,7 +456,7 @@
       "star": 3,
       "forecast": "—",
       "previous": "1.8%",
-      "actual": "—",
+      "actual": "2%",
       "source": "FXStreet 日曆"
     },
     {
@@ -467,7 +467,7 @@
       "star": 3,
       "forecast": "190",
       "previous": "181",
-      "actual": "—",
+      "actual": "181",
       "source": "FXStreet 日曆"
     },
     {
@@ -478,7 +478,7 @@
       "star": 3,
       "forecast": "—",
       "previous": "1.2%",
-      "actual": "—",
+      "actual": "-1.5%",
       "source": "FXStreet 日曆"
     },
     {
@@ -489,7 +489,7 @@
       "star": 3,
       "forecast": "0.1%",
       "previous": "0.3%",
-      "actual": "—",
+      "actual": "0.1%",
       "source": "FXStreet 日曆"
     },
     {
@@ -500,7 +500,7 @@
       "star": 3,
       "forecast": "3.7%",
       "previous": "3.8%",
-      "actual": "—",
+      "actual": "3.8%",
       "source": "FXStreet 日曆"
     },
     {
@@ -511,7 +511,7 @@
       "star": 3,
       "forecast": "2.1%",
       "previous": "2.1%",
-      "actual": "—",
+      "actual": "2.2%",
       "source": "FXStreet 日曆"
     },
     {
@@ -522,7 +522,7 @@
       "star": 3,
       "forecast": "0.3%",
       "previous": "0.7%",
-      "actual": "—",
+      "actual": "0.3%",
       "source": "FXStreet 日曆"
     },
     {
@@ -533,7 +533,7 @@
       "star": 3,
       "forecast": "0.3%",
       "previous": "0.3%",
-      "actual": "—",
+      "actual": "0.4%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9075,17 +9075,6 @@
       "source": "公開週曆（金十口徑整理）"
     },
     {
-      "title": "中國 FDI - Foreign Direct Investment (YTD) 年率",
-      "country": "中國",
-      "ts": 1798016400000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "—",
-      "previous": "-2.4%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
       "title": "瑞士 UBS Economic Expectations",
       "country": "瑞士",
       "ts": 1798016400000,
@@ -9095,6 +9084,17 @@
       "previous": "2.3",
       "actual": "—",
       "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "中國 FDI - Foreign Direct Investment (YTD) 年率",
+      "country": "中國",
+      "ts": 1798016400000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "—",
+      "previous": "-2.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
     },
     {
       "title": "美國 MBA Mortgage Applications",
@@ -9119,6 +9119,50 @@
       "source": "FXStreet 日曆"
     },
     {
+      "title": "美國 Continuing Jobless Claims",
+      "country": "美國",
+      "ts": 1798032600000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "—",
+      "previous": "1.683",
+      "actual": "1.652",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國核心PCE物價指數月率",
+      "country": "美國",
+      "ts": 1798032600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "actual": "0.2%",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國核心PCE物價指數年率",
+      "country": "美國",
+      "ts": 1798032600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "3.4%",
+      "previous": "3.3%",
+      "actual": "3.4%",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Core Personal Consumption Expenditures 季率",
+      "country": "美國",
+      "ts": 1798032600000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "2.5%",
+      "previous": "2.5%",
+      "actual": "2.6%",
+      "source": "FXStreet 日曆"
+    },
+    {
       "title": "美國耐用品訂單",
       "country": "美國",
       "ts": 1798032600000,
@@ -9130,50 +9174,6 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "美國 Continuing Jobless Claims",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "—",
-      "previous": "1.683",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國核心PCE物價指數月率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國核心PCE物價指數年率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "3.4%",
-      "previous": "3.3%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 Core Personal Consumption Expenditures 季率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "2.5%",
-      "previous": "2.5%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
       "title": "美國GDP年化季率",
       "country": "美國",
       "ts": 1798032600000,
@@ -9181,7 +9181,7 @@
       "star": 3,
       "forecast": "4.3%",
       "previous": "4.3%",
-      "actual": "—",
+      "actual": "4.3%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9192,7 +9192,7 @@
       "star": 3,
       "forecast": "—",
       "previous": "1.8%",
-      "actual": "—",
+      "actual": "2%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9203,7 +9203,7 @@
       "star": 3,
       "forecast": "190",
       "previous": "181",
-      "actual": "—",
+      "actual": "181",
       "source": "FXStreet 日曆"
     },
     {
@@ -9214,7 +9214,7 @@
       "star": 3,
       "forecast": "—",
       "previous": "1.2%",
-      "actual": "—",
+      "actual": "-1.5%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9225,7 +9225,7 @@
       "star": 3,
       "forecast": "0.1%",
       "previous": "0.3%",
-      "actual": "—",
+      "actual": "0.1%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9236,7 +9236,7 @@
       "star": 3,
       "forecast": "3.7%",
       "previous": "3.8%",
-      "actual": "—",
+      "actual": "3.8%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9247,7 +9247,7 @@
       "star": 3,
       "forecast": "2.1%",
       "previous": "2.1%",
-      "actual": "—",
+      "actual": "2.2%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9258,7 +9258,7 @@
       "star": 3,
       "forecast": "0.3%",
       "previous": "0.7%",
-      "actual": "—",
+      "actual": "0.3%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9269,7 +9269,7 @@
       "star": 3,
       "forecast": "0.3%",
       "previous": "0.3%",
-      "actual": "—",
+      "actual": "0.4%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9589,6 +9589,17 @@
       "previous": "—",
       "actual": "—",
       "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "中國 FDI - Foreign Direct Investment (YTD) 年率",
+      "country": "中國",
+      "ts": 1798102800000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "—",
+      "previous": "-2.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
     },
     {
       "title": "紐西蘭聖誕節假日",
@@ -12617,30 +12628,29 @@
       "source": "未知（舊鏡像無逐欄紀錄）",
       "count": 2,
       "stale": true,
-      "unknown": true,
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-22"
     },
     "dominance": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12650,21 +12660,21 @@
       "latestTs": 1797330956253
     },
     "cryptoNews": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 9,
-        "金十快訊・重要": 6,
-        "TechFlow 快訊": 14,
-        "TechFlow": 1
+        "金十快訊・重要": 4,
+        "金十快訊": 11,
+        "TechFlow 快訊": 13,
+        "TechFlow": 2
       },
-      "latestTs": 1798032404000,
+      "latestTs": 1798034322000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "經濟日曆多源合併",
       "count": 32,
       "stale": false,
@@ -12678,30 +12688,30 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "經濟日曆累積合併",
-      "count": 1080,
+      "count": 1081,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 1034,
+        "FXStreet 日曆": 1035,
         "公開週曆（金十口徑整理）": 46
       },
       "latestTs": 1799884200000
     },
     "uniBurn": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798032610537,
+      "fetchedAt": 1798034384202,
       "source": "Solana status",
       "count": 1,
       "stale": false
