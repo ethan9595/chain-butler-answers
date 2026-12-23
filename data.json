@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798039794399,
+  "publishedAt": 1798041590264,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.63569381079277,
-    "ethPct": 10.495978010023292,
-    "totalMcapUsd": 1729873033595.5261,
-    "totalMcapChange24hPct": -1.6947559111972093
+    "btcPct": 53.70268427563113,
+    "ethPct": 10.50136897339394,
+    "totalMcapUsd": 1742267975377.1062,
+    "totalMcapChange24hPct": -1.2655451755762384
   },
   "gov": [
     {
@@ -168,10 +168,112 @@
   ],
   "cryptoNews": [
     {
-      "title": "【美国新房销售跌至四年来最低水平，高房贷利率持续抑制购房需求】金十数据12月23日讯，由于抵押贷款利率持续处于高位，令潜在购房者望而却步，美国11月新房销售降幅超出预期，跌至2022年9月以来最低水平。美国政府周三公布的数据显示，11月美国独栋新房销售量环比下降11.1%，折合年化销售速度为56.2万套，低于市场国南部地区大幅下降的拖累。与此同时，美国新房销售中位价同比上涨2.3%，达到41.18万美元，结束了此前连续下跌的趋势。面对高融资成本，房地产开发商一直通过补贴抵押贷款利率、降价以及升级房屋设计等方式吸引买家。但最新数据表明，这些促销措施可能已不足以刺激购房需求。美国住宅建筑商信心指数已跌至2011年以来的低位。美国大型房地产开发商LennarCorp.也表示，此前依赖的销售优惠措施正在失去效果。",
-      "url": "https://flash.jin10.com/detail/20261223232655124800",
-      "ts": 1798039615000,
+      "title": "SpaceX(SPCX.O)：对乌克兰所有基于星链的通信速度所做的调整，未影响由美国政府单独控制的SDN网络。",
+      "url": "https://flash.jin10.com/detail/20261223235819422800",
+      "ts": 1798041499000,
       "source": "金十快訊"
+    },
+    {
+      "title": "SpaceX(SPCX.O)：在乌克兰所有基于星链的通信速度发生变化后，发现未经授权将星链用于无人机的情况十分普遍。",
+      "url": "https://flash.jin10.com/detail/20261223235745226800",
+      "ts": 1798041465000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "SpaceX(SPCX.O)：乌克兰和美国政府均未就“星盾”购买任何航空用途，SpaceX也从未同意提供该用途。",
+      "url": "https://flash.jin10.com/detail/20261223235710986800",
+      "ts": 1798041430000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "SpaceX(SPCX.O)：2026年10月中旬，SpaceX获悉乌克兰群组服务计划中的线路可能被用于无人机作战。为防止滥用，SpaceX已调整乌境内所有基于星链的通信速度，将默认速度设为80英里/小时。",
+      "url": "https://flash.jin10.com/detail/20261223235645984800",
+      "ts": 1798041405000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "也门政府武装部队：在我们最近的打击中，消灭了649名胡塞武装的领导人和成员。",
+      "url": "https://flash.jin10.com/detail/20261223234925684800",
+      "ts": 1798040965000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美民主党参议员要求审查美国联邦统计机构独立性及数据公信力】金十数据12月23日讯，美国民主党参议员伊丽莎白·沃伦要求国会下属的无党派监督机构对负责发布就业数据、人口普查数据及其他重要经济指标的联邦统计机构进行审查，重点评估其独立性、运作能力和数据完整性。沃伦与另外两名民主党参议员在致美国政府问责局的信函中表示：“自2025年1月以来，多个统计机构和办公室经历了大规模人员削减、缺乏透明度且存在争议的政策调整，以及数据收集规模缩减。这些变化都在损害联邦统计数据的公信力。”这封日期为12月22日的信函将特朗普政府的相关举措称为对联邦统计体系的“持续攻击”。",
+      "url": "https://flash.jin10.com/detail/20261223234724013800",
+      "ts": 1798040844000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Garrett Jin 再从 Binance 提取约 6831 万美元稳定币",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151020",
+      "ts": 1798040823792,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【法国总统选举将提前一周至2027年4月11日和25日举行】金十数据12月23日讯，法国政府宣布，将原定于2027年4月18日和5月2日举行的两轮总统选举提前一周，调整为2027年4月11日和25日举行。法国总统马克龙办公室周三在声明中表示，这一日期是在进一步征询各政党意见后确定的。原定投票安排引发争议，因为第二轮投票恰好在法国传统的5月1日工会游行活动结束后的第二天举行。批评人士担心，5月1日当天的政治演讲和示威活动，可能影响选举前一天禁止开展竞选活动的相关规定得到遵守。",
+      "url": "https://flash.jin10.com/detail/20261223234010705800",
+      "ts": 1798040410000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "币安部分 P2P 功能出现问题，正在修复",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151019",
+      "ts": 1798040343516,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "过去 24 小时全网爆仓 6.17 亿美元，主爆空单",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151018",
+      "ts": 1798040268395,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【瑞穗拟拓展美国热门IPO日本零售发行渠道，瞄准AI融资热潮与日本家庭资金】金十数据12月23日讯，瑞穗金融集团旗下证券业务部门计划向日本个人投资者引入更多美国股票发行项目，进一步扩大其在Anthropic(ANT.O)和SpaceX(SPCX.O)大型IPO项目中担任日本市场份额主承销商所取得的成功。瑞穗证券总裁滨本义郎表示，公司正在考虑扩大日本零售投资者可参与的产品范围，纳入更多美国上市公司的股票发行项目。这些发行将采用一种名为“非上市公开发行”的机制。通过该机制，发行公司无需在日本当地交易所上市，即可直接向日本散户投资者出售股票。随着美国科技公司寻求筹集更多资金，以支持全球人工智能基础设施建设，跨境股票承销业务正受到越来越多关注。",
+      "url": "https://flash.jin10.com/detail/20261223233515348800",
+      "ts": 1798040115000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国至12月18日当周EIA战略石油储备库存创纪录新低。",
+      "url": "https://flash.jin10.com/detail/20261223233140107800",
+      "ts": 1798039900000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美国至12月18日当周EIA蒸馏燃油产量引伸需求数据 539.27万桶/日，前值556万桶/日。",
+      "url": "https://flash.jin10.com/detail/20261223233117877800",
+      "ts": 1798039877000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国至12月18日当周EIA车用汽油总产量引伸需求数据 957.44万桶/日，前值938.49万桶/日。",
+      "url": "https://flash.jin10.com/detail/20261223233109815800",
+      "ts": 1798039869000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国至12月18日当周EIA原油产量引伸需求数据 2052.9万桶/日，前值1999.8万桶/日。",
+      "url": "https://flash.jin10.com/detail/20261223233102836800",
+      "ts": 1798039862000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国至12月18日当周EIA精炼厂设备利用率 98.2%，预期96.7%，前值96.9%。",
+      "url": "https://flash.jin10.com/detail/20261223233054213800",
+      "ts": 1798039854000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【金十数据整理：美国当周EIA库存数据六大看点一览】<br/><span class=\"section-news\">1. EIA报告：12月18日当周美国原油出口减少32.3万桶/日至396.1万桶/日。</span><br/><span class=\"section-news\">2. EIA报告：12月18日当周美国国内原油产量减少0.8万桶/日至1419.4万桶/日。</span><br/><span class=\"section-news\">3. EIA报告：12月18日当周除却战略储备的商业原油库存增加82.8万桶至4.23亿桶，增幅0.2%。</span><br/><span class=\"section-news\">4. EIA报告：12月18日当周美国原油产品四周平均供应量为2074.1万桶/日，较去年同期增加1%。</span><br/><span class=\"section-news\">5. EIA报告：12月18日当周美国战略石油储备（SPR）库存减少366.1万桶至2.59亿桶，降幅1.39%。</span><br/><span class=\"section-news\">6. EIA报告：12月18日当周美国除却战略储备的商业原油进口645.3万桶/日，较前一周增加95.3万桶/日。</span>",
+      "url": "https://flash.jin10.com/detail/20261223233044439800",
+      "ts": 1798039844000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "<b>美国至12月18日当周EIA战略石油储备库存 -366.1万桶，前值-396.4万桶。</b>",
+      "url": "https://flash.jin10.com/detail/20261223233040189800",
+      "ts": 1798039840000,
+      "source": "金十快訊・重要"
     },
     {
       "title": "Sky 联创 Rune：不会离开 DeFi 和 Sky，仍将参与其中",
@@ -180,22 +282,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "美国至12月18日当周EIA原油库存、库欣原油库存、战略石油储备库存将于十分钟后公布。",
-      "url": "https://flash.jin10.com/detail/20261223232000002800",
-      "ts": 1798039200000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "21Shares 从 Coinbase Prime 提取约 57939 枚 HYPE",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151016",
       "ts": 1798039172000,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【机构：美国PCE数据证实通胀尚未改善，美联储仍可能继续加息】金十数据12月23日讯，Northlight Asset Management首席投资官Chris Zaccarelli在一份报告中表示，今年美国最后一项重要经济数据发布证实，通胀仍远高于目标，且似乎尚未改善。他说，与此同时，GDP数据表明经济表现良好，扩张仍在持续。Zaccarelli表示，因此美联储可能会继续加息以对抗通胀，而失业率仍处于低位。他说，这使美联储成为股市的逆风，而由于对AI热潮持续性的怀疑，股市近几个月已经举步维艰。Zaccarelli表示，加息过于激进将扼杀牛市，他主张采取更耐心的做法。",
-      "url": "https://flash.jin10.com/detail/20261223231546135800",
-      "ts": 1798038946000,
-      "source": "金十快訊"
     },
     {
       "title": "Anthropic 涨幅扩大至 9%，现报 151.1 美元",
@@ -210,70 +300,16 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "金十数据整理：欧盘美盘重要新闻汇总（2026-12-23）",
-      "url": "https://flash.jin10.com/detail/20261223231158312800",
-      "ts": 1798038718000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "CI Global Asset Management 向新地址转移 10392 枚 BTC",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151013",
       "ts": 1798038636816,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "美联储明年停不停手，要看油价还是AI？",
-      "url": "https://flash.jin10.com/detail/20261223231006584800",
-      "ts": 1798038606000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "伦敦金银市场协会（LBMA）：注意到部分LBMA会员可能收到冒充协会发出的可疑邮件。",
-      "url": "https://flash.jin10.com/detail/20261223231003493800",
-      "ts": 1798038603000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【经济学家：若能避免汽车关税，加拿大经济有望在2027年初反弹】金十数据12月23日讯，蒙特利尔银行资本市场经济学家Sal Guatieri表示，根据10月份GDP数据，加拿大第四季度经济增长将十分微弱。加拿大统计局称，10月行业产出环比增长0.2%，但估计11月下降0.1%。Guatieri表示，BMO预计加拿大2027年第一季度经济将反弹，年化增长率达到2%。但这一预测的前提是，美国和加拿大达成协议，取消特朗普原定于2027年1月1日起对加拿大制造汽车征收50%关税的计划。他还表示，近期经济放缓至少有助于加拿大央行暂时维持利率不变。",
-      "url": "https://flash.jin10.com/detail/20261223231002485800",
-      "ts": 1798038602000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Cielo 宣布关停交易与追踪服务，用户须在 2027 年 1 月 20 日前提取资金并导出数据",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151012",
       "ts": 1798038453598,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "华尔街集体看空2027年油价，全球油市迎“海湾复产潮”？",
-      "url": "https://flash.jin10.com/detail/20261223230452810800",
-      "ts": 1798038292000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "金十图示：2026年12月23日（周三）全球股市指数-美洲市场（盘初）",
-      "url": "https://flash.jin10.com/detail/20261223230439438800",
-      "ts": 1798038279000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "爱丽舍宫：法国总统选举首轮投票定于4月11日举行，第二轮投票将于4月25日举行。",
-      "url": "https://flash.jin10.com/detail/20261223230343783800",
-      "ts": 1798038223000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "联合国秘书长古特雷斯：必须利用（俄乌）暂时停火来实现全面停火。",
-      "url": "https://flash.jin10.com/detail/20261223230300499800",
-      "ts": 1798038180000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据国会山报：美国总统特朗普将于当地时间周三下午在海湖庄园签署价值1.4万亿美元的农业法案。",
-      "url": "https://flash.jin10.com/detail/20261223230202259800",
-      "ts": 1798038122000,
-      "source": "金十快訊"
     },
     {
       "title": "SpaceX(SPCX.O) 股价上涨 5.5%，创 10月 21 日以来最高水平",
@@ -286,24 +322,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151010",
       "ts": 1798038087221,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "截至23:00收盘，国内期货主力合约跌多涨少，低硫燃料油（LU）、纯苯、苯乙烯（EB）、燃料油、液化石油气（LPG）跌超3%，沥青跌近3%，乙二醇（EG）、短纤跌超2%。涨幅方面，焦煤涨超3%，焦炭涨近2%。",
-      "url": "https://flash.jin10.com/detail/20261223230037117800",
-      "ts": 1798038037000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "<b>美国11月新屋销售总数年化 56.2万户，预期65万户，前值由70.1万户修正为63.2万户。</b>",
-      "url": "https://flash.jin10.com/detail/20261223230002471800",
-      "ts": 1798038002000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "美国11月新屋销售年化月率 -11.1%，前值由14.20%修正为2.8%。",
-      "url": "https://flash.jin10.com/detail/20261223230002355800",
-      "ts": 1798038002000,
-      "source": "金十快訊"
     },
     {
       "title": "爱尔兰任命数字资产行业小组 15 名成员，Alan Duffy 出任主席",
@@ -327,24 +345,6 @@
       "title": "香港证监会：从事虚拟资产相关活动的持牌人士须通过考试，每项活动须有至少两名合格负责人员监督",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151006",
       "ts": 1798036683706,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Hyperliquid Strategies 4 日累计解除委托约 37 万枚 HYPE",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151005",
-      "ts": 1798035643051,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "OnchainLens：超 2617 亿美元比特币公钥已暴露，占比 30 天内从 35.8%降至 27.8%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151004",
-      "ts": 1798035283814,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "分析师：美国 PCE 通胀强化美联储加息预期，金价回落",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151003",
-      "ts": 1798035112733,
       "source": "TechFlow 快訊"
     }
   ],
@@ -9367,7 +9367,7 @@
       "star": 2,
       "forecast": "-0.3",
       "previous": "-2.074",
-      "actual": "—",
+      "actual": "0.828",
       "source": "FXStreet 日曆"
     },
     {
@@ -9378,7 +9378,7 @@
       "star": 2,
       "forecast": "—",
       "previous": "0.637",
-      "actual": "—",
+      "actual": "1.661",
       "source": "FXStreet 日曆"
     },
     {
@@ -9389,7 +9389,7 @@
       "star": 2,
       "forecast": "—",
       "previous": "3.109",
-      "actual": "—",
+      "actual": "0.877",
       "source": "FXStreet 日曆"
     },
     {
@@ -9400,7 +9400,7 @@
       "star": 2,
       "forecast": "—",
       "previous": "0.159",
-      "actual": "—",
+      "actual": "0.438",
       "source": "FXStreet 日曆"
     },
     {
@@ -12604,7 +12604,7 @@
       "total30d": 6341761
     },
     "volume": {
-      "total24h": 1516036236,
+      "total24h": 1530423328,
       "total7d": 9618330928.650002,
       "total30d": 53313568775.58
     },
@@ -12620,26 +12620,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-22"
     },
     "dominance": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12649,20 +12649,20 @@
       "latestTs": 1797330956253
     },
     "cryptoNews": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 10,
+        "金十快訊": 12,
         "TechFlow 快訊": 15,
-        "金十快訊・重要": 5
+        "金十快訊・重要": 3
       },
-      "latestTs": 1798039615000,
+      "latestTs": 1798041499000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "經濟日曆多源合併",
       "count": 31,
       "stale": false,
@@ -12676,7 +12676,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "經濟日曆累積合併",
       "count": 1081,
       "stale": false,
@@ -12687,19 +12687,19 @@
       "latestTs": 1799884200000
     },
     "uniBurn": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798039794399,
+      "fetchedAt": 1798041590264,
       "source": "Solana status",
       "count": 1,
       "stale": false
