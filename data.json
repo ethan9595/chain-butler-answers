@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798063217340,
+  "publishedAt": 1798064997885,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.721214155109195,
-    "ethPct": 10.556077703199678,
-    "totalMcapUsd": 1754619654850.6658,
-    "totalMcapChange24hPct": -2.996939725624704
+    "btcPct": 53.73319103481925,
+    "ethPct": 10.589208420216535,
+    "totalMcapUsd": 1758329884936.2036,
+    "totalMcapChange24hPct": -4.262257790255657
   },
   "gov": [
     {
@@ -168,6 +168,66 @@
   ],
   "cryptoNews": [
     {
+      "title": "【金十数据整理：中东局势跟踪（12月24日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 阿富汗称对巴基斯坦实施报复性空袭。</span><br/><span class=\"section-news\">2. 伊拉克称两艘油轮在巴士拉港附近海域遇袭。</span><br/><span class=\"section-news\">3. 以色列国防军击毙加沙地带伊斯兰圣战组织海军部队负责人。</span><br/><span class=\"section-news\">4. 联合国：今年约旦河西岸以色列定居者发动袭击数量创新高。</span><br/><span class=\"section-news\">5. 伊拉克总理表示，伊拉克南部遭无人机袭击后，该国不会容忍对其安全或资源的袭击。</span><br/><b>海峡情况：</b><br/><span class=\"section-news\">1. 据伊朗法尔斯通讯社：伊朗军方称周三又有3艘油轮在霍尔木兹海峡触雷。</span><br/><span class=\"section-news\">2. 据伊朗塔斯尼姆通讯社：伊朗军方称，一艘载有天然气的船只在霍尔木兹海峡触雷。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 以色列总理埃森科特：以色列愿与叙利亚展开对话。</span><br/><span class=\"section-news\">2. 特朗普与埃森科特同意阻止伊朗研发化学武器，拟重启对伊战略协调机制。</span><br/><span class=\"section-news\">3. 欧盟与以色列达成关系修复路线图，内塔尼亚胡下台后外交关系迎来转机。</span><br/><span class=\"section-news\">4. IEA署长：美伊冲突重塑全球能源格局，转型的影响将在未来25年持续显现。</span><br/><span class=\"section-news\">5. 特朗普：目前尚无对伊朗立即采取行动的计划；以色列今后不再需要美国援助。</span>",
+      "url": "https://flash.jin10.com/detail/20261224062049713800",
+      "ts": 1798064449000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【特朗普签署农业政策法案，批准全年销售高乙醇汽油】金十数据12月24日讯，美国总统特朗普签署一项重要农业政策法案，允许全年销售乙醇含量更高的汽油。特朗普称赞此举是两党达成妥协的成果，并强调该法案在新一届国会明年初由民主党掌握权力之前获得通过。这项法案允许在全美范围内销售乙醇含量最高达15%的汽油，即E15汽油。此前，炼油企业曾持续数月反对相关改革，要求对现行规定进行更大幅度调整。根据现行规定，炼油企业必须在汽油中掺入越来越多的乙醇等替代燃料。该法案为农业利益相关方和生物燃料生产商带来重大利好。白宫一名官员表示，特朗普周三还签署了一项针对补充营养援助计划（SNAP）欺诈行为的行政命令。特朗普政府称，自2025年1月以来，已发现SNAP及农业项目中存在欺诈行为。",
+      "url": "https://flash.jin10.com/detail/20261224061959791800",
+      "ts": 1798064399000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美CIA局长当众手戳一美国高官胸口 扬言：我会毁了你】金十数据12月24日讯，据Politico报道，美国中央情报局（CIA）局长拉特克利夫当地时间周二晚在位于佛州的特朗普海湖庄园内，与联邦住房金融局局长、前代理国家情报总监普尔特发生激烈冲突。据知情人士描述，拉特克利夫突然冲进了房间——当时屋内正聚集着多位内阁高官、军方人士以及海湖庄园的会员等约30人。据两位知情者称，当时动静极大，整个房间里的人都听得清清楚楚。拉特克利夫当面质问普尔特，为何声称是自己撤销了其安全许可，普尔特回应称：“我说的是CIA撤的”。拉特克利夫还多次用手指戳普尔特胸口，并至少两次威胁称“我会毁了你”，随后离开现场。一位高级情报官员透露，按照标准程序，当普尔特卸任代理国家情报总监职务时，其安全许可也将随之失效。报道称，这并非普尔特首次遭到特朗普政府其他官员当面质问，2025年9月，他也曾与财长贝森特发生激烈口角。贝森特听说普尔特曾向特朗普说自己的坏话，随后威胁要“狠狠揍他的脸”。",
+      "url": "https://flash.jin10.com/detail/20261224061733523800",
+      "ts": 1798064253000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "Sam Altman 提议设立联邦机构限制 AI 智能水平",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151037",
+      "ts": 1798064240391,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "T. Rowe Price 负责人：解决量子风险后比特币增长前景可观",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151036",
+      "ts": 1798064134199,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【美联储明年1月加息25个基点的概率为85%】金十数据12月24日讯，据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为3.7%，累计加息25个基点的概率为32%，累计加息50个基点的概率为64.3%。",
+      "url": "https://flash.jin10.com/detail/20261224061027302800",
+      "ts": 1798063827000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普：除了农场法案，我还签署了一项行政命令，指示开展一场“全面的联邦运动”，打击食品券欺诈。",
+      "url": "https://flash.jin10.com/detail/20261224060710361800",
+      "ts": 1798063630000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普：在我的政府下，我们将保护农民，而不是骗子。",
+      "url": "https://flash.jin10.com/detail/20261224060707852800",
+      "ts": 1798063627000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普：我们不再想当傻瓜了。这么多年来，我们都一直都是傻瓜。",
+      "url": "https://flash.jin10.com/detail/20261224060707033800",
+      "ts": 1798063627000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普：我们的军事实力将为美国人民带来经济成果。",
+      "url": "https://flash.jin10.com/detail/20261224060706113800",
+      "ts": 1798063626000,
+      "source": "金十快訊"
+    },
+    {
       "title": "【OpenAI扩大加拿大业务布局】金十数据12月24日讯，OpenAI计划在加拿大最大城市多伦多租赁超过8000平方英尺（约743平方米）的办公空间，以扩大当地业务布局，并进一步吸纳加拿大人才。知情人士透露，目前OpenAI在加拿大的办公选址计划并不排除未来进一步扩张的可能性。根据公司官网公布的信息，OpenAI正在加拿大金融中心多伦多招聘支持工程师和风险管理专业人员。",
       "url": "https://flash.jin10.com/detail/20261224055715119800",
       "ts": 1798063035000,
@@ -207,54 +267,6 @@
       "title": "美国总统特朗普：我们将与民主党人合作。我们将办成很多事。我真的有这种感觉。我觉得自己就像一艘独自漂在大海上的船。我有否决权，所以我可以否决他们做的一切，但我不想否决。",
       "url": "https://flash.jin10.com/detail/20261224054739611800",
       "ts": 1798062459000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：我们必须更好地传达信息，因为如果人们知道我们在过去两年里取得的成就，我们本应以90%的（中期选举）得票率获胜。",
-      "url": "https://flash.jin10.com/detail/20261224054633484800",
-      "ts": 1798062393000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：等我完成这一切时，我们的国家将变得强大、自立，且完全不可阻挡。当然，我们现在就已经很强大了。",
-      "url": "https://flash.jin10.com/detail/20261224054402218800",
-      "ts": 1798062242000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：我们正在扩大对农民的信贷，将农业贷款上限提高至100%，并在美国农业部内永久设立海鲜办公室，这是非常新的举措。",
-      "url": "https://flash.jin10.com/detail/20261224054338598800",
-      "ts": 1798062218000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月24日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 假期停火生效前，俄罗斯对乌克兰发动大规模袭击。</span><br/><span class=\"section-news\">2. 俄罗斯国防部：打击了乌克兰的能源、交通、仓库和港口基础设施设施。</span><br/><span class=\"section-news\">3. 俄罗斯国防部：俄防空系统一天内在俄罗斯联邦多个地区击落207架乌克兰无人机。</span><br/><span class=\"section-news\">4. 俄罗斯国防部：在乌克兰切尔诺莫尔斯克港击中一艘载有军事货物的船只；袭击了乌克兰敖德萨地区一座桥梁。</span><br/><b>和平谈判：</b><br/><span class=\"section-news\">1. 俄罗斯国防部宣布24日至26日特别军事行动全线临时停火。</span><br/><span class=\"section-news\">2. 泽连斯基称乌方将采取一切必要措施确保停火。</span><br/><span class=\"section-news\">3. 泽连斯基：提议将圣诞停火延长至明年1月8日之后。</span><br/><span class=\"section-news\">4. 据Axios：美国总统特朗普表示，他曾在圣诞节前要求俄罗斯方面不要升级局势。</span><br/><span class=\"section-news\">5. 俄罗斯国防部：部队正在遵守现已生效的停火协议，若发现乌克兰违反协议将作出回应。</span><br/><span class=\"section-news\">6. 乌克兰议会议员阿拉哈米亚：乌克兰正与美国和俄罗斯讨论在新年后扩大交换战俘的类别。</span><br/><span class=\"section-news\">7. 克里姆林宫：俄罗斯和总统普京对与欧洲接触持开放态度，但欧洲人不愿来莫斯科。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 芬兰空军击落一架疑似侵入领空的无人机。</span><br/><span class=\"section-news\">2. 法国防长：目前没有向乌克兰派遣法国军队的计划。</span><br/><span class=\"section-news\">3. SpaceX披露此前对乌克兰星链实施限速是因为无人机违规使用规模较大。</span><br/><span class=\"section-news\">4. 乌克兰袭击减少助俄炼油厂恢复生产，俄罗斯汽油价格涨幅放缓至五周最低。</span><br/><span class=\"section-news\">5. 据Axios：乌克兰总统泽连斯基称，美国总统特朗普承诺加快向乌克兰交付爱国者拦截导弹。</span><br/><span class=\"section-news\">6. IMF：乌克兰未来12个月融资承诺已落实，2026至2029年资金缺口扩大。在基准情景下，乌克兰黑海出口走廊关闭预计将持续至2027年6月。</span>",
-      "url": "https://flash.jin10.com/detail/20261224054251027800",
-      "ts": 1798062171000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：美国众议院议长约翰逊和美国众议院少数党领袖杰弗瑞斯在通过农业法案一事上都表现得很出色。",
-      "url": "https://flash.jin10.com/detail/20261224053916070800",
-      "ts": 1798061956000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：我正在做过去40年里没有哪位总统做过的事——促成第二项农业法案最终获得通过。",
-      "url": "https://flash.jin10.com/detail/20261224053734042800",
-      "ts": 1798061854000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：在美国商务部长卢特尼克作证后，股市出现了反弹。",
-      "url": "https://flash.jin10.com/detail/20261224053621454800",
-      "ts": 1798061781000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：关税正在让我们变得富有。",
-      "url": "https://flash.jin10.com/detail/20261224053525023800",
-      "ts": 1798061725000,
       "source": "金十快訊"
     },
     {
@@ -333,18 +345,6 @@
       "title": "马斯克：Cybercab 首次向外部客户交付",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151023",
       "ts": 1798046051352,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Arkham 上线跨链桥追踪功能，支持 15 座桥",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151022",
-      "ts": 1798045143094,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "巨鲸解除质押 23.55 万枚 HYPE，价值约 1575 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151021",
-      "ts": 1798044834418,
       "source": "TechFlow 快訊"
     }
   ],
@@ -12593,11 +12593,11 @@
       "total30d": 6341761
     },
     "volume": {
-      "total24h": 1481250276,
+      "total24h": 1402860174,
       "total7d": 9618330928.650002,
       "total30d": 53313568775.58
     },
-    "tvlUsd": null
+    "tvlUsd": 2588476605
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12609,26 +12609,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-22"
     },
     "dominance": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12638,20 +12638,20 @@
       "latestTs": 1797330956253
     },
     "cryptoNews": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "金十快訊・重要": 1,
+        "金十快訊・重要": 3,
+        "金十快訊": 12,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798063035000,
+      "latestTs": 1798064449000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "經濟日曆多源合併",
       "count": 30,
       "stale": false,
@@ -12665,7 +12665,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "經濟日曆累積合併",
       "count": 1081,
       "stale": false,
@@ -12676,19 +12676,19 @@
       "latestTs": 1799884200000
     },
     "uniBurn": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798063217340,
+      "fetchedAt": 1798064997885,
       "source": "Solana status",
       "count": 1,
       "stale": false
