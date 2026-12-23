@@ -1,0 +1,189 @@
+{
+  "publishedAt": 1798000509811,
+  "etf": [
+    {
+      "asset": "BTC",
+      "date": "2026-12-22",
+      "totalUsdM": -101
+    },
+    {
+      "asset": "BTC",
+      "date": "2026-12-21",
+      "totalUsdM": -217
+    }
+  ],
+  "mvrv": [
+    {
+      "asset": "BTC",
+      "mvrv": 0.9688625831047768,
+      "nupl": -0.03213811477314099,
+      "priceUsd": 48090.2846370953,
+      "realizedPrice": 49635.81572423529,
+      "date": "2026-12-22"
+    },
+    {
+      "asset": "ETH",
+      "mvrv": 0.8174580518120709,
+      "nupl": -0.22330436134708775,
+      "priceUsd": 1549.24394811806,
+      "realizedPrice": 1895.1968785234042,
+      "date": "2026-12-22"
+    }
+  ],
+  "dominance": {
+    "btcPct": 53.86614901206599,
+    "ethPct": 10.575149106506139,
+    "totalMcapUsd": 1758684082632.9382,
+    "totalMcapChange24hPct": -1.028385266831282
+  },
+  "gov": [
+    {
+      "title": "Protocol Fee Expansion: v4 on Five More Chains",
+      "state": "closed",
+      "endTs": 1795285800000,
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x28780882407a7a45326f0d72a036c02cb4a48591813d7847afd87e30e8e17f8c"
+    },
+    {
+      "title": "Upgrade the v4 Protocol Fee Adapter",
+      "state": "closed",
+      "endTs": 1795285800000,
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x65503933c85b5c813a350603a6f4be143e911f073ae17ff109aa978f494ae4bc"
+    },
+    {
+      "title": "Upgrade VolatilePair hook and update X Layer Releaser",
+      "state": "closed",
+      "endTs": 1795206873000,
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xd010fad9c1abd897c165f2ff93cee3d321251330c977cb354bb59ddf3ae713df"
+    },
+    {
+      "title": "Rotate Sentinel Addresses on the DUNI-Owned Uniswap Earn Vaults",
+      "state": "closed",
+      "endTs": 1790174751000,
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xa11332c5c326f34fd4d252853378f0041c4baf6a92094a2dbe91ac5c6ad855d9"
+    },
+    {
+      "title": "Protocol Fee Expansion: Arc",
+      "state": "closed",
+      "endTs": 1790174513000,
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xe1ac3254ff43d5d780fc6ae1f13a0c027c2ef138fadb316198d3ed814a154b7e"
+    },
+    {
+      "title": "[Temp Check] - Four for V4",
+      "state": "closed",
+      "endTs": 1785107724000,
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x5ae3426216321df66a67eb677874b725f80e51888ad2da72b382b21669c554ee"
+    }
+  ],
+  "news": [
+    {
+      "title": "OKX to support ZIL crypto migration",
+      "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+      "ts": 1797330956253,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "EURC/USDC is now available on OKX Brazil",
+      "url": "https://www.okx.com/en-us/help/nova-listagem-eurc-usdc",
+      "ts": 1797273225804,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX Announces ACE User Protection and Repurchase Plan",
+      "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+      "ts": 1796811611084,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to delist ACE spot trading pairs",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+      "ts": 1796809811163,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "Updates to US VIP Trading Volume Thresholds - December 2026",
+      "url": "https://www.okx.com/en-us/help/updates-to-us-vip-trading-volume-thresholds-december-2026",
+      "ts": 1796774231822,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to delist ZKJ, NAVX, SD and RVN spot trading pairs ",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+      "ts": 1796198422056,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to support VELODROME crypto migration",
+      "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+      "ts": 1792751410619,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "2026 Year-End Gift Announcement",
+      "url": "https://www.okx.com/en-us/help/2026",
+      "ts": 1790942784190,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX WebSocket Port 8443 Discontinuation Announcement",
+      "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
+      "ts": 1790758418444,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to delist DORA, ICX, STORJ, ZEUS and ELF spot trading pairs",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
+      "ts": 1790157613684,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to delist selected USD spot trading pair",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
+      "ts": 1790146816439,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to delist selected USD spot trading pairs",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
+      "ts": 1789038013041,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX Is Consolidating USD and USDC Spot Order Books — Effective September 30, 2026",
+      "url": "https://www.okx.com/en-us/help/okx-is-consolidating-usd-and-usdc-spot-order-books-effective-september-30-2026",
+      "ts": 1788359156370,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "Notice: Fee Update for USDT-USD, USDG-USDT and RLUSD-USDT — Effective September 1, 2026",
+      "url": "https://www.okx.com/en-us/help/notice-fee-update-for-usdt-usd-usdg-usdt-rlusd-usdt-effective-sept-1",
+      "ts": 1787071762027,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to delist GODS, PRCL and DUCK spot trading pairs",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-gods-prcl-and-duck-spot-trading-pairs",
+      "ts": 1786089609991,
+      "source": "OKX 公告"
+    }
+  ],
+  "uniBurn": null,
+  "uniProto": {
+    "fees": {
+      "total24h": 1967444,
+      "total7d": 9749310.32,
+      "total30d": 50597738.199999996
+    },
+    "revenue": {
+      "total24h": 180265,
+      "total7d": 1039765,
+      "total30d": 6341761
+    },
+    "volume": {
+      "total24h": 1687829966,
+      "total7d": 9618330524.650002,
+      "total30d": 53313568371.58
+    },
+    "tvlUsd": 2602433739
+  },
+  "solStatus": "All Systems Operational"
+}
