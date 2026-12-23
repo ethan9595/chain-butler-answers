@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798043421003,
+  "publishedAt": 1798045185065,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.79749266696345,
-    "ethPct": 10.489612590907289,
-    "totalMcapUsd": 1748368490637.1584,
-    "totalMcapChange24hPct": -1.0454947341617893
+    "btcPct": 53.80711223198882,
+    "ethPct": 10.5147688275573,
+    "totalMcapUsd": 1752682473628.7927,
+    "totalMcapChange24hPct": -0.8491790749341019
   },
   "gov": [
     {
@@ -168,93 +168,105 @@
   ],
   "cryptoNews": [
     {
-      "title": "美国能源信息署：墨西哥湾沿岸炼油厂最新一周开工率升至历史高位。",
-      "url": "https://flash.jin10.com/detail/20261224002753789800",
-      "ts": 1798043273000,
+      "title": "Arkham 上线跨链桥追踪功能，支持 15 座桥",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151022",
+      "ts": 1798045143094,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【阿斯麦拟游说美国修改MATCH法案】金十数据12月24日讯，据CNBC报道，荷兰光刻机制造商阿斯麦(ASML.O)正计划游说美国国会议员，要求修改MATCH法案的实施机制，以保护其已在海外部署的设备。知情人士称，阿斯麦希望获得继续维护海外设备的权利，并争取逐案申请出口许可，而非面临全面销售禁令。MATCH法案目前拟限制阿斯麦向海外出售部分较低端芯片制造设备，并禁止其为现有设备提供维护服务。分析师指出，相比未来设备销售受限，无法继续维护海外现有设备可能是阿斯麦面临的更大风险。阿斯麦股价周二下跌超4%，第四季度累计下跌超25%。",
+      "url": "https://flash.jin10.com/detail/20261224005658992800",
+      "ts": 1798045018000,
       "source": "金十快訊"
     },
     {
-      "title": "加拿大外交部：驻基辅的所有加拿大工作人员均安全，已全部确认下落。",
-      "url": "https://flash.jin10.com/detail/20261224002737139800",
-      "ts": 1798043257000,
+      "title": "巨鲸解除质押 23.55 万枚 HYPE，价值约 1575 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151021",
+      "ts": 1798044834418,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美国能源信息署：美国炼油厂最新一周开工率升至1998年9月以来最高水平。",
+      "url": "https://flash.jin10.com/detail/20261224005349578800",
+      "ts": 1798044829000,
       "source": "金十快訊"
     },
     {
-      "title": "加拿大外交部：俄罗斯周二发动的无人机袭击损坏了基辅一处安置加拿大政府人员的建筑。",
-      "url": "https://flash.jin10.com/detail/20261224002702623800",
-      "ts": 1798043222000,
+      "title": "伊斯兰革命卫队：两艘油轮在未经许可的情况下使用船对船方式转运原油，因触雷发生爆炸并起火。加上这两起事件，该水道发生爆炸的油轮数量现已达到四艘。",
+      "url": "https://flash.jin10.com/detail/20261224005227556800",
+      "ts": 1798044747000,
       "source": "金十快訊"
     },
     {
-      "title": "<b>安全和港口消息人士称，伊拉克巴士拉港附近第三艘油轮遭袭。</b>",
-      "url": "https://flash.jin10.com/detail/20261224002617697800",
-      "ts": 1798043177000,
+      "title": "美国至12月18日当周EIA天然气库存将于十分钟后公布。",
+      "url": "https://flash.jin10.com/detail/20261224005000000800",
+      "ts": 1798044600000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十图示：2026年12月23日（周三）球股市指数-欧洲市场",
+      "url": "https://flash.jin10.com/detail/20261224004550786800",
+      "ts": 1798044350000,
       "source": "金十快訊"
     },
     {
-      "title": "<b>美国能源信息署：最新一周美国炼油厂原油总投入量升至2019年12月以来最高水平。</b>",
-      "url": "https://flash.jin10.com/detail/20261224002610064800",
-      "ts": 1798043170000,
+      "title": "Meta Platforms(META.O)敦促YouTube等同行采取同等力度的青少年保护措施。",
+      "url": "https://flash.jin10.com/detail/20261224004513565800",
+      "ts": 1798044313000,
       "source": "金十快訊"
     },
     {
-      "title": "欧洲央行执委施纳贝尔：央行过晚才认识到通胀压力。",
-      "url": "https://flash.jin10.com/detail/20261224002027512800",
-      "ts": 1798042827000,
+      "title": "Meta Platforms(META.O)将于明年2月为Instagram青少年账户设定默认每日2小时使用限制。",
+      "url": "https://flash.jin10.com/detail/20261224004455823800",
+      "ts": 1798044295000,
       "source": "金十快訊"
     },
     {
-      "title": "巴西候任财政部长特拉布科：费利佩·萨尔托将出任财政部国库秘书，塞缪尔·佩索阿将出任经济政策秘书。",
-      "url": "https://flash.jin10.com/detail/20261224001334720800",
-      "ts": 1798042414000,
+      "title": "据纽约时报：美国正加紧策划对古巴可能实施的秘密打击。",
+      "url": "https://flash.jin10.com/detail/20261224004326010800",
+      "ts": 1798044206000,
       "source": "金十快訊"
     },
     {
-      "title": "【乌称俄军持续袭击基辅 已致6死多伤】金十数据12月24日讯，当地时间23日，乌克兰基辅市市长克利奇科通报称，自22日晚以来，俄军使用各类无人机和导弹持续袭击乌克兰首都基辅，当地住宅楼及其他基础设施等遭到破坏。克利奇科称，仅23日白天，俄军袭击已导致基辅6人死亡，另有10人受伤。",
-      "url": "https://flash.jin10.com/detail/20261224001210647800",
-      "ts": 1798042330000,
+      "title": "白俄罗斯总统卢卡申科签署法令，批准2027年立法草案编制计划。",
+      "url": "https://flash.jin10.com/detail/20261224004137064800",
+      "ts": 1798044097000,
       "source": "金十快訊"
     },
     {
-      "title": "也门政府军：在塔伊兹前线有221名胡塞武装成员被击毙，在该地区摧毁了36辆胡塞车辆和作战小组。",
-      "url": "https://flash.jin10.com/detail/20261224001050844800",
-      "ts": 1798042250000,
+      "title": "德国DAX30指数12月23日（周三）收盘上涨353.79点，涨幅1.36%，报26305.01点；<br/>英国富时100指数12月23日（周三）收盘上涨107.22点，涨幅0.99%，报10909.54点；<br/>法国CAC40指数12月23日（周三）收盘上涨88.59点，涨幅1.07%，报8355.68点；<br/>欧洲斯托克50指数12月23日（周三）收盘上涨70.12点，涨幅1.14%，报6243.15点；<br/>西班牙IBEX35指数12月23日（周三）收盘上涨173.36点，涨幅0.90%，报19472.66点；<br/>意大利富时MIB指数12月23日（周三）收盘上涨545.63点，涨幅1.08%，报51181.00点。",
+      "url": "https://flash.jin10.com/detail/20261224004032035800",
+      "ts": 1798044032000,
       "source": "金十快訊"
     },
     {
-      "title": "据以色列今日报：以色列官员称，预计未来几周不会发生涉及伊朗的打击。",
-      "url": "https://flash.jin10.com/detail/20261224001020585800",
-      "ts": 1798042220000,
+      "title": "委内瑞拉航运业大亨鲁佩蒂还表示，如果举行选举，他计划竞选委内瑞拉拉瓜伊拉州（La Guaira）州长。",
+      "url": "https://flash.jin10.com/detail/20261224003852136800",
+      "ts": 1798043932000,
       "source": "金十快訊"
     },
     {
-      "title": "也门政府军：对胡塞武装进行了913次打击，包括80次空袭。在最新的打击中消灭了649名胡塞领导人和成员。",
-      "url": "https://flash.jin10.com/detail/20261224000610824800",
-      "ts": 1798041970000,
+      "title": "委内瑞拉航运业大亨鲁佩蒂表示，委内瑞拉目前每月石油焦出口量已降至5万至10万吨，而在其公司主导相关贸易时期，月出口量曾达到60万吨。",
+      "url": "https://flash.jin10.com/detail/20261224003843914800",
+      "ts": 1798043923000,
       "source": "金十快訊"
     },
     {
-      "title": "【应对恶劣天气 美国新泽西州将进入紧急状态】金十数据12月24日讯，当地时间12月23日，美国新泽西州州长米姬·谢里尔宣布，该州将于当天22时起进入全州紧急状态，以应对未来两天可能出现的强降雨、大风及洪水等恶劣天气。",
-      "url": "https://flash.jin10.com/detail/20261224000423015800",
-      "ts": 1798041863000,
+      "title": "委内瑞拉航运业大亨威尔默·鲁佩蒂（Wilmer Ruperti）表示，他于3月遭情报警察拘押，此前他曾试图从委内瑞拉国家石油公司（PDVSA）追回6.1亿美元欠款。",
+      "url": "https://flash.jin10.com/detail/20261224003834959800",
+      "ts": 1798043914000,
       "source": "金十快訊"
     },
     {
-      "title": "SpaceX(SPCX.O)：已就“星链”在乌克兰相关事宜，以两党方式向国会两院议员及相关委员会成员进行了全面通报。",
-      "url": "https://flash.jin10.com/detail/20261224000217894800",
-      "ts": 1798041737000,
+      "title": "美国能源信息署：最新一周成品车用汽油出口量降至2025年8月以来最低。",
+      "url": "https://flash.jin10.com/detail/20261224003823180800",
+      "ts": 1798043903000,
       "source": "金十快訊"
     },
     {
-      "title": "俄罗斯截至12月21日当周消费者价格环比上涨0.26%。",
-      "url": "https://flash.jin10.com/detail/20261224000148887800",
-      "ts": 1798041708000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "俄罗斯截至12月21日当周年初至今消费者价格上涨7.82%。",
-      "url": "https://flash.jin10.com/detail/20261224000138499800",
-      "ts": 1798041698000,
+      "title": "据CNBC：阿斯麦(ASML.O)寻求的具体变更与其维修价值数亿美元设备的能力有关。",
+      "url": "https://flash.jin10.com/detail/20261224003706484800",
+      "ts": 1798043826000,
       "source": "金十快訊"
     },
     {
@@ -333,18 +345,6 @@
       "title": "Blockaid 向 CFTC 提交加密市场链上安全建议",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151008",
       "ts": 1798036765347,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美股开盘三大股指小幅低开，医疗板块领涨，Strategy 低开 0.88%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151007",
-      "ts": 1798036732155,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "香港证监会：从事虚拟资产相关活动的持牌人士须通过考试，每项活动须有至少两名合格负责人员监督",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151006",
-      "ts": 1798036683706,
       "source": "TechFlow 快訊"
     }
   ],
@@ -12584,12 +12584,12 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116253734.57028441,
-    "netSupply": 883746265.4297156,
+    "deadBalance": 116257734.57028443,
+    "netSupply": 883742265.4297156,
     "burnPrevDay": 40000,
     "burn7d": 328153.3564814776,
     "burn30d": 1742153.3564814776,
-    "annualPct": 2.3984485139768186,
+    "annualPct": 2.39845936985011,
     "circulating": null
   },
   "uniProto": {
@@ -12608,7 +12608,7 @@
       "total7d": 9618330928.650002,
       "total30d": 53313568775.58
     },
-    "tvlUsd": null
+    "tvlUsd": 2595376421
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12620,26 +12620,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-22"
     },
     "dominance": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12649,19 +12649,20 @@
       "latestTs": 1797330956253
     },
     "cryptoNews": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 15,
-        "TechFlow 快訊": 15
+        "TechFlow 快訊": 15,
+        "金十快訊": 14,
+        "金十快訊・重要": 1
       },
-      "latestTs": 1798043273000,
+      "latestTs": 1798045143094,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "經濟日曆多源合併",
       "count": 31,
       "stale": false,
@@ -12675,7 +12676,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "經濟日曆累積合併",
       "count": 1081,
       "stale": false,
@@ -12686,19 +12687,19 @@
       "latestTs": 1799884200000
     },
     "uniBurn": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798043421003,
+      "fetchedAt": 1798045185065,
       "source": "Solana status",
       "count": 1,
       "stale": false
