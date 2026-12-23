@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798017044591,
+  "publishedAt": 1798031588505,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.919089819104556,
-    "ethPct": 10.544918961536624,
-    "totalMcapUsd": 1760371930577.7566,
-    "totalMcapChange24hPct": 1.4529321898051624
+    "btcPct": 53.91469746159218,
+    "ethPct": 10.548391377547329,
+    "totalMcapUsd": 1758730739303.5483,
+    "totalMcapChange24hPct": 0.2846422721843906
   },
   "gov": [
     {
@@ -168,183 +168,183 @@
   ],
   "cryptoNews": [
     {
-      "title": "【浙江荣泰：实控人协议转让5%股份事项签署补充协议】金十数据12月23日讯，浙江荣泰公告，公司控股股东、实控人葛泰荣拟向杭州产投致兴协议转让所持公司2364.30万股无限售流通股，占公司总股本5.00%，转让价46.017元/股，转让对价10.88亿元。近日各方签署补充协议，明确标的股份由浙江富浙管理的“富浙-产投致兴”证券账户实际受让，转让股份数量、价格等核心条款不变。本次转让未触及要约收购，不导致公司控制权变更，尚需完成合规确认、过户登记等程序，实施存在不确定性。",
-      "url": "https://flash.jin10.com/detail/20261223170855872800",
-      "ts": 1798016935000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "长荣航空 ：向波音(BA.N)购买16架787-9客机，交易金额67.57亿美元。",
-      "url": "https://flash.jin10.com/detail/20261223170853639800",
-      "ts": 1798016933000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "沙特领导的联军称，防空部队拦截并摧毁了一架飞往利雅得地区的胡塞武装无人机。",
-      "url": "https://flash.jin10.com/detail/20261223170659631800",
-      "ts": 1798016819000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据韩国媒体报道，三星电子和SK海力士已将其与全球科技巨头的长期存储芯片供应协议的最长期限从5年延长至7年。",
-      "url": "https://flash.jin10.com/detail/20261223170619184800",
-      "ts": 1798016779000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【智微智能：向特定对象发行股票申请获深交所审核通过】金十数据12月23日讯，智微智能公告，公司于2026年12月23日收到深交所上市审核中心出具的《关于深圳市智微智能科技股份有限公司申请向特定对象发行股票的审核中心意见告知函》，深交所上市审核中心对公司2026年度向特定对象发行股票的申请文件进行了审核，认为公司符合发行条件、上市条件和信息披露要求，后续深交所将按规定报中国证监会履行相关注册程序。本次向特定对象发行股票事项尚需经中国证监会同意注册后方可实施。",
-      "url": "https://flash.jin10.com/detail/20261223170550812800",
-      "ts": 1798016750000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【上交所：春节2月5日至2月13日休市 2月15日开市】金十数据12月23日讯，上交所公布2027年部分节假日休市安排。春节2月5日（周五）至2月13日（周六）休市，2月15日（周一）起照常开市。另外，1月31日（周日）、2月14日（周日）为周末休市。",
-      "url": "https://flash.jin10.com/detail/20261223170242139800",
-      "ts": 1798016562000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "乌克兰议会议员阿拉哈米亚：乌克兰正与美国和俄罗斯讨论在新年后扩大交换战俘的类别。",
-      "url": "https://flash.jin10.com/detail/20261223170148894800",
-      "ts": 1798016508000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "伦敦金属交易所（LME）：铝库存增加5600吨，铜库存减少25吨，锌库存减少1425吨，锡库存减少30吨，铅库存减少1950吨，镍库存减少2274吨。",
-      "url": "https://flash.jin10.com/detail/20261223170148825800",
-      "ts": 1798016508000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "深交所：春节2月5日至2月13日休市 2月15日起开市",
-      "url": "https://flash.jin10.com/detail/20261223170055025800",
-      "ts": 1798016455000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "瑞士12月ZEW经济现况指数 31.3，前值22.8。",
-      "url": "https://flash.jin10.com/detail/20261223170028282800",
-      "ts": 1798016428000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "<b>瑞士12月ZEW投资者信心指数 9.8，前值2.3。</b>",
-      "url": "https://flash.jin10.com/detail/20261223170019838800",
-      "ts": 1798016419000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【荣昌生物：拟与关联方签署RCZY-690全球独家许可协议】金十数据12月23日讯，荣昌生物(09995.HK)发布须予披露交易公告，公司于2026年11月9日（交易时段后）与一家由中国控股股东控制的制药平台（关联方）订立《许可协议》，获得靶向泛RAS/泛KRAS的I期临床小分子抑制剂RCZY-690的全球独家开发、制造及商业化权利。该交易构成持续关连交易，已获香港联交所就上市规则第14A.52条及第14A.70(13)条豁免，并须经独立股东批准。交易对价包括：首付款人民币5000万元；研发及销售里程碑付款最高达人民币1.34亿元；以及分层特许权使用费（费率3%至7%）。协议尚处审批及执行阶段，实际支付金额取决于各里程碑达成情况。",
-      "url": "https://flash.jin10.com/detail/20261223170016036800",
-      "ts": 1798016416000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【长荣航空：拟斥资不超过67.57亿美元购买16架波音787-9客机】金十数据12月23日讯，长荣航空公告，计划向美国波音公司购买16架787-9型客机，交易总金额不超过67.57亿美元。长荣航空表示，此次采购是出于营运需求，交易将通过议价方式进行，价格参考市场行情。",
-      "url": "https://flash.jin10.com/detail/20261223165902757800",
-      "ts": 1798016342000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【京东方A：已有24层玻璃基封装载板产出并送样 客样已通过相关信赖性测试】金十数据12月23日讯，京东方A在投资者关系活动中表示，目前，公司试验线已实现全自动化设备通线，已有超过100×100mm尺寸的24层玻璃基封装载板产出并送样，客样已通过了相关信赖性测试。",
-      "url": "https://flash.jin10.com/detail/20261223165851195800",
-      "ts": 1798016331000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "德国竞争管理机构：批准特斯拉(TSLA.O)收购机床制造商EMAG集团部分资产。",
-      "url": "https://flash.jin10.com/detail/20261223165608245800",
-      "ts": 1798016168000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "币安合约将于 12月 29 日下架 FLEXUSDT TradFi U 本位永续合约",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150956",
-      "ts": 1798015830099,
+      "title": "QCP：比特币现货 ETF 五个交易日净流出 8.258 亿美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150989",
+      "ts": 1798031501064,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "Asset Management One 与 Ondo 签署 ETF 代币化合…",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150955",
-      "ts": 1798015484142,
+      "title": "【期货热点追踪】印尼棕榈油10月出口骤降34.8%却难撼价格高位？单门户出口新政重塑贸易流，政策巨变与生柴需求交织，棕榈油后市将如何演绎？",
+      "url": "https://flash.jin10.com/detail/20261223210729050800",
+      "ts": 1798031249000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "最高12亿元！千亿稀土龙头控股股东拟大手笔增持 | 盘后公告精选",
+      "url": "https://flash.jin10.com/detail/20261223210608458800",
+      "ts": 1798031168000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十图示：2026年12月23日（周三）投机情绪指数",
+      "url": "https://flash.jin10.com/detail/20261223210556880800",
+      "ts": 1798031156000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "贝莱德向 Coinbase Prime 转入约 2.17 万枚 ETH",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150988",
+      "ts": 1798031155916,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "巨鲸 6 日内从 OKX 提取近 2 万枚 ZEC",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150954",
-      "ts": 1798015465339,
+      "title": "泽连斯基签署乌克兰虚拟资产流通监管法案",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150987",
+      "ts": 1798031105543,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "7 大机构展望下的加密行业：2027 年，机会在哪里？",
-      "url": "https://www.techflowpost.com/zh-CN/article/36360",
-      "ts": 1798015189540,
+      "title": "谢家印：Omnibus 托管模式，安全和交易体验两手抓",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150986",
+      "ts": 1798030989553,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "路透调查：预计到2027年底俄罗斯关键利率将降至13%（前次调查为12.25%）。预计美元兑俄罗斯卢布12个月后将走弱至90（前次调查为92）。预计俄罗斯经济2027年增长1.1%。",
+      "url": "https://flash.jin10.com/detail/20261223210146016800",
+      "ts": 1798030906000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "波罗的海干散货运价指数跌0.55%，至3259点。",
+      "url": "https://flash.jin10.com/detail/20261223210021714800",
+      "ts": 1798030821000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "乌克兰基辅市军事管理部门称，俄罗斯导弹袭击基辅造成五人死亡。",
+      "url": "https://flash.jin10.com/detail/20261223210015520800",
+      "ts": 1798030815000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "夜盘开盘，国内期货主力合约跌多涨少，SC原油跌超3%，液化石油气（LPG）、燃料油、纯苯、乙二醇（EG）跌近3%，沥青、低硫燃料油（LU）、苯乙烯（EB）跌超2%。涨幅方面，焦煤涨超1%，菜油、焦炭涨近1%。",
+      "url": "https://flash.jin10.com/detail/20261223210003084800",
+      "ts": 1798030803000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "HappyWan 视频模型系列登陆 B.AI API，调用享低至 8 折优惠",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150985",
+      "ts": 1798030684318,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "据美国国家公共电台NPR：美国民主党人要求监察机构调查美国统计数据完整性和独立性问题。",
+      "url": "https://flash.jin10.com/detail/20261223205346612800",
+      "ts": 1798030426000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "今晚 PCE 揭晓，国际金先看哪一项？",
+      "url": "https://flash.jin10.com/detail/20261223205211194800",
+      "ts": 1798030331000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "AI研究突破引发恐慌，企业拟半年内紧急摆脱现代加密技术依赖",
+      "url": "https://flash.jin10.com/detail/20261223205150604800",
+      "ts": 1798030310000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【克里姆林宫：只要乌克兰遵守停火协议，俄方也将执行节日期间停火安排】金十数据12月23日讯，克里姆林宫发言人佩斯科夫周三表示，俄罗斯将遵守即将与乌克兰实施的节日停火安排，只要乌方同样遵守，停火就能够实现。此次为期48小时的停火预计于周三格林威治时间21:00（北京时间周四凌晨5:00）正式生效，双方均已承诺遵守。佩斯科夫表示：“俄方将按计划实施停火。如果乌克兰方面也遵守停火协议，那么停火就能够维持。”佩斯科夫警告称，如果乌克兰试图破坏停火，俄罗斯军方将立即作出“大规模回应”。",
+      "url": "https://flash.jin10.com/detail/20261223204933036800",
+      "ts": 1798030173000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "土耳其将向北约盟国罗马尼亚出售军舰和无人机防御系统。",
+      "url": "https://flash.jin10.com/detail/20261223204738873800",
+      "ts": 1798030058000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "SOL Strategies 2026 财年净亏损 1.021 亿加元，可转换票据违约已获豁免",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150984",
+      "ts": 1798030018921,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美股盘前：三大股指期货微涨，稀土股大涨，市场静待 11 月 PCE 与 GDP 数据",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150983",
+      "ts": 1798029993693,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【美的集团：何享健拟向广东辰略协议转让0.4%股份，转让价每股94.68元】金十数据12月23日讯，美的集团公告，公司实际控制人何享健先生拟通过协议转让方式向其控制的广东辰略企业管理有限公司转让3000万股公司A股股票，约占公司总股本的0.4%，转让价格为每股A股人民币94.68元，股份转让款合计为人民币28.4亿元。广东辰略系何享健先生为支持美的集团原创性科研而设立，主要目的为持有标的股份并管理其分红收益，何享健先生拟通过广东辰略将标的股份对应的权益永续用于支持与美的集团相关的基础研究和原创性科研项目及科研人员。本次协议转让系公司实际控制人及其一致行动人之间的内部转让，属于同一控制下的协议转让，不涉及向市场减持，未触及要约收购，转让完成后公司控股股东及实际控制人不变。",
+      "url": "https://flash.jin10.com/detail/20261223204616889800",
+      "ts": 1798029976000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "今晚 PCE 揭晓，国际金先看哪一项？",
+      "url": "https://flash.jin10.com/detail/20261223204440065800",
+      "ts": 1798029880000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Aster 提出 $ASTER 代币经济模型升级提案，拟强化结构性通缩",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150982",
+      "ts": 1798029659593,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "越南检方起诉两名韩国籍男子，被控杀害老板并劫走逾 28 万枚 USDT",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150981",
+      "ts": 1798028912864,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "某交易者近三周 29 笔交易全胜，现持有 350 枚 BTC 多单",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150980",
+      "ts": 1798028340758,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "以太坊基金会发布 AI 基准 EthBench，衡量 AI 对以太坊的理解程度",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150979",
+      "ts": 1798027018139,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "2026 AI 大清洗：模型成了快消品，算力不养旧旗舰",
+      "url": "https://www.techflowpost.com/zh-CN/article/36366",
+      "ts": 1798026678768,
       "source": "TechFlow"
     },
     {
-      "title": "Remixpoint 追加购入 8.09 枚比特币，耗资 6000 万日元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150953",
-      "ts": 1798015119891,
+      "title": "Glassnode：传统金融永续合约成交量占比升至 24%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150978",
+      "ts": 1798026410911,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "美股 AI 新叙事：盘点八大安全赛道及潜在投资机会",
-      "url": "https://www.techflowpost.com/zh-CN/article/36359",
-      "ts": 1798014988958,
-      "source": "TechFlow"
-    },
-    {
-      "title": "Moderna 年内涨约 745%，领跑标普 500",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150952",
-      "ts": 1798014749955,
+      "title": "Lookonchain：Paribu 热钱包被盗约 1358 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150977",
+      "ts": 1798026085113,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "Cregis 为跨境支付服务商 DukPay 提供数字资产基础设施服务",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150951",
-      "ts": 1798013916631,
+      "title": "Bitget 开启 rToken 百亿交易巅峰赛，解锁 66,666 USDT 等值苹果股票",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150976",
+      "ts": 1798025963787,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "一句“最精密”，被炒成了超级利好",
-      "url": "https://www.techflowpost.com/zh-CN/article/36358",
-      "ts": 1798013913647,
-      "source": "TechFlow"
-    },
-    {
-      "title": "韩安全机构发现冒充 Anthropic 招聘的钓鱼攻击",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150950",
-      "ts": 1798013607916,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Bithumb 将上线 DGAI 的韩元交易对",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150949",
-      "ts": 1798012619923,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "OpenAI 将于明日退役 GPT-5.6 Sol、Terra，上线仅 167 天",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150948",
-      "ts": 1798012565613,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "德国软件巨头 SAP 将以约 30 亿美元收购法国企业规划平台 Pigment",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150947",
-      "ts": 1798012197123,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Brian Armstrong：量子计算暂无直接威胁，Coinbase 正推进升级",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150946",
-      "ts": 1798011768278,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "韩国 FIU 拟扩大涉民生犯罪账户冻结范围，强化数字资产反洗钱监管",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/150945",
-      "ts": 1798011633277,
+      "title": "盖洛普调查：71%美国人反对在住所附近建 AI 数据中心",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/150975",
+      "ts": 1798025915020,
       "source": "TechFlow 快訊"
     }
   ],
@@ -421,7 +421,7 @@
       "ts": 1798032600000,
       "impact": "高",
       "star": 5,
-      "forecast": "3.3%",
+      "forecast": "3.4%",
       "previous": "3.3%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -443,7 +443,7 @@
       "ts": 1798032600000,
       "impact": "中",
       "star": 3,
-      "forecast": "-0.5%",
+      "forecast": "-0.6%",
       "previous": "0.2%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -498,7 +498,7 @@
       "ts": 1798032600000,
       "impact": "中",
       "star": 3,
-      "forecast": "0%",
+      "forecast": "0.1%",
       "previous": "0.3%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -509,7 +509,7 @@
       "ts": 1798032600000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "3.7%",
       "previous": "3.8%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -9412,7 +9412,7 @@
       "star": 2,
       "forecast": "—",
       "previous": "-0.9%",
-      "actual": "—",
+      "actual": "-6%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9454,7 +9454,7 @@
       "ts": 1798032600000,
       "impact": "高",
       "star": 5,
-      "forecast": "3.3%",
+      "forecast": "3.4%",
       "previous": "3.3%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -9476,7 +9476,7 @@
       "ts": 1798032600000,
       "impact": "中",
       "star": 3,
-      "forecast": "-0.5%",
+      "forecast": "-0.6%",
       "previous": "0.2%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -9531,7 +9531,7 @@
       "ts": 1798032600000,
       "impact": "中",
       "star": 3,
-      "forecast": "0%",
+      "forecast": "0.1%",
       "previous": "0.3%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -9542,7 +9542,7 @@
       "ts": 1798032600000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "3.7%",
       "previous": "3.8%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -9662,7 +9662,7 @@
       "ts": 1798038000000,
       "impact": "低",
       "star": 2,
-      "forecast": "0.66",
+      "forecast": "0.652",
       "previous": "0.701",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -9684,7 +9684,7 @@
       "ts": 1798039800000,
       "impact": "低",
       "star": 2,
-      "forecast": "—",
+      "forecast": "-0.3",
       "previous": "-2.074",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -10620,7 +10620,7 @@
       "impact": "低",
       "star": 2,
       "forecast": "—",
-      "previous": "—",
+      "previous": "-6%",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
@@ -12912,11 +12912,11 @@
       "total30d": 6341761
     },
     "volume": {
-      "total24h": 1593882261,
+      "total24h": 1501426576,
       "total7d": 9618330928.650002,
       "total30d": 53313568775.58
     },
-    "tvlUsd": 2594383236
+    "tvlUsd": 2595231963
   },
   "solStatus": "All Systems Operational"
 }
