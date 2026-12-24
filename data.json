@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798147829888,
+  "publishedAt": 1798149588691,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.224043310691314,
-    "ethPct": 10.509824395047497,
-    "totalMcapUsd": 1798656507520.469,
-    "totalMcapChange24hPct": -0.9316050282309049
+    "btcPct": 54.2382453227838,
+    "ethPct": 10.511288400798025,
+    "totalMcapUsd": 1800514340504.4158,
+    "totalMcapChange24hPct": -0.7769026877439327
   },
   "gov": [
     {
@@ -168,6 +168,30 @@
   ],
   "cryptoNews": [
     {
+      "title": "美国 2026 年新企业申请数量创纪录",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151145",
+      "ts": 1798149556796,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美国联邦航空管理局对达美航空(DAL.N)868航班事件展开调查。",
+      "url": "https://flash.jin10.com/detail/20261225055225605800",
+      "ts": 1798149145000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月24日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 乌克兰军方：迄今已记录到俄方违反停火协议超过100次。</span><br/><span class=\"section-news\">2. 泽连斯基称尽管俄方违反停火协议，乌克兰前线大部分地区仍基本平静。</span><br/><span class=\"section-news\">3. 俄罗斯国防部：已记录到乌克兰346次违反停火协议。乌克兰部队继续发动炮击和无人机袭击。</span><br/><b>和平谈判：</b><br/><span class=\"section-news\">1. 普京：俄乌首轮节日停火总体得到遵守，仅发生轻微违规。</span><br/><span class=\"section-news\">2. 乌克兰总统泽连斯基：如果停火之后不再重返战争，那就更好了。</span><br/><span class=\"section-news\">3. 一名乌克兰高级官员表示，美国已启动针对圣诞停火的监督机制。</span><br/><span class=\"section-news\">4. 特朗普：俄乌圣诞停火现已生效。预计乌克兰和俄罗斯将在停火期间全面履行各自承诺。</span><br/><span class=\"section-news\">5. 克里姆林宫：（就美国启动乌克兰停火监督机制）我们对此并不知情。已达成三项停火协议，未作出其他决定。</span><br/><span class=\"section-news\">6. 欧洲多国领导人声明：乌克兰停火是迈向更持久和平的独特机遇。呼吁在陆地、空中和海上实现全面、持续的停火，覆盖12月24日至1月8日的整个假期期间。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 俄外交部无限期禁止16名外国人入境俄罗斯。</span><br/><span class=\"section-news\">2. 据悉土耳其拟向印尼转让俄制S-400导弹系统。</span><br/><span class=\"section-news\">3. 比利时将10架F-16战机的所有权移交给乌克兰。</span><br/><span class=\"section-news\">4. 美国拟从欧盟禁止俄罗斯液化天然气中获取450亿美元收益。</span><br/><span class=\"section-news\">5. 乌总理：在英国担保下已获世行拨款12亿美元，资金已入预算。</span><br/><span class=\"section-news\">6. 乌克兰副总理：被冻结俄资产应优先用于满足乌方战争资金需求。</span><br/><span class=\"section-news\">7. 波兰军备部门签署合同采购46部火控雷达。</span><br/><span class=\"section-news\">8. 波兰计划将无人机探测系统覆盖范围扩大至波兰与俄罗斯、白俄罗斯、乌克兰接壤的所有边境地段。</span>",
+      "url": "https://flash.jin10.com/detail/20261225053216724800",
+      "ts": 1798147936000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据以色列第12频道：以色列外长拉皮德表示预计将在下个月前往美国。",
+      "url": "https://flash.jin10.com/detail/20261225053213836800",
+      "ts": 1798147933000,
+      "source": "金十快訊"
+    },
+    {
       "title": "【强风暴席卷美国多地 超24万用户断电 数千架次航班延误】金十数据12月25日讯，当地时间12月24日获悉，一场强风暴正席卷美国多地，给出行带来影响。美国东海岸是此次风暴的主要影响区域，强降雨和大风天气造成大范围停电和航班延误。数据显示，截至美东时间当天上午，全美有超过24万用户断电。此外，航班延误和取消数量激增，尤其是在美国东北部地区。数据显示，截至当日，美国国内及国际航班中已有超过4200架次延误，另有约550架次航班被取消。",
       "url": "https://flash.jin10.com/detail/20261225052302133800",
       "ts": 1798147382000,
@@ -246,28 +270,10 @@
       "source": "金十快訊"
     },
     {
-      "title": "伊拉克政府发言人：近期油轮屡遭袭击给伊拉克造成的损失已超过7亿美元。",
-      "url": "https://flash.jin10.com/detail/20261225042448447800",
-      "ts": 1798143888000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【知名科技投资人将网络安全列为2027年首选投资方向】金十数据12月25日讯，据CNBC报道，一位早期投资爱彼迎和Shopify而闻名的科技投资人，将网络安全列为新一年最看好的投资领域。FirstMark Capital创始人兼合伙人里克·海茨曼表示，随着人工智能技术的发展，网络攻击的实施成本和门槛不断降低，因此他已在网络安全领域进行了大规模布局。他周二表示：“AI不仅能为人们提供助力，也会成为不法分子的工具。因此，网络攻防将演变成一场‘间谍对间谍’的较量，尤其是在企业仍使用老旧系统的情况下。传统信息管理系统将持续遭受攻击，即使是我们投资的新兴企业，也已经发现网络攻击数量有所增加。”",
-      "url": "https://flash.jin10.com/detail/20261225042217248800",
-      "ts": 1798143737000,
-      "source": "金十快訊"
-    },
-    {
       "title": "@russ_brian：2027 年更看好 ETH，认为 HYPE 持仓过度",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151143",
       "ts": 1798143234404,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "<b>据阿拉伯媒体报道，伊拉克朱尔夫萨哈尔未发生空袭。两辆隶属于伊拉克什叶派民兵武装“真主旅”的汽车起火系其试图靠近输油管道所致。</b>",
-      "url": "https://flash.jin10.com/detail/20261225040643097800",
-      "ts": 1798142803000,
-      "source": "金十快訊"
     },
     {
       "title": "SOL 突破 60 美元，24 小时涨幅 0.66%",
@@ -339,12 +345,6 @@
       "title": "机构：美股圣诞节前小幅走高，有望迎来“圣诞老人行情”",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151131",
       "ts": 1798123542435,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "机构：美股圣诞节前小幅走高，有望迎来“圣诞老人行情”",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151130",
-      "ts": 1798123518173,
       "source": "TechFlow 快訊"
     }
   ],
@@ -12791,11 +12791,11 @@
       "total30d": 6212028
     },
     "volume": {
-      "total24h": 1296134295.01,
+      "total24h": 1313583312.01,
       "total7d": 9140792325.14,
       "total30d": 52424263671.58
     },
-    "tvlUsd": null
+    "tvlUsd": 2629622744
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12807,26 +12807,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12836,19 +12836,19 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 15,
-        "TechFlow 快訊": 15
+        "TechFlow 快訊": 15,
+        "金十快訊": 15
       },
-      "latestTs": 1798147382000,
+      "latestTs": 1798149556796,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "經濟日曆多源合併",
       "count": 21,
       "stale": false,
@@ -12862,7 +12862,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "經濟日曆累積合併",
       "count": 1108,
       "stale": false,
@@ -12873,19 +12873,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798147829888,
+      "fetchedAt": 1798149588691,
       "source": "Solana status",
       "count": 1,
       "stale": false
