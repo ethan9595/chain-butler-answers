@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798097525564,
+  "publishedAt": 1798099354477,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.92573676372869,
-    "ethPct": 10.630172073620846,
-    "totalMcapUsd": 1782824789497.9026,
-    "totalMcapChange24hPct": -1.7301782382483637
+    "btcPct": 53.916637063341,
+    "ethPct": 10.634694432180217,
+    "totalMcapUsd": 1781306557717.6628,
+    "totalMcapChange24hPct": -1.6745502595859898
   },
   "gov": [
     {
@@ -168,6 +168,24 @@
   ],
   "cryptoNews": [
     {
+      "title": "高盛斥资约 4.49 亿美元收购韩国导航服务商 Tmap Mobility 81.5%股权",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151095",
+      "ts": 1798098559226,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "马斯克预计太阳能产品将在 12 个月内开始量产",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151094",
+      "ts": 1798098209416,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Imperial Brands 拟支持 Altria 与日本烟草 385 亿美元收购提案",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151093",
+      "ts": 1798097691972,
+      "source": "TechFlow 快訊"
+    },
+    {
       "title": "俄罗斯最大银行 Sberbank 开放加密货币交易，支持 BTC 和 ETH",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151092",
       "ts": 1798097324668,
@@ -270,12 +288,6 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "代币化股票交易集中于 15 个标的",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151080",
-      "ts": 1798086720162,
-      "source": "TechFlow 快訊"
-    },
-    {
       "title": "对话孙正义：软银大仓位押注 OpenAI 与 ARM，AI 下一局为何看好 CPU？",
       "url": "https://www.techflowpost.com/zh-CN/article/36382",
       "ts": 1798086642185,
@@ -286,18 +298,6 @@
       "url": "https://www.techflowpost.com/zh-CN/article/36381",
       "ts": 1798085665230,
       "source": "TechFlow"
-    },
-    {
-      "title": "港股收盘，MiniMax 收涨 7.39%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151079",
-      "ts": 1798085576272,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "CoinDesk：TRON 日均交易量从 1 月至 11 月增长约 11%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151078",
-      "ts": 1798085401128,
-      "source": "TechFlow 快訊"
     },
     {
       "title": "从 130 亿到 590 亿美元月支付额，稳定币过去三年发生了什么？",
@@ -494,17 +494,6 @@
       "previous": "—",
       "actual": "—",
       "source": "FXStreet 日曆"
-    },
-    {
-      "title": "日本央行行長講話",
-      "country": "日本",
-      "ts": 1798083840000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "—",
-      "previous": "—",
-      "actual": "—",
-      "source": "公開週曆（金十口徑整理）"
     },
     {
       "title": "日本東京CPI年率",
@@ -12908,7 +12897,7 @@
       "total7d": 9140792325.14,
       "total30d": 52424263671.58
     },
-    "tvlUsd": null
+    "tvlUsd": 2619135470
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12920,26 +12909,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12949,7 +12938,7 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "TechFlow／金十快訊",
       "count": 25,
       "stale": false,
@@ -12957,17 +12946,16 @@
         "TechFlow 快訊": 15,
         "TechFlow": 10
       },
-      "latestTs": 1798097324668,
+      "latestTs": 1798098559226,
       "jin10Count": 0
     },
     "econ": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "經濟日曆多源合併",
-      "count": 36,
+      "count": 35,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 35,
-        "公開週曆（金十口徑整理）": 1
+        "FXStreet 日曆": 35
       },
       "latestTs": 1799962200000,
       "jin10Count": 0,
@@ -12975,7 +12963,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "經濟日曆累積合併",
       "count": 1106,
       "stale": false,
@@ -12986,19 +12974,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798097525564,
+      "fetchedAt": 1798099354477,
       "source": "Solana status",
       "count": 1,
       "stale": false
