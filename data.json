@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798095683129,
+  "publishedAt": 1798097525564,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.88795704886955,
-    "ethPct": 10.598542920645698,
-    "totalMcapUsd": 1772577827420.326,
-    "totalMcapChange24hPct": -1.8548744532087424
+    "btcPct": 53.92573676372869,
+    "ethPct": 10.630172073620846,
+    "totalMcapUsd": 1782824789497.9026,
+    "totalMcapChange24hPct": -1.7301782382483637
   },
   "gov": [
     {
@@ -168,6 +168,12 @@
   ],
   "cryptoNews": [
     {
+      "title": "俄罗斯最大银行 Sberbank 开放加密货币交易，支持 BTC 和 ETH",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151092",
+      "ts": 1798097324668,
+      "source": "TechFlow 快訊"
+    },
+    {
       "title": "Upbit 将终止 INIT 交易支持",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151091",
       "ts": 1798095609962,
@@ -180,100 +186,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "发改委：自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元。",
-      "url": "https://flash.jin10.com/detail/20261224145918666800",
-      "ts": 1798095558000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "金十数据整理：每日电动车行业动态汇总（2026-12-24）",
-      "url": "https://flash.jin10.com/detail/20261224145837328800",
-      "ts": 1798095517000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【中荷经贸交流会暨第五届链博会荷兰推介活动举行】金十数据12月24日讯，近日，“凝聚共识加强对话深化供应链韧性”经贸交流会暨第五届链博会荷兰推介活动在阿姆斯特丹成功举办。中国驻荷兰大使申博、荷兰外交部高级政策顾问包适、荷中商务理事会主席哈克马、荷中协会主席克纳彭等出席活动。申博大使表示，中国扩大内需、推进高水平对外开放将为包括荷兰在内的各国企业创造更多机遇。2027年将迎来中荷建立大使级外交关系55周年，中方愿同荷方深化务实合作，推动双边经贸关系平衡互利发展。",
-      "url": "https://flash.jin10.com/detail/20261224145541529800",
-      "ts": 1798095341000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "COMEX黄金仅流出193盎司：1786盎司仓单却悄然注销｜黄金库存深度日报",
-      "url": "https://flash.jin10.com/detail/20261224145314331800",
-      "ts": 1798095194000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【离岸人民币兑美元升破6.69】金十数据12月24日讯，美元兑离岸人民币（USD/CNH）报6.68586，日内下跌0.36%。",
-      "url": "https://flash.jin10.com/detail/20261224145253296800",
-      "ts": 1798095173000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【外国企业对特定司美格鲁肽化合物及其下游产品提起337调查申请】金十数据12月24日讯，据中国贸易救济信息网12月24日消息，2026年12月18日，丹麦Novo Nordisk Inc根据《美国1930年关税法》第337节规定向美国国际贸易委员会提出申请，主张对美出口、在美进口及销售的特定司美格鲁肽化合物及其下游产品（Certain Semaglutide Compounds and Products Containing Same）违反了美国337条款。",
-      "url": "https://flash.jin10.com/detail/20261224144936684800",
-      "ts": 1798094976000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【京东方A：2026年第三季度以来，中小尺寸显示产品出货明显承压】金十数据12月24日讯，12月24日，京东方A发布投资者关系活动记录表。其中提到，2026年第三季度以来，存储短缺和涨价影响持续冲击消费电子行业，相应成本压力传导到消费端，引发部分产品因售价上涨导致销量同比、环比大幅回落，中小尺寸显示产品出货明显承压。",
-      "url": "https://flash.jin10.com/detail/20261224144657083800",
-      "ts": 1798094817000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "Anthropic市值重返2万亿美元！新模型引爆股价，分析师看高至200美元",
-      "url": "https://flash.jin10.com/detail/20261224144619543800",
-      "ts": 1798094779000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "Solana：2026 年已有 86 天非投票交易超 1 亿笔",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151089",
       "ts": 1798094768433,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "泰国央行：要求银行加强针对网络威胁及利用人工智能实施攻击的监测、防范和应对措施。",
-      "url": "https://flash.jin10.com/detail/20261224144529459800",
-      "ts": 1798094729000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "A股化学制药板块尾盘震荡反弹，天圣制药涨停，常山药业、赛托生物、立方制药、键凯科技、德展健康、纳微科技等跟涨。",
-      "url": "https://flash.jin10.com/detail/20261224144523111800",
-      "ts": 1798094723000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "多晶硅主力合约大幅拉升，现由跌转涨，此前一度跌超4%，现报35510元/吨。",
-      "url": "https://flash.jin10.com/detail/20261224144453997800",
-      "ts": 1798094694000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【得州由“红”变“蓝” 美司法部要查选民名单】金十数据12月24日讯，\t美国司法部23日通知华盛顿联邦地区法官斯帕克尔·苏克纳南，称计划于30日递交申请，要求得克萨斯州提交参加11月中期选举的完整选民名单。有美媒推断，共和党领导的联邦政府赶在明年1月得州向民主党移交权力前要求获取关键选民数据，恐招致非议。\t据美国《政治报》网站和《国会山报》报道，司法部援引媒体报道称，得州出现选民登记申请大量积压以及申请可能“遭不当处理”的现象，因此要求查阅未经删改的选民名单，以确保选民投票权利不受侵害。\t司法部同时要求获取50万份据称受积压影响的选民登记申请，以便与选民名单“作交叉审核”。",
-      "url": "https://flash.jin10.com/detail/20261224144429429800",
-      "ts": 1798094669000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十数据整理：每日全球外汇市场要闻速递（2026-12-24）",
-      "url": "https://flash.jin10.com/detail/20261224144053411800",
-      "ts": 1798094453000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "核心通胀创三年新高，经济裂痕与金价反弹同时出现",
-      "url": "https://flash.jin10.com/detail/20261224144035812800",
-      "ts": 1798094435000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "胡塞武装发言人叶海亚·萨雷亚准将称袭击了沙特东部地区的谢德古姆（Shadqam）天然气厂；沙特方面未予证实。",
-      "url": "https://flash.jin10.com/detail/20261224143836978800",
-      "ts": 1798094316000,
-      "source": "金十快訊"
     },
     {
       "title": "韩国法院判处 QueenBee Coin 运营者 6 年监禁，涉 2200 万美元 QBZ 操纵案",
@@ -346,6 +262,60 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151082",
       "ts": 1798088596943,
       "source": "TechFlow 快訊"
+    },
+    {
+      "title": "调查：逾七成受访韩国银行及券商关注稳定币合作",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151081",
+      "ts": 1798086938828,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "代币化股票交易集中于 15 个标的",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151080",
+      "ts": 1798086720162,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "对话孙正义：软银大仓位押注 OpenAI 与 ARM，AI 下一局为何看好 CPU？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36382",
+      "ts": 1798086642185,
+      "source": "TechFlow"
+    },
+    {
+      "title": "XT 八载同行，2027 再启新篇",
+      "url": "https://www.techflowpost.com/zh-CN/article/36381",
+      "ts": 1798085665230,
+      "source": "TechFlow"
+    },
+    {
+      "title": "港股收盘，MiniMax 收涨 7.39%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151079",
+      "ts": 1798085576272,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "CoinDesk：TRON 日均交易量从 1 月至 11 月增长约 11%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151078",
+      "ts": 1798085401128,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "从 130 亿到 590 亿美元月支付额，稳定币过去三年发生了什么？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36380",
+      "ts": 1798083662787,
+      "source": "TechFlow"
+    },
+    {
+      "title": "机构级托管走向“平权”，一文了解 Bitget 免开户资金托管",
+      "url": "https://www.techflowpost.com/zh-CN/article/36379",
+      "ts": 1798082781708,
+      "source": "TechFlow"
+    },
+    {
+      "title": "稳定币红海厮杀：$U 一年冲进前十，「连接」何以成为胜负手？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36378",
+      "ts": 1798082693761,
+      "source": "TechFlow"
     }
   ],
   "econ": [
@@ -12934,11 +12904,11 @@
       "total30d": 6212028
     },
     "volume": {
-      "total24h": 1079466153,
+      "total24h": 1105214425,
       "total7d": 9140792325.14,
       "total30d": 52424263671.58
     },
-    "tvlUsd": 2609714053
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12950,26 +12920,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12979,21 +12949,19 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "TechFlow／金十快訊",
-      "count": 30,
+      "count": 25,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 10,
-        "金十快訊・重要": 7,
-        "金十快訊": 8,
-        "TechFlow": 5
+        "TechFlow 快訊": 15,
+        "TechFlow": 10
       },
-      "latestTs": 1798095609962,
-      "jin10Count": 15
+      "latestTs": 1798097324668,
+      "jin10Count": 0
     },
     "econ": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "經濟日曆多源合併",
       "count": 36,
       "stale": false,
@@ -13007,7 +12975,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "經濟日曆累積合併",
       "count": 1106,
       "stale": false,
@@ -13018,19 +12986,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798095683129,
+      "fetchedAt": 1798097525564,
       "source": "Solana status",
       "count": 1,
       "stale": false
