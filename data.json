@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798133417695,
+  "publishedAt": 1798135209711,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.60520009979085,
-    "ethPct": 10.552675079900327,
-    "totalMcapUsd": 1830471154467.795,
-    "totalMcapChange24hPct": 1.8889092062498298
+    "btcPct": 54.539040600570566,
+    "ethPct": 10.511535756172545,
+    "totalMcapUsd": 1817043180102.2727,
+    "totalMcapChange24hPct": 1.4272826831365069
   },
   "gov": [
     {
@@ -168,6 +168,72 @@
   ],
   "cryptoNews": [
     {
+      "title": "据伊通社（IRNA）：又一艘违规油轮无视警告和规定，在霍尔木兹海峡航行时触及水雷起火并停航。计入本次事件，过去两天内在霍尔木兹海峡东部触雷起火的违规船舶已达12艘。",
+      "url": "https://flash.jin10.com/detail/20261225015614542800",
+      "ts": 1798134974000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【报道：特朗普称将签署芯片出口管制法案】金十数据12月25日讯，据NBC新闻报道，美国总统特朗普周四表示，尽管对法案可能带来的影响存在顾虑，但仍将签署国会本周一致通过的《出口管制现代化法案》。特朗普称，法案可能引发诸多问题，但不会行使否决权，并将在法案送交后尽快签署。特朗普此前警告称，新出口管制可能冲击美国芯片产业、引发大规模贸易战。该法案遭到半导体行业及美国欧洲盟友反对，原因是其试图将美国出口管制规则延伸至其他国家。",
+      "url": "https://flash.jin10.com/detail/20261225014847455800",
+      "ts": 1798134527000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "英国海事贸易组织：船员安全且已清点完毕；没有环境影响报告。",
+      "url": "https://flash.jin10.com/detail/20261225014547316800",
+      "ts": 1798134347000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "英国海事贸易组织：主报告称，一艘油轮在完成霍尔木兹海峡出境航行时发生海上安全事件。",
+      "url": "https://flash.jin10.com/detail/20261225014542594800",
+      "ts": 1798134342000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美股盘中：三大股指扩大涨幅，道指涨约 0.8%，Strategy 涨约 7.6%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151140",
+      "ts": 1798134260120,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "英国海事贸易组织：收到报告称，阿曼海塞卜东北19海里处发生事件。",
+      "url": "https://flash.jin10.com/detail/20261225014415665800",
+      "ts": 1798134255000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<b>费城半导体指数扩大跌幅至0.72%。</b>",
+      "url": "https://flash.jin10.com/detail/20261225014401405800",
+      "ts": 1798134241000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据NBC新闻：美国总统特朗普称，将“很快”签署国会通过的芯片出口管制法案，使其成为法律。",
+      "url": "https://flash.jin10.com/detail/20261225014211605800",
+      "ts": 1798134131000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十图示：2026年12月24日（周四）美股热门股票行情一览（美股盘中）",
+      "url": "https://flash.jin10.com/detail/20261225013138016800",
+      "ts": 1798133498000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "白宫：美国总统特朗普签署总统备忘录，指示其政府梳理可动用的总统权限，以保护美国白领就业岗位免遭外流。",
+      "url": "https://flash.jin10.com/detail/20261225013114844800",
+      "ts": 1798133474000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月24日（周四）热门中概股行情一览（美股盘中）",
+      "url": "https://flash.jin10.com/detail/20261225013049424800",
+      "ts": 1798133449000,
+      "source": "金十快訊"
+    },
+    {
       "title": "以色列前总理内塔尼亚胡：无意竞选以色列总统。",
       "url": "https://flash.jin10.com/detail/20261225012231403800",
       "ts": 1798132951000,
@@ -204,64 +270,10 @@
       "source": "金十快訊"
     },
     {
-      "title": "以色列前总理内塔尼亚胡：即使没有美国的支持，我也会攻击伊朗。",
-      "url": "https://flash.jin10.com/detail/20261225005133843800",
-      "ts": 1798131093000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "SpaceX(SPCX.O)：计划于12月27日从范登堡太空军基地发射猎鹰9号执行USSF-494任务。",
-      "url": "https://flash.jin10.com/detail/20261225005117892800",
-      "ts": 1798131077000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "欧洲地中海地震中心：印度喜马偕尔邦发生5.0级地震，震源深度10.0公里。",
-      "url": "https://flash.jin10.com/detail/20261225004900990800",
-      "ts": 1798130940000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "以色列前总理内塔尼亚胡：自十月以来，我们注意到了一些变化。伊朗正在努力恢复其核计划，并发展对以色列极其危险的能力。我在与以色列总理埃森科特交接责任的对话中说：“你仍然可以及时采取行动”，但他没有采取任何行动。",
-      "url": "https://flash.jin10.com/detail/20261225004332366800",
-      "ts": 1798130612000,
-      "source": "金十快訊"
-    },
-    {
       "title": "TradeXYZ 推出 OpenAI 和 Anduril 私募市场永续合约",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151138",
       "ts": 1798130421247,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "俄罗斯经济发展部长马克西姆・列舍特尼科夫当选俄外贸银行（VTB）监事会主席。",
-      "url": "https://flash.jin10.com/detail/20261225004016184800",
-      "ts": 1798130416000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "也门胡塞武装：沙特阿拉伯空军对首都萨那等地进行了146次空袭，目标是民用设施。自冲突升级以来，沙特和美国的联军总共进行了9162次空袭和导弹攻击。",
-      "url": "https://flash.jin10.com/detail/20261225003640809800",
-      "ts": 1798130200000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国国务卿鲁比奥与韩国外长就与日本的三方合作进行了讨论。",
-      "url": "https://flash.jin10.com/detail/20261225003559467800",
-      "ts": 1798130159000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "马斯克：Cybercab或许有望达到每加仑200英里等效里程。",
-      "url": "https://flash.jin10.com/detail/20261225003449394800",
-      "ts": 1798130089000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【普京：俄乌首轮节日停火总体得到遵守 仅发生轻微违规】金十数据12月25日讯，俄罗斯总统普京周四表示，俄乌首轮节日停火总体得到遵守，期间虽发生一些轻微违规，但并不严重。俄乌双方周四启动停火，暂未报告重大袭击或打击事件，但双方均指责对方违反停火协议。乌克兰方面报告称，俄军仍实施了炮击、轻武器射击及无人机袭击。",
-      "url": "https://flash.jin10.com/detail/20261225003109994800",
-      "ts": 1798129869000,
-      "source": "金十快訊"
     },
     {
       "title": "币安钱包：Butter Network 旧版路由合约 Router V3 遭攻击，问题合约不在其跨链供应商范围内",
@@ -333,18 +345,6 @@
       "title": "火币 HTX 将于 12月 24日 22:00 开放 TRON（Tron Inc.）股票代币交易",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151127",
       "ts": 1798122025023,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "比特币 ETF 单日净流入 6885 万美元，以太坊 ETF 净流出 1412 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151126",
-      "ts": 1798121516777,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Anthropic 与竞争对手正同白宫打造类似安全监管机构",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151125",
-      "ts": 1798121109135,
       "source": "TechFlow 快訊"
     }
   ],
@@ -12818,26 +12818,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12847,21 +12847,21 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 1,
-        "金十快訊": 13,
-        "TechFlow 快訊": 15,
+        "金十快訊": 12,
+        "金十快訊・重要": 3,
+        "TechFlow 快訊": 14,
         "TechFlow": 1
       },
-      "latestTs": 1798132951000,
-      "jin10Count": 14
+      "latestTs": 1798134974000,
+      "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "經濟日曆多源合併",
       "count": 22,
       "stale": false,
@@ -12875,7 +12875,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "經濟日曆累積合併",
       "count": 1108,
       "stale": false,
@@ -12886,19 +12886,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798133417695,
+      "fetchedAt": 1798135209711,
       "source": "Solana status",
       "count": 1,
       "stale": false
