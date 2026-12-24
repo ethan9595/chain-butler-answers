@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798131611746,
+  "publishedAt": 1798133417695,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.611959281558796,
-    "ethPct": 10.542235619137912,
-    "totalMcapUsd": 1830974378180.763,
-    "totalMcapChange24hPct": 2.1382790573027317
+    "btcPct": 54.60520009979085,
+    "ethPct": 10.552675079900327,
+    "totalMcapUsd": 1830471154467.795,
+    "totalMcapChange24hPct": 1.8889092062498298
   },
   "gov": [
     {
@@ -168,6 +168,36 @@
   ],
   "cryptoNews": [
     {
+      "title": "以色列前总理内塔尼亚胡：无意竞选以色列总统。",
+      "url": "https://flash.jin10.com/detail/20261225012231403800",
+      "ts": 1798132951000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "刚果民主共和国卫生部报告：本周强降雨在首都引发洪灾，造成115人死亡。",
+      "url": "https://flash.jin10.com/detail/20261225011329422800",
+      "ts": 1798132409000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<b>科威特军方称正在应对敌方无人机袭击。</b>",
+      "url": "https://flash.jin10.com/detail/20261225010606972800",
+      "ts": 1798131966000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "XRP 和 SOL 主导 2026 年山寨币 ETF 资金流",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151139",
+      "ts": 1798131853913,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "房地美：截至12月24日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.15%。",
+      "url": "https://flash.jin10.com/detail/20261225010109805800",
+      "ts": 1798131669000,
+      "source": "金十快訊"
+    },
+    {
       "title": "<b>纳斯达克中国金龙指数扩大涨幅至3%。</b>",
       "url": "https://flash.jin10.com/detail/20261225005650513800",
       "ts": 1798131410000,
@@ -231,36 +261,6 @@
       "title": "【普京：俄乌首轮节日停火总体得到遵守 仅发生轻微违规】金十数据12月25日讯，俄罗斯总统普京周四表示，俄乌首轮节日停火总体得到遵守，期间虽发生一些轻微违规，但并不严重。俄乌双方周四启动停火，暂未报告重大袭击或打击事件，但双方均指责对方违反停火协议。乌克兰方面报告称，俄军仍实施了炮击、轻武器射击及无人机袭击。",
       "url": "https://flash.jin10.com/detail/20261225003109994800",
       "ts": 1798129869000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美元兑日元USD/JPY站上162，日内涨0.12%。",
-      "url": "https://flash.jin10.com/detail/20261225001904746800",
-      "ts": 1798129144000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "俄罗斯总统普京：乌克兰武装部队正试图重新控制多布罗皮利亚，但这是不可能的。",
-      "url": "https://flash.jin10.com/detail/20261225001655865800",
-      "ts": 1798129015000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "俄罗斯总统普京：俄军正逐步逼近扎波罗热市郊区。",
-      "url": "https://flash.jin10.com/detail/20261225001643064800",
-      "ts": 1798129003000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "<b>纳斯达克中国金龙指数扩大涨幅至2%。</b>",
-      "url": "https://flash.jin10.com/detail/20261225001620780800",
-      "ts": 1798128980000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "俄罗斯总统普京：尚未收到延长节日停火的提议。",
-      "url": "https://flash.jin10.com/detail/20261225001556165800",
-      "ts": 1798128956000,
       "source": "金十快訊"
     },
     {
@@ -12782,12 +12782,12 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116291734.57028443,
-    "netSupply": 883708265.4297156,
+    "deadBalance": 116295734.57028443,
+    "netSupply": 883704265.4297156,
     "burnPrevDay": 38000.0000000149,
     "burn7d": 322153.3564814925,
     "burn30d": 1744153.3564814776,
-    "annualPct": 2.4013051969746138,
+    "annualPct": 2.40131606624521,
     "circulating": null
   },
   "uniProto": {
@@ -12802,11 +12802,11 @@
       "total30d": 6212028
     },
     "volume": {
-      "total24h": 1176771451.01,
+      "total24h": 1210514400.01,
       "total7d": 9140792325.14,
       "total30d": 52424263671.58
     },
-    "tvlUsd": 2663883928
+    "tvlUsd": 2663892265
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12818,26 +12818,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12847,20 +12847,21 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 15,
-        "TechFlow 快訊": 14,
+        "金十快訊・重要": 1,
+        "金十快訊": 13,
+        "TechFlow 快訊": 15,
         "TechFlow": 1
       },
-      "latestTs": 1798131410000,
-      "jin10Count": 15
+      "latestTs": 1798132951000,
+      "jin10Count": 14
     },
     "econ": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "經濟日曆多源合併",
       "count": 22,
       "stale": false,
@@ -12874,7 +12875,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "經濟日曆累積合併",
       "count": 1108,
       "stale": false,
@@ -12885,19 +12886,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798131611746,
+      "fetchedAt": 1798133417695,
       "source": "Solana status",
       "count": 1,
       "stale": false
