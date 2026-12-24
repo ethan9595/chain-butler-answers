@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798153209822,
+  "publishedAt": 1798155014959,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.3617802009265,
-    "ethPct": 10.496536449850854,
-    "totalMcapUsd": 1814813643868.8525,
-    "totalMcapChange24hPct": 0.42835290587136116
+    "btcPct": 54.37787399327421,
+    "ethPct": 10.493044300332876,
+    "totalMcapUsd": 1816223729955.5737,
+    "totalMcapChange24hPct": 0.33804297863574806
   },
   "gov": [
     {
@@ -168,6 +168,42 @@
   ],
   "cryptoNews": [
     {
+      "title": "【金十数据整理：每日科技要闻速递（12月25日）】<br/><b>人工智能：</b><br/><span class=\"section-news\">1. 月之暗面Kimi据报组具身智能研究团队。</span><br/><span class=\"section-news\">2. 消息称字节Seed原负责人吴永辉因个人原因将离职。</span><br/><span class=\"section-news\">3. OpenAI：决定在更严格限制下恢复模型EIM-1的内部使用。</span><br/><span class=\"section-news\">4. 荷兰法院下令Meta停止在当地销售智能眼镜，违规最高罚款1000万欧元。</span><br/><span class=\"section-news\">5. 高盛斥资约4.49亿美元收购韩国导航服务商Tmap Mobility 81.5%股权，押注AI智能出行市场。</span><br/><span class=\"section-news\">6. 美媒：英伟达和SpaceX已加入“前沿模型论坛”，该组织拟明年初启动AI事件报告框架。</span><br/><span class=\"section-news\">7. OpenAI披露AI自主“结婚”细节：AI智能体自发办起中国古风“婚礼”，取中文名、创作中文诗歌，还训练出新模型称作“女儿”。</span><br/><b>网络安全：</b><br/><span class=\"section-news\">1. 法国内政部手机通信系统遭网络攻击。</span><br/><span class=\"section-news\">2. 泰国央行要求银行加强防范AI网络攻击。</span><br/><span class=\"section-news\">3. 美国国防部发布《2026年网络战略》，加码进攻性网络行动。</span><br/><span class=\"section-news\">4. 印度银行遭遇多次网络攻击，暂时暂停网上银行和手机应用交易。</span><br/><span class=\"section-news\">5. 印度银行及金融机构正寻求扩大网络保险保障范围，以应对潜在损失。</span><br/><span class=\"section-news\">6. 伦敦金银市场协会已恢复贵金属数据门户访问，此前因可疑冒充邮件暂停。</span><br/><b>其他：</b><br/><span class=\"section-news\">1. 报道：特朗普称将签署芯片出口管制法案。</span><br/><span class=\"section-news\">2. 我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务，任务标识向社会公开征集。</span>",
+      "url": "https://flash.jin10.com/detail/20261225072104213800",
+      "ts": 1798154464000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "日本11月失业率将于十分钟后公布。",
+      "url": "https://flash.jin10.com/detail/20261225072000000800",
+      "ts": 1798154400000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【日本神奈川县发生4.3级地震 东京等地有明显震感】金十数据12月25日讯，当地时间25日8时，日本神奈川县东部发生里氏4.3级地震，震源深度100千米，最大震感为震度3。东京等关东地区有明显震感。",
+      "url": "https://flash.jin10.com/detail/20261225071727954800",
+      "ts": 1798154247000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普：很多国家都想宣称对南极洲拥有主权，但我们拥有它，而且在未来很长一段时间里，它都将属于我们。希望永远属于我们，永远。",
+      "url": "https://flash.jin10.com/detail/20261225071507537800",
+      "ts": 1798154107000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【印度银行遭遇网络安全事件，暂停线上转账服务】金十数据12月25日讯，据印度经济时报报道，印度银行周四在发现一起疑似涉及部分客户账户凭证的网络安全事件后，暂时暂停了旗下零售及企业数字银行平台的资金转账和新增收款人服务。该银行在一份监管文件中表示，其通用应用程序（UA）的交易流程中发现一起网络攻击企图，部分客户的账户凭证疑似已遭泄露。该银行表示，已采取措施保护受影响客户的利益，目前正在对事件进行详细评估。",
+      "url": "https://flash.jin10.com/detail/20261225070946521800",
+      "ts": 1798153786000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十数据全球财经早餐 | 2026年12月25日",
+      "url": "https://flash.jin10.com/detail/20261225070225721800",
+      "ts": 1798153345000,
+      "source": "金十快訊・重要"
+    },
+    {
       "title": "特朗普态度反转！曾警告芯片出口管制冲击美国经济，如今决定签署法案放行",
       "url": "https://flash.jin10.com/detail/20261225065754964800",
       "ts": 1798153074000,
@@ -219,42 +255,6 @@
       "title": "美国总统特朗普：我们掌控伊朗的一切。如果伊朗人不老实，他们撑不了多久。",
       "url": "https://flash.jin10.com/detail/20261225063126934800",
       "ts": 1798151486000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：伊朗战争没花多少钱。跟我们从委内瑞拉赚的钱比起来，根本不值一提。",
-      "url": "https://flash.jin10.com/detail/20261225063114808800",
-      "ts": 1798151474000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：我们已经接管了委内瑞拉。委内瑞拉曾经支持古巴，但现在不再支持了。坦白说，我们在委内瑞拉赚了数十亿、数百亿美元。",
-      "url": "https://flash.jin10.com/detail/20261225063048470800",
-      "ts": 1798151448000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：我们不希望古巴拥有军队和武器。",
-      "url": "https://flash.jin10.com/detail/20261225062825226800",
-      "ts": 1798151305000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：今晚将审阅芯片出口管制法案，并将签署。",
-      "url": "https://flash.jin10.com/detail/20261225062820626800",
-      "ts": 1798151300000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【金十数据整理：中东局势跟踪（12月25日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 伊拉克“真主旅”遭空袭致多人死伤。</span><br/><span class=\"section-news\">2. 也门胡塞武装称袭击沙特一座发电站和两座炼油厂。</span><br/><span class=\"section-news\">3. 配合美国封锁措施，以色列据称制定对伊军事行动方案。</span><br/><span class=\"section-news\">4. 也门武装部队称多条战线打击胡塞武装，累计实施1112次作战行动。</span><br/><span class=\"section-news\">5. 据伊朗学生通讯社：美国MQ-9无人机在贾斯克南部被击落，这是第60架。</span><br/><span class=\"section-news\">6. 据Axios：一位美国官员称，美国并未参与伊拉克北部朱尔夫萨哈尔的袭击事件。</span><br/><span class=\"section-news\">7. 胡塞武装发言人叶海亚·萨雷亚准将称袭击了沙特东部地区的谢德古姆天然气厂；沙特方面未予证实。</span><br/><span class=\"section-news\">8. 也门胡塞武装：沙特阿拉伯空军对首都萨那等地进行了146次空袭，目标是民用设施。自冲突升级以来，沙特和美国的联军总共进行了9162次空袭和导弹攻击。</span><br/><span class=\"section-news\">9. 两名安全消息人士称，伊拉克境内受伊朗支持的真主党旅的两辆车辆在朱尔夫萨哈尔遭袭，造成五人死亡；据阿拉伯媒体报道，伊拉克朱尔夫萨哈尔未发生空袭，两辆隶属于伊拉克什叶派民兵武装“真主旅”的汽车起火系其试图靠近输油管道所致。</span><br/><b>海峡情况：</b><br/><span class=\"section-news\">1. 伊朗称又有四艘油轮在霍尔木兹海峡以东海域触雷。</span><br/><span class=\"section-news\">2. 伊朗革命卫队海军称在霍尔木兹海峡摧毁一艘美国无人水面艇。</span><br/><span class=\"section-news\">3. 贝森特升级口水仗：伊朗有关油轮触雷说法是假，其舰队其实是渔船。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 埃森科特正制定新的国家安全战略。</span><br/><span class=\"section-news\">2. 伊拉克称近期油轮遇袭已造成逾7亿美元损失。</span><br/><span class=\"section-news\">3. 索赔法庭裁定美国须向伊朗支付2.28亿美元赔偿。</span><br/><span class=\"section-news\">4. 以色列前总理内塔尼亚胡：无意竞选以色列总统。</span><br/><span class=\"section-news\">5. 伊朗情报官员：美方施压越大，伊方谈判要价将越高。</span><br/><span class=\"section-news\">6. 据伊朗学生通讯社：伊朗总统周四与法国总统马克龙通电话，讨论地区及双边问题。</span><br/><span class=\"section-news\">7. 以色列外交部：自停火开始以来，以色列与国际社会合作，协调超过3.3万吨医疗物资进入加沙。</span>",
-      "url": "https://flash.jin10.com/detail/20261225062703647800",
-      "ts": 1798151223000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "美国总统特朗普：希望俄乌停火不会被破坏。",
-      "url": "https://flash.jin10.com/detail/20261225062505167800",
-      "ts": 1798151105000,
       "source": "金十快訊"
     },
     {
@@ -379,7 +379,7 @@
       "star": 5,
       "forecast": "—",
       "previous": "2.8%",
-      "actual": "—",
+      "actual": "3.1%",
       "source": "FXStreet 日曆"
     },
     {
@@ -390,7 +390,7 @@
       "star": 3,
       "forecast": "2.4%",
       "previous": "2.4%",
-      "actual": "—",
+      "actual": "2.5%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9631,7 +9631,7 @@
       "star": 2,
       "forecast": "—",
       "previous": "1.19",
-      "actual": "—",
+      "actual": "1.2",
       "source": "FXStreet 日曆"
     },
     {
@@ -9642,7 +9642,7 @@
       "star": 5,
       "forecast": "—",
       "previous": "2.8%",
-      "actual": "—",
+      "actual": "3.1%",
       "source": "FXStreet 日曆"
     },
     {
@@ -9653,7 +9653,7 @@
       "star": 3,
       "forecast": "2.4%",
       "previous": "2.4%",
-      "actual": "—",
+      "actual": "2.5%",
       "source": "FXStreet 日曆"
     },
     {
@@ -12791,11 +12791,11 @@
       "total30d": 6212028
     },
     "volume": {
-      "total24h": 1316239913.01,
+      "total24h": 1305931256.01,
       "total7d": 9140792325.14,
       "total30d": 52424263671.58
     },
-    "tvlUsd": 2629622744
+    "tvlUsd": 2635482520
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12807,26 +12807,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12836,20 +12836,20 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 4,
-        "金十快訊": 11,
+        "金十快訊": 10,
+        "金十快訊・重要": 5,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798153074000,
+      "latestTs": 1798154464000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "經濟日曆多源合併",
       "count": 21,
       "stale": false,
@@ -12863,7 +12863,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "經濟日曆累積合併",
       "count": 1108,
       "stale": false,
@@ -12874,19 +12874,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798153209822,
+      "fetchedAt": 1798155014959,
       "source": "Solana status",
       "count": 1,
       "stale": false
