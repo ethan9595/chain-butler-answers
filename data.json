@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798118995039,
+  "publishedAt": 1798120821477,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.1596633036298,
-    "ethPct": 10.629983369378863,
-    "totalMcapUsd": 1800843020082.0312,
-    "totalMcapChange24hPct": -0.6640041329666481
+    "btcPct": 54.20938358833766,
+    "ethPct": 10.615007931665579,
+    "totalMcapUsd": 1801679895392.0713,
+    "totalMcapChange24hPct": -0.5545947924607664
   },
   "gov": [
     {
@@ -168,6 +168,96 @@
   ],
   "cryptoNews": [
     {
+      "title": "【圣诞前夕风暴席卷美国东北部：纽约数十架航班取消，新泽西州宣布进入紧急状态】金十数据12月24日讯，一场强风暴正席卷美国东北部，带来强降雨、洪水和大风，严重影响圣诞假期出行。截至美国东部时间上午7点50分，纽约机场已有数十架次航班取消，预计全天还将有更多航班受到影响。纽约市阵风时速最高可达80公里，纽约、新泽西和康涅狄格部分地区降雨量可能达到150毫米。新泽西州已宣布全州进入紧急状态，以应对恶劣天气可能造成的停电和交通中断。纽约中央公园预计降雨量超过76毫米，沿海低洼地区还面临强风和高潮位引发的洪水风险。目前，纽约、新泽西至康涅狄格部分地区已发布洪水预警。联合航空、美国航空和达美航空均允许受影响航线的乘客免费改签。",
+      "url": "https://flash.jin10.com/detail/20261224215928236800",
+      "ts": 1798120768000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "俄罗斯国家原子能公司预计，Paks-2核电站第二台机组将于2027年下半年进行首次混凝土浇筑。",
+      "url": "https://flash.jin10.com/detail/20261224215814396800",
+      "ts": 1798120694000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【期货热点追踪】巴西拟于2027年下半年将生物柴油强制掺混比例从15%上调至16%，大豆压榨量有望随豆油需求攀升。然而副产品供给激增，大豆压榨扩容反成豆粕升贴水“噩梦”？",
+      "url": "https://flash.jin10.com/detail/20261224215756194800",
+      "ts": 1798120676000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【香港金管局：正与业界制订全新“网络韧性测试框架” 为银行提供系统性测试方法】金十数据12月24日讯，近段时间以来，香港金融安全风险事件频发引发关注。围绕相关问题，香港金管局发言人24日回应称，网络安全一直是金管局的监管重点，金管局正筹备更多措施，包括与业界共同制订全新“网络韧性测试框架”，为银行提供一套系统性的测试方法，评估其应对实际入侵情境及从中恢复的能力。",
+      "url": "https://flash.jin10.com/detail/20261224214957866800",
+      "ts": 1798120197000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国联邦航空管理局：受大风影响，飞往拉瓜迪亚机场的航班暂停起飞。",
+      "url": "https://flash.jin10.com/detail/20261224214732476800",
+      "ts": 1798120052000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【局地降温14℃以上 两部门联合发布农业低温寒冻害风险预警】金十数据12月24日讯，12月24日，农业农村部和中国气象局联合发布农业低温寒冻害风险预警。受寒潮影响，预计12月24日夜间至28日，我国南岭以北地区气温将先后下降6℃至8℃，西北东部、东北、华北大部、黄淮东部、江淮东部、江南东部等地部分地区将下降8℃至10℃，内蒙古中部、黑龙江东部、吉林东部、辽宁东部以及华东沿海等地降温10℃至12℃、局地降温14℃以上，部分地区伴随4至6级风、阵风7至9级，东部和南部海域有7至8级大风、阵风9级。12月27日早晨，最低气温0℃线将南压至云南东北部、贵州南部至华南北部一带，华南大部气温将降至5℃以下。",
+      "url": "https://flash.jin10.com/detail/20261224214634776800",
+      "ts": 1798119994000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "多地股市休市或提前收市，金银油汇交易提前结束",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151123",
+      "ts": 1798119778359,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【东湖高新：两指数基金新进前十大流通股东榜单】金十数据12月24日讯，东湖高新公告显示，截至12月18日，公司前十大流通股东新进了两指数基金。其中，南方中证1000交易型开放式指数基金持股1204.07万股，广发中证1000交易型开放式指数基金持股287.26万股，分列第四、第十大流通股东。",
+      "url": "https://flash.jin10.com/detail/20261224214036276800",
+      "ts": 1798119636000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "下月连关八只产品，华尔街的加密 ETF 为什么卖不动了？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36394",
+      "ts": 1798119612914,
+      "source": "TechFlow"
+    },
+    {
+      "title": "美国国防部长赫格塞思：关于古巴，我们有很多选择。我们在不断完善这些选择，而古巴也知道，我们希望他们选择正确的道路。",
+      "url": "https://flash.jin10.com/detail/20261224213722865800",
+      "ts": 1798119442000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【多地股市休市或提前收市 金银油汇交易提前结束】金十数据12月24日讯，圣诞节前夕（12月24日），多地股市迎来休市或提前收市，具体而言，德国、意大利股市休市一日，英国、西班牙、法国股市提前收市；美国和加拿大股市提前于次日02:00收市。芝商所（CME）旗下美股、美债期货交易提前于次日02:15结束，贵金属、美油、外汇期货交易提前于次日02:45结束；洲际交易所（ICE）旗下布油交易提前于次日03:00结束。敬请各位投资者留意，提前做好风险管控。",
+      "url": "https://flash.jin10.com/detail/20261224213510737800",
+      "ts": 1798119310000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "法国总统马克龙：重申致力于实现霍尔木兹海峡的完全航行自由，并确保国际原子能机构核查人员能够对伊朗进行检查。",
+      "url": "https://flash.jin10.com/detail/20261224213421217800",
+      "ts": 1798119261000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "黄金周内巨震超130美元，反复拉锯暗藏什么玄机？",
+      "url": "https://flash.jin10.com/detail/20261224213313673800",
+      "ts": 1798119193000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "英国富时100指数12月24日（周四）收盘上涨35.08点，涨幅0.32%，报10942.50点；<br/>法国CAC40指数12月24日（周四）收盘上涨26.52点，涨幅0.32%，报8382.20点；<br/>西班牙IBEX35指数12月24日（周四）收盘上涨68.00点，涨幅0.35%，报19532.30点。",
+      "url": "https://flash.jin10.com/detail/20261224213213372800",
+      "ts": 1798119133000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伦锡日内涨幅扩大至2.00%，现报42050.00美元/吨。",
+      "url": "https://flash.jin10.com/detail/20261224213128527800",
+      "ts": 1798119088000,
+      "source": "金十快訊・重要"
+    },
+    {
       "title": "VIP·全新黄金冰山预警上线！",
       "url": "https://flash.jin10.com/detail/20261224212547726800",
       "ts": 1798118747000,
@@ -180,94 +270,16 @@
       "source": "金十快訊"
     },
     {
-      "title": "【期货热点追踪】暴增18.3倍！乌克兰对欧葵花籽出口狂飙至7.78万吨，贸易流向重构叠加物流约束，产业链利润将如何演变？",
-      "url": "https://flash.jin10.com/detail/20261224211556024800",
-      "ts": 1798118156000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【银禧科技：一定时间内PPO行业暂不会出现产能过剩，预计PPO项目明年将贡献正利润】金十数据12月24日讯，银禧科技发布投资者关系活动记录表。其中提到，公司判断，一定时间内PPO行业暂不会出现产能过剩。未来几年若后续PPO各公司相继加大投产后，产能存在过剩的可能性，则产品价格调整，可能会对产品毛利率带来一定压力。但依托自身工艺与品质优势，公司仍将稳步推进扩产布局。公司预计PPO项目明年将贡献正利润。",
-      "url": "https://flash.jin10.com/detail/20261224211505633800",
-      "ts": 1798118105000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【TCL中环：到2031年前后国内12英寸硅片需求占比有望提升至40%左右】金十数据12月24日讯，TCL中环在投资者关系活动中表示，未来几年全球12英寸硅片需求将保持较快增长，中国市场的需求增速有望高于全球平均水平，市场占比将进一步提升。根据机构预测，2026年全球12英寸硅片月需求量将超过1000万片，其中国内占比约30%。到2031年前后，全球月需求量有望增长至近2000万片，国内占比有望提升至40%左右。",
-      "url": "https://flash.jin10.com/detail/20261224211219084800",
-      "ts": 1798117939000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "黄金震荡格局没有改变，多空博弈鹿死谁手？3629还有效吗？金十研究员Steven正在直播，立即观看>><font class=\"important-text\"></font>",
-      "url": "https://flash.jin10.com/detail/20261224211142125800",
-      "ts": 1798117902000,
-      "source": "金十快訊"
-    },
-    {
       "title": "诉讼文件披露 Meta 员工讨论 AI 对出版商流量的影响",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151122",
       "ts": 1798117821663,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "恐慌指数VIX一度触及11月23日以来最低水平，最新下跌0.11点，报15.57。",
-      "url": "https://flash.jin10.com/detail/20261224210717791800",
-      "ts": 1798117637000,
-      "source": "金十快訊"
-    },
-    {
       "title": "杰富瑞：Claude Opus 5.6 单任务成本较上代下降约 88%，重申 Anthropic 为「首选股」",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151121",
       "ts": 1798117636299,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "六天三板“追觅概念股”澄清：不涉机器人业务 | 盘后公告精选",
-      "url": "https://flash.jin10.com/detail/20261224210536416800",
-      "ts": 1798117536000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "金十图示：2026年12月24日（周四）投机情绪指数",
-      "url": "https://flash.jin10.com/detail/20261224210523897800",
-      "ts": 1798117523000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据伊朗学生通讯社：伊朗总统周四与法国总统马克龙通电话，讨论地区及双边问题。",
-      "url": "https://flash.jin10.com/detail/20261224210425041800",
-      "ts": 1798117465000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "波罗的海干散货运价指数跌0.34%，至3248点。",
-      "url": "https://flash.jin10.com/detail/20261224210017237800",
-      "ts": 1798117217000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "期货盯盘神器双旦特惠",
-      "url": "https://flash.jin10.com/detail/20261224210016504800",
-      "ts": 1798117216000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "俄罗斯至12月18日当周央行黄金和外汇储备 6825亿美元，前值6987亿美元。",
-      "url": "https://flash.jin10.com/detail/20261224210003676800",
-      "ts": 1798117203000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "夜盘开盘，国内期货主力合约涨跌不一，沪银、合成橡胶涨超2%，20号胶、橡胶、丙烯、液化石油气（LPG）涨超1%，聚丙烯、乙二醇（EG）涨近1%。跌幅方面，焦煤跌近2%，低硫燃料油（LU）、燃料油、焦炭跌超1%，铸造铝、沪铝、SC原油跌近1%。",
-      "url": "https://flash.jin10.com/detail/20261224210002195800",
-      "ts": 1798117202000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【交易商协会召开银行间市场乱象整治暨促进债券市场高质量发展座谈会】金十数据12月24日讯，为落实中央经济工作会议关于深入整治“内卷式”竞争、坚持优质优价的决策部署，推动债券市场高质量发展，交易商协会24日组织召开银行间市场乱象整治暨促进债券市场高质量发展座谈会，座谈会由交易商协会副会长徐忠主持。与会机构一致认为，当前低价承销、一二级倒挂等突出问题不仅不利于债券市场健康可持续发展，还会损害市场机构的执业质量、制约行业专业化发展，影响债券市场服务实体经济质效。良好的市场生态需要发行人、主承销商、投资人等市场各方共同维护。与会机构共同承诺，将通过完善市场自律机制、强化市场约束和交易商协会自律管理，持续提升债券发行与承销业务的市场化、法治化水平。同时，引导发行人签署不得干预发行定价的书面承诺，向交易商协会报送。与会机构表示，今后在银行间和交易所市场均将遵守上述承诺。",
-      "url": "https://flash.jin10.com/detail/20261224205958857800",
-      "ts": 1798117198000,
-      "source": "金十快訊"
     },
     {
       "title": "荷兰法院裁定 Meta 须停售智能眼镜",
@@ -334,175 +346,9 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151110",
       "ts": 1798110402681,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "摩根士丹利研报解读：2027 机器人年鉴第三卷出炉，自动驾驶盈利拐点、脑机接口临床与巨头物理 AI 全梳理",
-      "url": "https://www.techflowpost.com/zh-CN/article/36393",
-      "ts": 1798110401725,
-      "source": "TechFlow"
-    },
-    {
-      "title": "Blockaid：Butter Network 遭攻击，约 179 个授权钱包被盗约 280 万美元，攻击仍在持续",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151109",
-      "ts": 1798109921073,
-      "source": "TechFlow 快訊"
     }
   ],
   "econ": [
-    {
-      "title": "加拿大GDP月率",
-      "country": "加拿大",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "0.2%",
-      "previous": "-0.3%",
-      "actual": "0.2%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國核心PCE物價指數月率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "actual": "0.2%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國核心PCE物價指數年率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "3.4%",
-      "previous": "3.3%",
-      "actual": "3.4%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 Core Personal Consumption Expenditures 季率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "2.5%",
-      "previous": "2.5%",
-      "actual": "2.6%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國耐用品訂單",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "-0.6%",
-      "previous": "0.2%",
-      "actual": "-1.6%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國GDP年化季率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "4.3%",
-      "previous": "4.3%",
-      "actual": "4.3%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國GDP價格指數",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "1.8%",
-      "actual": "2%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國當周初請失業金人數",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "190",
-      "previous": "181",
-      "actual": "181",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 Nondefense Capital Goods Orders ex Aircraft",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "1.2%",
-      "actual": "-1.5%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國PCE物價指數月率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "0.1%",
-      "previous": "0.3%",
-      "actual": "0.1%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國PCE物價指數年率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "3.7%",
-      "previous": "3.8%",
-      "actual": "3.8%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 Personal Consumption Expenditures Prices 季率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "2.1%",
-      "previous": "2.1%",
-      "actual": "2.2%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國個人收入月率",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "0.3%",
-      "previous": "0.7%",
-      "actual": "0.3%",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國個人支出",
-      "country": "美國",
-      "ts": 1798032600000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "0.3%",
-      "previous": "0.3%",
-      "actual": "0.4%",
-      "source": "FXStreet 日曆"
-    },
     {
       "title": "加拿大 BoC Summary of Deliberations",
       "country": "加拿大",
@@ -597,7 +443,7 @@
       "ts": 1798552800000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "-0.1%",
       "previous": "0%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -630,7 +476,7 @@
       "ts": 1798641900000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "56.6",
       "previous": "57.4",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -10300,7 +10146,7 @@
       "ts": 1798552800000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "-0.1%",
       "previous": "0%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -10311,7 +10157,7 @@
       "ts": 1798552800000,
       "impact": "低",
       "star": 2,
-      "forecast": "—",
+      "forecast": "2.4%",
       "previous": "2.6%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -10377,7 +10223,7 @@
       "ts": 1798617600000,
       "impact": "低",
       "star": 2,
-      "forecast": "—",
+      "forecast": "105.6",
       "previous": "106.1",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -10410,7 +10256,7 @@
       "ts": 1798621200000,
       "impact": "低",
       "star": 2,
-      "forecast": "—",
+      "forecast": "3.5%",
       "previous": "3.6%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -10421,7 +10267,7 @@
       "ts": 1798621200000,
       "impact": "低",
       "star": 2,
-      "forecast": "—",
+      "forecast": "3.1%",
       "previous": "3.1%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -10454,7 +10300,7 @@
       "ts": 1798641900000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "56.6",
       "previous": "57.4",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -12972,26 +12818,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -13001,26 +12847,26 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 4,
-        "金十快訊": 11,
+        "金十快訊": 10,
+        "金十快訊・重要": 5,
         "TechFlow 快訊": 14,
         "TechFlow": 1
       },
-      "latestTs": 1798118747000,
+      "latestTs": 1798120768000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "經濟日曆多源合併",
-      "count": 36,
+      "count": 22,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 35,
+        "FXStreet 日曆": 21,
         "公開週曆（金十口徑整理）": 1
       },
       "latestTs": 1799962200000,
@@ -13029,7 +12875,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "經濟日曆累積合併",
       "count": 1108,
       "stale": false,
@@ -13040,19 +12886,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798118995039,
+      "fetchedAt": 1798120821477,
       "source": "Solana status",
       "count": 1,
       "stale": false
