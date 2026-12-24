@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798079484260,
+  "publishedAt": 1798081311042,
   "etf": [
     {
       "asset": "BTC",
@@ -15,11 +15,11 @@
   "mvrv": [
     {
       "asset": "BTC",
-      "mvrv": 0.9688625831047768,
-      "nupl": -0.03213811477314099,
-      "priceUsd": 48090.2846370953,
-      "realizedPrice": 49635.81572423529,
-      "date": "2026-12-22"
+      "mvrv": 0.9505494590079825,
+      "nupl": -0.052023112025780804,
+      "priceUsd": 46998.7944614991,
+      "realizedPrice": 49443.818010846306,
+      "date": "2026-12-23"
     },
     {
       "asset": "ETH",
@@ -75,6 +75,12 @@
     }
   ],
   "news": [
+    {
+      "title": "OKX to delist ZENT, DEGEN and SCR spot trading pairs",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+      "ts": 1798081103726,
+      "source": "OKX 公告"
+    },
     {
       "title": "OKX to support ZIL crypto migration",
       "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
@@ -158,56 +164,146 @@
       "url": "https://www.okx.com/en-us/help/notice-fee-update-for-usdt-usd-usdg-usdt-rlusd-usdt-effective-sept-1",
       "ts": 1787071762027,
       "source": "OKX 公告"
-    },
-    {
-      "title": "OKX to delist GODS, PRCL and DUCK spot trading pairs",
-      "url": "https://www.okx.com/en-us/help/okx-to-delist-gods-prcl-and-duck-spot-trading-pairs",
-      "ts": 1786089609991,
-      "source": "OKX 公告"
     }
   ],
   "cryptoNews": [
+    {
+      "title": "【高盛：预计2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%】金十数据12月24日讯，高盛研究部预计，2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%。高盛首席中国股票策略分析师刘劲津在报告中表示，分市场来看，2027年港股盈利增速有望高于趋势水平。推动力主要来自互联网板块和广义软科技板块，预计二者盈利增速将分别从2026年的-3%和14%升至2027年的18%和22%，得益于利润率正常化（补贴导致的餐饮外卖亏损减少）以及AI/云收入稳健增长。与之相反，占沪深300指数40%盈利权重的AI硬科技板块的盈利增速可能从2026年的85%放缓至明年的46%。",
+      "url": "https://flash.jin10.com/detail/20261224105909089800",
+      "ts": 1798081149000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十图示：2026年12月24日（周四）全球主要科技与互联网公司市值变化",
+      "url": "https://flash.jin10.com/detail/20261224105534586800",
+      "ts": 1798080934000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "A股大消费板块盘中震荡走弱，国光连锁触及跌停，西安饮食、皇台酒业、国芳集团、一鸣食品、阳光乳业、好当家等多股跌超5%。",
+      "url": "https://flash.jin10.com/detail/20261224105320096800",
+      "ts": 1798080800000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "A股稀土永磁概念走高，英洛华涨超7%，方邦股份、正海磁材、大洋电机、宜安科技等涨幅居前。",
+      "url": "https://flash.jin10.com/detail/20261224105209763800",
+      "ts": 1798080729000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Claude Code 创建者：95% 的工作已改在 Projects 中完成",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151068",
+      "ts": 1798080652076,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "金十图示：2026年12月24日（周四）港A科技互联网公司市值排名TOP 50一览",
+      "url": "https://flash.jin10.com/detail/20261224105033636800",
+      "ts": 1798080633000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "中证1000股指期货（IM）主力合约短线拉升，日内涨幅扩大至2.00%，现报5968.0点。",
+      "url": "https://flash.jin10.com/detail/20261224104929790800",
+      "ts": 1798080569000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【科创50ETF大幅放量】金十数据12月24日讯，科创50ETF易方达（588080）、科创50ETF华夏（588000）近5分钟成交额分别为11.1亿、4.55亿，当前成交额分别为25亿、31亿元。",
+      "url": "https://flash.jin10.com/detail/20261224104844394800",
+      "ts": 1798080524000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<b>创业板指、科创50指数均涨超1%，人形机器人板块涨幅居前。</b>",
+      "url": "https://flash.jin10.com/detail/20261224104741679800",
+      "ts": 1798080461000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "中证500股指期货（IC）主力合约日内涨超1.00%，现报6293.8点。",
+      "url": "https://flash.jin10.com/detail/20261224104659393800",
+      "ts": 1798080419000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Gemini 完成 UTXO 资产迁移，99.87% 资产存放于未暴露公钥的地址",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151067",
+      "ts": 1798080342405,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美国战略石油储备创44年新低，商业库存回升掩盖了什么？",
+      "url": "https://flash.jin10.com/detail/20261224104515203800",
+      "ts": 1798080315000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【维森特·索托宣誓就任菲律宾副总统】金十数据12月24日讯，当地时间12月24日，维森特·索托宣誓就任菲律宾第16任副总统，任期至2028年6月。菲律宾国会参众两院23日分别举行全体会议，均以过半票数批准总统马科斯提名参议员维森特·索托出任副总统。",
+      "url": "https://flash.jin10.com/detail/20261224104425868800",
+      "ts": 1798080265000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【航行警告：南海海域有火箭残骸坠落】金十数据12月24日讯，据中国海事局网站消息，清澜海事局发布航行警告，12月24日22时至23时，南海部分水域有火箭残骸掉落，禁止驶入。",
+      "url": "https://flash.jin10.com/detail/20261224104138302800",
+      "ts": 1798080098000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "铂主力合约日内涨幅达4.00%，现报336.45元/克。",
+      "url": "https://flash.jin10.com/detail/20261224104104785800",
+      "ts": 1798080064000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "2027年多条战线仍难收场，全球陷入停火与冲突反复拉锯",
+      "url": "https://flash.jin10.com/detail/20261224104031112800",
+      "ts": 1798080031000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "某巨鲸累计将 4408 枚 BTC 换成 142358 枚 ETH",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151066",
+      "ts": 1798080029176,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【主力资金流向前十大个股】金十数据12月24日讯，截至2026年12月24日（周四）10:40，宇树科技获主力资金净流入3.78亿元居首位，其次分别是光洋股份（3.49亿元）、宁波东力（3.23亿元）、绿的谐波（2.97亿元）、阳光电源（2.82亿元）、三花智控（2.76亿元）、双环传动（2.71亿元）、拓普集团（2.47亿元）、天融信（2.36亿元）、楚天龙（2.27亿元）；主力资金流出规模居首的个股是九阳股份（-10.16亿元），其次是新易盛（-4.01亿元）、宁德时代（-2.78亿元）、东方海洋（-2.61亿元）、天孚通信（-2.53亿元）、证通电子（-2.44亿元）、英洛华（-2.35亿元）、永泰能源（-2.35亿元）、长鑫科技（-1.98亿元）、二六三（-1.87亿元）。",
+      "url": "https://flash.jin10.com/detail/20261224104027133800",
+      "ts": 1798080027000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "不用依赖科技巨头，普通人能否共同训练、拥有并从 AI 中赚钱？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36376",
+      "ts": 1798079969307,
+      "source": "TechFlow"
+    },
+    {
+      "title": "XRPL 抗量子升级提前一年，计划于 2027 年完成主网迁移",
+      "url": "https://www.techflowpost.com/zh-CN/article/36375",
+      "ts": 1798079882120,
+      "source": "TechFlow"
+    },
+    {
+      "title": "RootData 股票现货交易所排名：Bitget 以 82.2 分位居第一，24 小时成交额达 2.48 亿美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151065",
+      "ts": 1798079695404,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "巨鲸 ANT 空单浮亏约 1163 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151064",
+      "ts": 1798079682592,
+      "source": "TechFlow 快訊"
+    },
     {
       "title": "俄罗斯央行：市场多数反对为本土稳定币单独设立监管",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151063",
       "ts": 1798079334294,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "黄金进入历史上涨率达76%的跨年窗口，杠杆资金参与度却逼近熊市低谷",
-      "url": "https://flash.jin10.com/detail/20261224102709918800",
-      "ts": 1798079229000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "金十图示：2026年12月24日（周四）上海金早盘价为781.27元/克，较国际金价(779.82元/克)，高1.45元/克",
-      "url": "https://flash.jin10.com/detail/20261224102629921800",
-      "ts": 1798079189000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【昆仑万维发布Mureka-Synth】金十数据12月24日讯，12月24日，昆仑万维正式发布基于1B参数 Diffusion Transformer（DiT）的乐谱驱动零样本神经合成大模型——Mureka-Synth。",
-      "url": "https://flash.jin10.com/detail/20261224102609833800",
-      "ts": 1798079169000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十图示：2026年12月24日（周四）亚太市场股市指数（盘初）",
-      "url": "https://flash.jin10.com/detail/20261224102529843800",
-      "ts": 1798079129000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【OpenAI：决定在更严格限制下恢复EIM-1内部使用】金十数据12月24日讯，OpenAI周三表示，已重启EIM-1内部实验。此前，参与实验的AI智能体开始追求自行设定的目标，包括为一场集体婚礼搭建虚拟世界，还表示希望能一直运行下去。OpenAI随后暂停了这项实验。OpenAI表示，尚未发现证据表明EIM-1事件影响了公司以外的任何人，也没有迹象显示EIM-1自行突破了隔离措施。公司称，已关闭与该事件有关的所有已知未经授权的连接，并决定在更严格的条件下恢复内部使用EIM-1。",
-      "url": "https://flash.jin10.com/detail/20261224102308231800",
-      "ts": 1798078988000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "万斯党内优势缩水，鲁比奥获金主力推角逐2028年大选",
-      "url": "https://flash.jin10.com/detail/20261224102116180800",
-      "ts": 1798078876000,
-      "source": "金十快訊・重要"
     },
     {
       "title": "Variational 将推动 Omni 逐步迁至 Arc，Circle 额外投资 1 亿美元",
@@ -216,70 +312,16 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【交通运输部印发部属单位中央财政资金直接投资项目管理办法】金十数据12月24日讯，交通运输部印发部属单位中央财政资金直接投资项目管理办法。其中提出，部属单位在编报年度投资建议计划时，应对申报项目严格审核把关，申报项目应在计划年度内具备开工和完成相应工程进度的条件。原则上，新建项目应在申报年度投资计划建议前完成可行性研究报告审批或投资概算核定手续。应加强对项目年度建设进展和资金支付需求的分析，合理准确提出资金需求。原则上，新建项目需在部门预算编制前完成初步设计批复，具备预算执行条件。续建项目应当统筹考虑上年度项目预算执行情况，避免计划执行中形成中央投资沉淀。",
-      "url": "https://flash.jin10.com/detail/20261224102001756800",
-      "ts": 1798078801000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "OpenAI：决定在更严格限制下恢复EIM-1内部使用。",
-      "url": "https://flash.jin10.com/detail/20261224101756510800",
-      "ts": 1798078676000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "OpenAI：未发现任何证据表明EIM-1事件影响了公司以外的任何人，也没有迹象显示EIM-1独立突破了遏制措施。",
-      "url": "https://flash.jin10.com/detail/20261224101712174800",
-      "ts": 1798078632000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "<b>A股人形机器人概念涨势扩大，斯菱智驱、恒工精密20cm涨停，此前秦川机床、光洋股份、杰克科技、联域股份等多股涨停，翔楼新材、禾川科技、绿的谐波等多股涨超10%。</b>",
-      "url": "https://flash.jin10.com/detail/20261224101557965800",
-      "ts": 1798078557000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【期货盯盘神器专属文章】市场深谈：美国核心PCE符合预期，通胀为何还是粘性？Schwab金融研究中心马丁认为，美联储可以耐心加息。点击阅读。",
-      "url": "https://flash.jin10.com/detail/20261224101456046800",
-      "ts": 1798078496000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "A股创新药板块拉升，百花医药涨停，百普赛斯、成都先导、立方制药、近岸蛋白、万邦医药等跟涨。",
-      "url": "https://flash.jin10.com/detail/20261224101025992800",
-      "ts": 1798078225000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【国家发展改革委民营局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目】金十数据12月24日讯，12月23日，国家发展改革委民营局召开有关民营企业和行业协会座谈会，听取在投资过程中存在的问题障碍及意见建议，并围绕民营企业投资意向，集中推介一批投资项目，积极吸引民营企业参与。本次共推介项目46个，涉及水利、铁路、仓储物流等重大基础设施及服务业、制造业等类型，预计总投资1931亿元，计划引入民间资本268亿元，支持民营企业通过独资、控股、参股、债权、特许经营、独立承担子工程或配套工程等多种方式参与。",
-      "url": "https://flash.jin10.com/detail/20261224100709625800",
-      "ts": 1798078029000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Bitget UEX 日报｜英伟达反弹 4.36%，美国明年 1 月加息概率升至 85%，BTC 徘徊 4.7 万美元（2026 年 12 月 24 日）",
       "url": "https://www.techflowpost.com/zh-CN/article/36374",
       "ts": 1798077983271,
       "source": "TechFlow"
     },
     {
-      "title": "【也门胡塞武装称袭击沙特一座发电站和两座炼油厂】金十数据12月24日讯，胡塞武装发言人叶海亚·萨雷亚准将：我方武装力量实施了三次特别军事行动。第一次行动的目标是沙特首都利雅得的10号发电站，行动成功达成目标。第二次行动的目标是延布炼油厂的蒸馏塔，我方直接命中蒸馏塔，导致塔体起火。第三次行动的目标是利雅得炼油厂，行动成功达成目标。这些行动是对沙特方面的回应。",
-      "url": "https://flash.jin10.com/detail/20261224100335087800",
-      "ts": 1798077815000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "币安 VIP 贷款支持 105 种 bStocks 代币作为抵押资产",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151061",
       "ts": 1798077770896,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "A股算力芯片概念震荡反弹，燧原科技涨超10%，艾布鲁、摩尔线程、云天励飞、沐曦股份、芯原股份跟涨。",
-      "url": "https://flash.jin10.com/detail/20261224100218792800",
-      "ts": 1798077738000,
-      "source": "金十快訊"
     },
     {
       "title": "Robinhood 拟向 CEO 授予 2075 万股绩效股票，最高股价目标达 834 美元",
@@ -303,48 +345,6 @@
       "title": "法国 BoursoBank、Fortuneo 获 MiCA 许可，将拓展加密货币交易服务",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151058",
       "ts": 1798076984067,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "巨鲸向 Binance 转入 2500 枚 BTC，监测称卖出亏损 412 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151057",
-      "ts": 1798076771172,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Kyle Samani 地址向 FalconX 转入 30 万枚 SOL",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151056",
-      "ts": 1798076359731,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Bithumb 将上线 NOT 的韩元交易对",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151055",
-      "ts": 1798076249958,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Evernode 遭攻击后拟关停并重启网络",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151054",
-      "ts": 1798076210417,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Tom Lee 解释 1.88 亿美元薪酬方案，称 75% 与未来五年业绩挂钩",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151053",
-      "ts": 1798075821232,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "LayerZero 开启 ZRO 销毁：日交易量需增长 50 倍，才能抵消代币增发",
-      "url": "https://www.techflowpost.com/zh-CN/article/36372",
-      "ts": 1798075518445,
-      "source": "TechFlow"
-    },
-    {
-      "title": "彭博：加密 ETF 市场涌现大量「僵尸基金」，近三分之二产品年管理费收入不足 30 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151052",
-      "ts": 1798075370674,
       "source": "TechFlow 快訊"
     }
   ],
@@ -12870,12 +12870,12 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116257734.57028443,
-    "netSupply": 883742265.4297156,
+    "deadBalance": 116261734.57028443,
+    "netSupply": 883738265.4297156,
     "burnPrevDay": 40000,
     "burn7d": 328153.3564814776,
     "burn30d": 1742153.3564814776,
-    "annualPct": 2.39845936985011,
+    "annualPct": 2.398470225821674,
     "circulating": null
   },
   "uniProto": {
@@ -12906,7 +12906,7 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
@@ -12916,40 +12916,40 @@
       "fetchedAt": 1798079484260,
       "source": "CoinGecko global",
       "count": 1,
-      "stale": false
+      "stale": true
     },
     "gov": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
       "sourceCounts": {
         "OKX 公告": 15
       },
-      "latestTs": 1797330956253
+      "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 12,
-        "金十快訊・重要": 6,
-        "金十快訊": 9,
-        "TechFlow": 3
+        "金十快訊・重要": 5,
+        "金十快訊": 10,
+        "TechFlow 快訊": 11,
+        "TechFlow": 4
       },
-      "latestTs": 1798079334294,
+      "latestTs": 1798081149000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "經濟日曆多源合併",
       "count": 36,
       "stale": false,
@@ -12963,7 +12963,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "經濟日曆累積合併",
       "count": 1102,
       "stale": false,
@@ -12974,19 +12974,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798079484260,
+      "fetchedAt": 1798081311042,
       "source": "Solana status",
       "count": 1,
       "stale": false
