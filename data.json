@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798099354477,
+  "publishedAt": 1798101125740,
   "etf": [
     {
       "asset": "BTC",
@@ -168,6 +168,120 @@
   ],
   "cryptoNews": [
     {
+      "title": "【津巴布韦考虑向部分锂矿企业发放出口许可】金十数据12月24日讯，尽管津巴布韦政府将于明年1月起实施矿产品出口禁令，并正在重新审视相关出口政策，但对于部分锂矿生产商，政府仍可能继续发放出口许可。据一份矿业协会通告，津巴布韦矿业商会表示，政府在决定是否向个别生产商发放出口许可时，将评估其建设本地加工设施的进展情况。该协会还再次呼吁大型矿业企业考虑建设能够接收和加工其他生产商锂精矿的加工厂。与其他矿产资源丰富的非洲国家一样，津巴布韦希望通过推动矿产资源在本土加工和精炼，留住更多资源开发所创造的经济收益。津巴布韦是非洲最大的锂生产国。",
+      "url": "https://flash.jin10.com/detail/20261224162612542800",
+      "ts": 1798100772000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十数据整理：每日投行/机构观点梳理（2026-12-24）",
+      "url": "https://flash.jin10.com/detail/20261224162212248800",
+      "ts": 1798100532000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【金融法草案拟提请三审，进一步加强金融消费者、投资者保护】金十数据12月24日讯，金融法草案拟进一步加强金融消费者、投资者保护。2026年12月24日，全国人大常委会法制工作委员会举行记者会，发言人施春风介绍立法工作有关情况并回答记者提问。十四届全国人大常委会第七十七次委员长会议决定，十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行。其中，金融法草案拟提请三次审议。施春风介绍，2026年11月，常委会第二十五次会议对金融法草案进行了二次审议。根据各方面意见，草案拟作以下主要修改：一是进一步加强金融消费者、投资者保护；二是进一步明确金融监管要求；三是充实关于金融发展的规定。",
+      "url": "https://flash.jin10.com/detail/20261224161921506800",
+      "ts": 1798100361000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【坚决反对！中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》】金十数据12月24日讯，今天下午，中国贸促会就美国国会审议通过《2026年出口管制现代化法案》作出回应。美国国会近日审议通过《2026年出口管制现代化法案》，该法案将经贸科技问题政治化、工具化，是美方推行单边主义和保护主义的又一例证。中国工商界对此坚决反对。中国工商界敦促美方立即停止“长臂管辖”错误做法，尊重市场经济规律，遵守国际经贸规则，为中美经贸合作创造良好环境。我们呼吁中美工商界加强沟通协作，共同反对单边限制措施，共同维护公平竞争和开放合作，共同保障全球产业链供应链稳定畅通。",
+      "url": "https://flash.jin10.com/detail/20261224161731640800",
+      "ts": 1798100251000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十图示：2026年12月24日（周四）沪深港通南向资金流向",
+      "url": "https://flash.jin10.com/detail/20261224161519843800",
+      "ts": 1798100119000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【《低空宽带集群通信平台技术要求》团体标准正式发布】金十数据12月24日讯，近日，由中国通号所属低空公司牵头起草的中国交通运输协会团体标准《低空宽带集群通信平台技术要求》（T/CCTAS 383—2026）正式发布。作为国内首个面向低空场景的宽带集群通信平台技术要求，该标准全面梳理了国内外低空经济的应用需求、低空通信的痛点以及宽窄带集群技术的优劣势，以3GPP MCX关键任务通信系列标准为核心基础，构建了“空天地一体、公专融合、宽窄协同”的低空宽带集群通信平台体系架构、通信模式和接口规范，可为相关系统的设计、研发与测试验证提供参考。",
+      "url": "https://flash.jin10.com/detail/20261224161500697800",
+      "ts": 1798100100000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月24日（周四）全球股市指数-欧洲市场（盘初）",
+      "url": "https://flash.jin10.com/detail/20261224161416718800",
+      "ts": 1798100056000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "OnchainLens：Cielo 正在关闭",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151098",
+      "ts": 1798099997885,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "香港恒生指数12月24日（周四）收盘上涨103.92点，涨幅0.46%，报22697.41点；<br/>香港恒生科技指数12月24日（周四）收盘上涨29.2点，涨幅0.81%，报3621.78点；<br/>国企指数12月24日（周四）收盘上涨42.67点，涨幅0.55%，报7748.94点；<br/>红筹指数12月24日（周四）收盘上涨13.39点，涨幅0.35%，报3865.18点。",
+      "url": "https://flash.jin10.com/detail/20261224161237028800",
+      "ts": 1798099957000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "易点天下网络科技的香港上市申请获得证监会备案。",
+      "url": "https://flash.jin10.com/detail/20261224161205700800",
+      "ts": 1798099925000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "CZ 最新专访：比特币总在绝望中见底，真遇量子威胁，4 天就能升级",
+      "url": "https://www.techflowpost.com/zh-CN/article/36389",
+      "ts": 1798099705133,
+      "source": "TechFlow"
+    },
+    {
+      "title": "【天津：设立医疗器械科技计划项目，每年推出3至4个创新医疗器械产品】金十数据12月24日讯，天津市人民政府办公厅印发天津市加快推动医疗器械产业高质量发展若干措施。其中提出，加强医疗器械领域基础研究。聚焦医疗器械基础研究重点领域和主攻方向，常态化征集“卡脖子”技术、关键共性技术、前沿技术等需求，引导科研力量开展前沿攻关。设立医疗器械科技计划项目，深入推进先进生物材料、高端医疗设备、高效检验诊断、人工智能器械等领域基础研究，每年推出3至4个创新医疗器械产品。推动以需求为导向的产学研用深度融合，引导本市高校、科研院所围绕医疗机构和产业发展实践需求确立研究目标，建立应用需求端、产品供给端和基础研究端常态化沟通机制，鼓励全国重点实验室、海河实验室等向医疗器械领域中小微企业和创业团队开放共享大型科研仪器设备，大力发展医工交叉学科，协同开展基础研究和原始创新。",
+      "url": "https://flash.jin10.com/detail/20261224160730938800",
+      "ts": 1798099650000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "SOL 突破 60 美元，24 小时涨幅 1.44%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151097",
+      "ts": 1798099568704,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "BTC 突破 48,000 美元，24 小时涨幅 1.4%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151096",
+      "ts": 1798099554739,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "英国富时100指数12月24日（周四）开盘上涨30.58点，涨幅0.28%，报10,937.50点；<br/>法国CAC40指数12月24日（周四）开盘上涨16.26点，涨幅0.17%，报8,369.55点；<br/>西班牙IBEX35指数12月24日（周四）开盘上涨44.57点，涨幅0.23%，报19,509.37点。<br/>（德国、意大利股市今日休市）",
+      "url": "https://flash.jin10.com/detail/20261224160547400800",
+      "ts": 1798099547000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【孟加拉国官宣采购歼10CE】金十数据12月24日讯，12月24日，孟加拉国三军公共关系局（ISPR）宣布，孟加拉国当天上午举行仪式，签署从中国采购歼-10CE多用途战机的协议。孟加拉国总理顾问拉赫曼今年8月曾预告，这笔采购有望于年内落地。据孟加拉国《商业标准报》披露，本次采购的一揽子方案中，20架战机的基础采购费用为12.54亿美元，人员培训和运输等费用8.88亿美元，加上后勤保障等开支，总预算约为23亿美元。",
+      "url": "https://flash.jin10.com/detail/20261224160430976800",
+      "ts": 1798099470000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "摩根士丹利SpaceX研报：维持增持与300美元目标价",
+      "url": "https://www.techflowpost.com/zh-CN/article/36388",
+      "ts": 1798099459786,
+      "source": "TechFlow"
+    },
+    {
+      "title": "欧盟禁俄气在即，美国欲“接手”450亿美元天然气大单",
+      "url": "https://flash.jin10.com/detail/20261224160234056800",
+      "ts": 1798099354000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十图示：2026年12月24日（周四）各大货币对表现",
+      "url": "https://flash.jin10.com/detail/20261224160226472800",
+      "ts": 1798099346000,
+      "source": "金十快訊"
+    },
+    {
       "title": "高盛斥资约 4.49 亿美元收购韩国导航服务商 Tmap Mobility 81.5%股权",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151095",
       "ts": 1798098559226,
@@ -231,90 +345,6 @@
       "title": "比特币财库公司遭遇生存危机，谁能熬过 2027 年？",
       "url": "https://www.techflowpost.com/zh-CN/article/36386",
       "ts": 1798092670917,
-      "source": "TechFlow"
-    },
-    {
-      "title": "这个笔记凭什么让比特币上涨了 5%？",
-      "url": "https://www.techflowpost.com/zh-CN/article/36385",
-      "ts": 1798092285238,
-      "source": "TechFlow"
-    },
-    {
-      "title": "已经有传统支付牌照，增加稳定币收付款还需要新牌照吗？",
-      "url": "https://www.techflowpost.com/zh-CN/article/36384",
-      "ts": 1798092083264,
-      "source": "TechFlow"
-    },
-    {
-      "title": "从 Sky 创始人破产说起：当你把抵押来的钱花掉，资产其实已经卖了",
-      "url": "https://www.techflowpost.com/zh-CN/article/36383",
-      "ts": 1798091966374,
-      "source": "TechFlow"
-    },
-    {
-      "title": "巨鲸从 OKX 提取 493 枚 BTC，近两个月累计提取 6779 枚",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151086",
-      "ts": 1798091710313,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SOL Strategies 自 9 月以来减持约 35% SOL，以偿还贷款",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151085",
-      "ts": 1798091070571,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "花旗向美 SEC 提交申请拟推出挂钩贝莱德比特币 ETF 的结构化债券",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151084",
-      "ts": 1798089009872,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "某钱包从 FalconX 提出约 39.3 万枚 UNI",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151083",
-      "ts": 1798089008147,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "FT：特朗普家族参股加密项目价值缩水约 85 亿美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151082",
-      "ts": 1798088596943,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "调查：逾七成受访韩国银行及券商关注稳定币合作",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151081",
-      "ts": 1798086938828,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "对话孙正义：软银大仓位押注 OpenAI 与 ARM，AI 下一局为何看好 CPU？",
-      "url": "https://www.techflowpost.com/zh-CN/article/36382",
-      "ts": 1798086642185,
-      "source": "TechFlow"
-    },
-    {
-      "title": "XT 八载同行，2027 再启新篇",
-      "url": "https://www.techflowpost.com/zh-CN/article/36381",
-      "ts": 1798085665230,
-      "source": "TechFlow"
-    },
-    {
-      "title": "从 130 亿到 590 亿美元月支付额，稳定币过去三年发生了什么？",
-      "url": "https://www.techflowpost.com/zh-CN/article/36380",
-      "ts": 1798083662787,
-      "source": "TechFlow"
-    },
-    {
-      "title": "机构级托管走向“平权”，一文了解 Bitget 免开户资金托管",
-      "url": "https://www.techflowpost.com/zh-CN/article/36379",
-      "ts": 1798082781708,
-      "source": "TechFlow"
-    },
-    {
-      "title": "稳定币红海厮杀：$U 一年冲进前十，「连接」何以成为胜负手？",
-      "url": "https://www.techflowpost.com/zh-CN/article/36378",
-      "ts": 1798082693761,
       "source": "TechFlow"
     }
   ],
@@ -494,6 +524,17 @@
       "previous": "—",
       "actual": "—",
       "source": "FXStreet 日曆"
+    },
+    {
+      "title": "日本央行行長講話",
+      "country": "日本",
+      "ts": 1798083840000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
     },
     {
       "title": "日本東京CPI年率",
@@ -12873,12 +12914,12 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116261734.57028443,
-    "netSupply": 883738265.4297156,
+    "deadBalance": 116287734.57028443,
+    "netSupply": 883712265.4297156,
     "burnPrevDay": 40000,
     "burn7d": 328153.3564814776,
     "burn30d": 1742153.3564814776,
-    "annualPct": 2.398470225821674,
+    "annualPct": 2.3985407920323185,
     "circulating": null
   },
   "uniProto": {
@@ -12893,11 +12934,11 @@
       "total30d": 6212028
     },
     "volume": {
-      "total24h": 1105214425,
+      "total24h": 1119046660.01,
       "total7d": 9140792325.14,
       "total30d": 52424263671.58
     },
-    "tvlUsd": 2619135470
+    "tvlUsd": 2619149587
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -12909,7 +12950,7 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
@@ -12919,16 +12960,16 @@
       "fetchedAt": 1798099354477,
       "source": "CoinGecko global",
       "count": 1,
-      "stale": false
+      "stale": true
     },
     "gov": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12938,24 +12979,27 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "TechFlow／金十快訊",
-      "count": 25,
+      "count": 30,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 15,
-        "TechFlow": 10
+        "金十快訊・重要": 5,
+        "金十快訊": 9,
+        "TechFlow 快訊": 12,
+        "TechFlow": 4
       },
-      "latestTs": 1798098559226,
-      "jin10Count": 0
+      "latestTs": 1798100772000,
+      "jin10Count": 14
     },
     "econ": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "經濟日曆多源合併",
-      "count": 35,
+      "count": 36,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 35
+        "FXStreet 日曆": 35,
+        "公開週曆（金十口徑整理）": 1
       },
       "latestTs": 1799962200000,
       "jin10Count": 0,
@@ -12963,7 +13007,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "經濟日曆累積合併",
       "count": 1106,
       "stale": false,
@@ -12974,19 +13018,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798099354477,
+      "fetchedAt": 1798101125740,
       "source": "Solana status",
       "count": 1,
       "stale": false
