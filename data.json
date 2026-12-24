@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798138804712,
+  "publishedAt": 1798140624739,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.28039925423946,
-    "ethPct": 10.485480229233936,
-    "totalMcapUsd": 1798259181062.232,
-    "totalMcapChange24hPct": -0.36194962624458493
+    "btcPct": 54.25977105841891,
+    "ethPct": 10.465203357255737,
+    "totalMcapUsd": 1795528900815.2126,
+    "totalMcapChange24hPct": -0.6463381447137488
   },
   "gov": [
     {
@@ -168,10 +168,34 @@
   ],
   "cryptoNews": [
     {
-      "title": "两名安全消息人士称，伊拉克伊朗支持的卡塔布黎巴嫩真主党的两辆车辆在朱尔夫萨哈尔遭袭，造成五人死亡。",
+      "title": "【配合美国封锁措施 以色列据称制定对伊军事行动方案】金十数据12月25日讯，以色列总理埃森科特周四召开安全内阁会议，向部长通报首次会见美国总统特朗普的情况。据以色列第12频道报道，埃森科特正优先确定伊朗境内的潜在打击目标，并协调军方与政治层面的行动计划。埃森科特还向内阁表示，以色列正在制定一项军事行动方案，以配合美国对伊朗实施的封锁。",
+      "url": "https://flash.jin10.com/detail/20261225032220477800",
+      "ts": 1798140140000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "据Punchbowl：美国众议院少数党领袖杰弗瑞斯与以色列总理埃森科特讨论了约旦河西岸定居者暴力、哈马斯解散以及加沙人道主义危机。",
+      "url": "https://flash.jin10.com/detail/20261225031729184800",
+      "ts": 1798139849000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "以色列总理埃森科特召开了安全内阁会议。",
+      "url": "https://flash.jin10.com/detail/20261225031319138800",
+      "ts": 1798139599000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据伊朗媒体Fars News：伊朗陆军地面部队司令称已装备各类第一人称视角（FPV）无人机。",
+      "url": "https://flash.jin10.com/detail/20261225030739070800",
+      "ts": 1798139259000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "两名安全消息人士称，伊拉克境内受伊朗支持的真主党旅的两辆车辆在朱尔夫萨哈尔遭袭，造成五人死亡。",
       "url": "https://flash.jin10.com/detail/20261225025609162800",
       "ts": 1798138569000,
-      "source": "金十快訊"
+      "source": "金十快訊・重要"
     },
     {
       "title": "【特朗普称未来几周将评估是否对古巴采取军事行动】金十数据12月25日讯，据NBC新闻报道，美国总统特朗普周四表示，美国政府将在未来几周内评估是否有必要对古巴采取军事行动，并称：“我们还不知道，但未来几周内会弄清楚。”他还表示，目前尚不清楚古巴是否正在制造武器。本月早些时候，他曾表示，在自己卸任前，古巴可能会发生一些变化，并称美国干预可能导致古巴领导层更迭。特朗普周四再次被问及美国军事介入是否会改变古巴政权时表示，目前无法确定，并以美国与伊朗的军事冲突为例，称美国已经在伊朗先后推翻两个政权，而当地如今已出现第三个政权。此前有报道称，美国国防部正计划向关塔那摩湾调派数百名军人进行训练演习，但相关官员强调，目前尚未下达任何军事行动命令。",
@@ -240,34 +264,10 @@
       "source": "金十快訊"
     },
     {
-      "title": "MpMaterials(MP.N)和美国稀土公司(USAR.O)盘后分别涨4.19%和0.82%。",
-      "url": "https://flash.jin10.com/detail/20261225022222290800",
-      "ts": 1798136542000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储在固定利率逆回购操作中总计接纳了1个对手方的8.5亿美元。",
-      "url": "https://flash.jin10.com/detail/20261225021604251800",
-      "ts": 1798136164000,
-      "source": "金十快訊"
-    },
-    {
       "title": "特朗普称拟签署 AI 出口管制法案",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151141",
       "ts": 1798135840604,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "金十图示：2026年12月24日（周四）美股热门股票行情一览（美股收盘）",
-      "url": "https://flash.jin10.com/detail/20261225025952902800",
-      "ts": 1798135791000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十图示：2026年12月24日（周四）热门中概股行情一览（美股收盘）",
-      "url": "https://flash.jin10.com/detail/20261225025908170800",
-      "ts": 1798135715000,
-      "source": "金十快訊"
     },
     {
       "title": "美股盘中：三大股指扩大涨幅，道指涨约 0.8%，Strategy 涨约 7.6%",
@@ -12773,10 +12773,10 @@
   "uniBurn": {
     "deadBalance": 116295734.57028443,
     "netSupply": 883704265.4297156,
-    "burnPrevDay": 42000.0000000149,
-    "burn7d": 326153.3564814925,
-    "burn30d": 1748153.3564814776,
-    "annualPct": 2.4068231876398323,
+    "burnPrevDay": 38000.0000000149,
+    "burn7d": 322153.3564814925,
+    "burn30d": 1744153.3564814776,
+    "annualPct": 2.40131606624521,
     "circulating": null
   },
   "uniProto": {
@@ -12791,7 +12791,7 @@
       "total30d": 6212028
     },
     "volume": {
-      "total24h": 1231198084.01,
+      "total24h": 1243984424.01,
       "total7d": 9140792325.14,
       "total30d": 52424263671.58
     },
@@ -12807,26 +12807,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -12836,19 +12836,20 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 15,
+        "金十快訊・重要": 2,
+        "金十快訊": 13,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798138569000,
+      "latestTs": 1798140140000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "經濟日曆多源合併",
       "count": 21,
       "stale": false,
@@ -12862,7 +12863,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "經濟日曆累積合併",
       "count": 1108,
       "stale": false,
@@ -12873,19 +12874,19 @@
       "latestTs": 1799962200000
     },
     "uniBurn": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798138804712,
+      "fetchedAt": 1798140624739,
       "source": "Solana status",
       "count": 1,
       "stale": false
