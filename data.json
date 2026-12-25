@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798187428276,
+  "publishedAt": 1798187983464,
   "etf": [
     {
       "asset": "BTC",
@@ -272,6 +272,30 @@
       "url": "https://snapshot.box/#/s:ens.eth/proposal/0x943e585d1a4996525c5c7d229401d604ea56fe08c2c9c615c44f048ba42487b7"
     },
     {
+      "title": "0x02 CSM: New Permissionless Module Launch",
+      "state": "closed",
+      "startTs": 1783958400000,
+      "endTs": 1784563200000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0xed2a3b1f796cefdd531abe14ba01363b2da7887434cefdd54ba71ffb6dff59a7"
+    },
+    {
+      "title": "Adopt the CMv2 Penalty Framework",
+      "state": "closed",
+      "startTs": 1783958400000,
+      "endTs": 1784563200000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0xa4179234377bab093a8ee46da0f430d51bb343d00ca74ce8bf1d7d8cdb0db9dd"
+    },
+    {
       "title": "[Constitutional] AIP: Ratification of Security Council Election Process Improvements",
       "state": "closed",
       "startTs": 1784209500000,
@@ -296,6 +320,126 @@
       "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x5ae3426216321df66a67eb677874b725f80e51888ad2da72b382b21669c554ee"
     },
     {
+      "title": "[BIP-923] Next Phase Decision for Rescued Funds Distribution from Balancer v2 November 2025 Attacks",
+      "state": "closed",
+      "startTs": 1785520800000,
+      "endTs": 1785866400000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x1486a57ebdc0de5ab6482bf2e7aca9f82d75eff77d97cd8bbfce4bde4f55906a"
+    },
+    {
+      "title": "[BIP-922] Recover unclaimed legacy LM MerkleRedeem funds to BizDev Safe",
+      "state": "closed",
+      "startTs": 1785520800000,
+      "endTs": 1785866400000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0xd56aaecd79ed7d00fdb8f25216e73494b2bfe635480d22c1556af422311a1965"
+    },
+    {
+      "title": "Lido Alliance BORG Update: Appointment of Bryce Howarth as a New Director",
+      "state": "closed",
+      "startTs": 1785772800000,
+      "endTs": 1786377600000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x4271b19b72c22db46f601fda70b8c228f752c318d7a3bf11ada93671201add2e"
+    },
+    {
+      "title": "[BIP-924] Exclude Aura from Governance and Reduce Quorum",
+      "state": "closed",
+      "startTs": 1786730400000,
+      "endTs": 1787076000000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0xcf2a35f4ce5133b213d8b8e275cc93fec2894d9a0426b162712a00e59afdf6cf"
+    },
+    {
+      "title": "Treasury Management Program USDC Allocation",
+      "state": "closed",
+      "startTs": 1787083716000,
+      "endTs": 1787342916000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「Support as Proposed」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0xc6199e1868681bdd32b508fb059c1520101080b4a6d1b2b3234b2619e3647849"
+    },
+    {
+      "title": "Gitcoin DAO 2026 Budget Request: Second Tranche",
+      "state": "closed",
+      "startTs": 1786989179000,
+      "endTs": 1787593979000,
+      "chain": "Ethereum",
+      "protocol": "Gitcoin",
+      "result": "已結束・最高票「For」",
+      "level": "重要",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:gitcoindao.eth/proposal/0xe6c789fc5c06e48e0e5716b1fc40ba160071ea1f00006a1dfc96e149c1e0cc3e"
+    },
+    {
+      "title": "[BIP-925] Unwind Timeless ve8020 BAL Grant",
+      "state": "closed",
+      "startTs": 1787335200000,
+      "endTs": 1787680800000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "重要",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0xf7b54f24a3fccf118636b67350a388b87056388649d3297c8df1ca5028d78088"
+    },
+    {
+      "title": "[BIP-923](rerun) Next Phase Decision for Rescued Funds Distribution from Balancer v2 November 2025 Attacks",
+      "state": "closed",
+      "startTs": 1787335200000,
+      "endTs": 1787680800000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x5ca77235ca21f1587ae6e631aac2303db440dad2b467e5a2bae9ea72aa28512c"
+    },
+    {
+      "title": "[BIP-922](rerun) Recover unclaimed legacy LM MerkleRedeem funds to BizDev Safe",
+      "state": "closed",
+      "startTs": 1787335200000,
+      "endTs": 1787680800000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0xaa145cae0e4ec7ceec122335110e3f2b7c68b142cc3dd017ae54a4e4a76bc3cc"
+    },
+    {
+      "title": "SIP-424: Unstaked SNX voting for governance elections",
+      "state": "closed",
+      "startTs": 1787234700000,
+      "endTs": 1787839500000,
+      "chain": "Ethereum",
+      "protocol": "Synthetix",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:snxgov.eth/proposal/0xc349249843a2818a7d68aabf35ce57d70f2a9ca67344f47a1dda71f2509f430e"
+    },
+    {
       "title": "Arbitrum Security Program",
       "state": "closed",
       "startTs": 1787238000000,
@@ -306,6 +450,54 @@
       "level": "一般",
       "source": "Snapshot",
       "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x666a31ac239818a8b90f9d5784adad5974009fe6254da9c3be7f39aed57391bc"
+    },
+    {
+      "title": "[BIP-927] Revoke Unused V2 Vault Permissions from Deprecated Relayers",
+      "state": "closed",
+      "startTs": 1787940000000,
+      "endTs": 1788285600000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x9ae7a0f0d8bce7b1956f6cecba12d34c71e6cf38dfb48396aa543127fb7ec4b7"
+    },
+    {
+      "title": "[BIP-926] Treasury Council Resignation: Xeonus, Successor Nomination of zekraken",
+      "state": "closed",
+      "startTs": 1787940000000,
+      "endTs": 1788285600000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x88c2110df8b023ed83f997d1961e63ffda0d1718d3ba28cf2b779a8086e21d57"
+    },
+    {
+      "title": "Renewal of Cactus (ScopeLift) as Compound’s Governance Interface (2026 - 2027)",
+      "state": "closed",
+      "startTs": 1788324051000,
+      "endTs": 1788583251000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0x7db91d9c2e3ed1f3c1b8c1fd3f80a4a6394906d0fb492156d18ba437d48b7bb0"
+    },
+    {
+      "title": "[Proposal]: Upgrade the Gitcoin Governor",
+      "state": "closed",
+      "startTs": 1788960246000,
+      "endTs": 1789565046000,
+      "chain": "Ethereum",
+      "protocol": "Gitcoin",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:gitcoindao.eth/proposal/0xaa73cd585435cf4f8e172e9a0d1f8a49ddb35fb8afffbb14fb8031713b25b03a"
     },
     {
       "title": "Banning projects identified in the high-severity Watchdog Program cases - Good Entry",
@@ -344,6 +536,30 @@
       "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xddcea6a783aaabce1d616508999078e45ca95932b2b536c0620a9f5e57fa1899"
     },
     {
+      "title": "Authorize a Contingent LDO CEX Liquidity Market-Making Mandate",
+      "state": "closed",
+      "startTs": 1789401600000,
+      "endTs": 1790006400000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x71b50a792e4606e593ff4502b1753aa3fb894a0bf994d6a5f1d42cee9c94a594"
+    },
+    {
+      "title": "Lido Alliance BORG Foundation Update: Appointment of Leeward Supervisors Limited as Supervisor",
+      "state": "closed",
+      "startTs": 1789401600000,
+      "endTs": 1790006400000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x5753c2a012a1733420aa771b7cc8f36912010e277153be5f0281e2196cb0f3a5"
+    },
+    {
       "title": "Protocol Fee Expansion: Arc",
       "state": "closed",
       "startTs": 1789742513000,
@@ -366,6 +582,114 @@
       "level": "一般",
       "source": "Snapshot",
       "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xa11332c5c326f34fd4d252853378f0041c4baf6a92094a2dbe91ac5c6ad855d9"
+    },
+    {
+      "title": "Proposal for Comprehensive Expense Optimization and NEST/stETH Buyback Parameter Restructuring",
+      "state": "closed",
+      "startTs": 1789997947000,
+      "endTs": 1790257147000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「Against」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x517a6972a1b5ac20b4237b83a794f1ec4230ebe2cd35c293d6c03dafee40980f"
+    },
+    {
+      "title": "Renewal of Compound’s Security Service Providers 2026-2027",
+      "state": "closed",
+      "startTs": 1790179200000,
+      "endTs": 1790438400000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「Against」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0x1ed8593c0e7e4d63c6f921bda01e30d217a9e65a385b82d0c6c89e3d6e336c79"
+    },
+    {
+      "title": "[BIP-929] Fork and Reincarnate",
+      "state": "closed",
+      "startTs": 1790359200000,
+      "endTs": 1790704800000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「No, this is not the way」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x25ee897681ae8bbae5ae224b14ad6a03ea6920f768d52b2e9aa1a85b7eec0590"
+    },
+    {
+      "title": "[BIP-928] Orderly Winddown of Balancer and Distribution of the Treasury",
+      "state": "closed",
+      "startTs": 1790359200000,
+      "endTs": 1790704800000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, with tetuBAL at 50%」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0xeae4f8bab6f2fbfe22cfeae51ec336ef238c82e6e0017ee511ee67995235d53d"
+    },
+    {
+      "title": "[BIP-931] Balancer x CoWSwap Tokenswap and token purchase",
+      "state": "closed",
+      "startTs": 1790964000000,
+      "endTs": 1791309600000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x226fb6694d559008975f64474f34620ffa33173c8afb97d8a6985243bf474a9e"
+    },
+    {
+      "title": "[BIP-930] Distribution of Recovered Funds from Balancer V1 August 31st 2026 Exploit",
+      "state": "closed",
+      "startTs": 1790964000000,
+      "endTs": 1791309600000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x62d9add4f2184153aba3d2d44c9e9d44d90db76676f8335eb7f8ffb7d52d98e5"
+    },
+    {
+      "title": "[BIP-933] Claim Timeless VeBalGrant USDC fees",
+      "state": "closed",
+      "startTs": 1791568800000,
+      "endTs": 1791914400000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x5a66f49d3aa02d9474e13acd1e6ac81d4a93398a8df0ec6b3adbe5170a74d3d8"
+    },
+    {
+      "title": "[BIP-932] Fork and Reincarnate Without a Grant",
+      "state": "closed",
+      "startTs": 1791568800000,
+      "endTs": 1791914400000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "重要",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x3239cd11b480478cf750458535ba6c432f7572e4cab796402e1478e01e41fdd2"
+    },
+    {
+      "title": "[PROPOSAL] Update Snapshot Quorum from 2.5M to 1.5M GTC",
+      "state": "closed",
+      "startTs": 1791517248000,
+      "endTs": 1792122048000,
+      "chain": "Ethereum",
+      "protocol": "Gitcoin",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:gitcoindao.eth/proposal/0x8cc9d91c1ac903ab8a8676ca8b93f5623175ca6aa5297780073e09a270a66f70"
     },
     {
       "title": "Transfer 1,700 ETH from the Treasury to the Arbitrum Developer Guild & ATMC’s ETH Treasury Strategies",
@@ -428,6 +752,42 @@
       "url": "https://snapshot.box/#/s:ens.eth/proposal/0xbbadb404accf9dddd246f8942f51f7e3511b6145d57e62197f163380128b720b"
     },
     {
+      "title": "[BIP-936] Onchain Wind-down of Protocol: Specs",
+      "state": "closed",
+      "startTs": 1792778400000,
+      "endTs": 1793124000000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0x47126e7bd8e02a63ee7022e32c01ec2884a4443c770b9533621391b001663563"
+    },
+    {
+      "title": "[BIP-935] Claim leftover AAVE rewards",
+      "state": "closed",
+      "startTs": 1792778400000,
+      "endTs": 1793124000000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0xbf8b6055dcc089ff8a0ac5c1b48ef1e57be44169c503835c1f3d8e3805035d29"
+    },
+    {
+      "title": "[BIP-934] Burn the 10M BEETS held by the Balancer DAO on Sonic",
+      "state": "closed",
+      "startTs": 1792778400000,
+      "endTs": 1793124000000,
+      "chain": "Ethereum",
+      "protocol": "Balancer",
+      "result": "已結束・最高票「Yes, let's do it」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:balancer.eth/proposal/0xa5d326424f026ada8b589e662898998fd14a83256ac679ef3dacac05e91384ee"
+    },
+    {
       "title": "[7.3] [Social] Governor Nexus Update",
       "state": "closed",
       "startTs": 1793297708000,
@@ -462,6 +822,18 @@
       "level": "一般",
       "source": "Snapshot",
       "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x83774601c51c3d35a5247d19dcef0651cde49aafa72e5eaf6f3f263411441e17"
+    },
+    {
+      "title": "Final Proposal (Version 2): Comprehensive Reporting & Audit Standards, Strategic Communications, and Budget Optimization for EGG 2027",
+      "state": "closed",
+      "startTs": 1794845512000,
+      "endTs": 1795104680000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「Against」",
+      "level": "重要",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x3aabbd8287d143d0a6f695de0c209be7de59bb72faf5b9d2ed86078d0166b818"
     },
     {
       "title": "Upgrade VolatilePair hook and update X Layer Releaser",
@@ -524,6 +896,66 @@
       "url": "https://snapshot.box/#/s:ens.eth/proposal/0x8862cc2d5574b17aaa97108635ee39a260d7e8a710acb8928538361bbd22e2f4"
     },
     {
+      "title": "Snapshot Governance: Updated Voting Framework",
+      "state": "closed",
+      "startTs": 1795030367000,
+      "endTs": 1795289241000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「No」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0xae83dfb1acf44ef54f65453aded016903166c91f2ab730c5705b6df1b0cb59d9"
+    },
+    {
+      "title": "Expand the CSMC Mandate to Cover Additional Penalty Cases",
+      "state": "closed",
+      "startTs": 1794844800000,
+      "endTs": 1795449600000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x2abd5c6c05b74a847f64967ca553f55a96bfe6ce01a34e6bd7887b98538e415c"
+    },
+    {
+      "title": "Compound × Gauntlet Year 6 Renewal",
+      "state": "closed",
+      "startTs": 1795460511000,
+      "endTs": 1795715340000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0x13e02e567bf2f8b60bfe868f6a4683219b9e5820b5a9129646935a50e413717a"
+    },
+    {
+      "title": "Delegate Compensation Program: Season 1",
+      "state": "closed",
+      "startTs": 1796070526000,
+      "endTs": 1796329087000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「Approve」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0x2173465f13e54b6ab7362b11e1d289c390ac5100566cb40d0a85c2a9b0851e2d"
+    },
+    {
+      "title": "Compound × Immunefi Year 3 Renewal",
+      "state": "closed",
+      "startTs": 1796770800000,
+      "endTs": 1797030000000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0x9b60b1d09181c65f474a42e4b88cbdab40f6bfb874dde511da73da5db182f9d3"
+    },
+    {
       "chain": "Ethereum",
       "protocol": "Uniswap",
       "title": "提案 103／104／105：v4 協議費用擴鏈與銷毀",
@@ -536,89 +968,185 @@
       "url": "https://snapshot.box/#/s:uniswapgovernance.eth"
     },
     {
-      "chain": "Solana",
-      "protocol": "Jupiter (JUP)",
-      "title": "JUP 回購去向投票",
-      "state": "active",
-      "startTs": 1797724800000,
-      "endTs": 1798329600000,
-      "result": "投票中・12/27 結果",
-      "level": "重要",
-      "source": "老孫山寨監控紀錄",
-      "url": "https://vote.jup.ag"
+      "title": "Compound V3 Upgrades: Service Patch 2 and Partial Liquidations",
+      "state": "closed",
+      "startTs": 1797526800000,
+      "endTs": 1797786000000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0xbb69e646ab547f785b4c0f339750881f355dcdfb993aed18bb5c53e012702f56"
     },
     {
+      "title": "The Release of the First Growth and Incentives Tranche",
+      "state": "closed",
+      "startTs": 1797560475000,
+      "endTs": 1797819593000,
       "chain": "Ethereum",
-      "protocol": "Aave (AAVE)",
-      "title": "rsETH 壞帳清理提案",
-      "state": "active",
-      "startTs": 1797897600000,
-      "endTs": 1798329600000,
-      "result": "投票中・約 12/27 凌晨截止",
+      "protocol": "Compound",
+      "result": "已結束・最高票「For」",
       "level": "重要",
-      "source": "老孫山寨監控紀錄",
-      "url": "https://governance.aave.com"
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0xbd4b3fa7b0a8dc2428976ed3ce9a3d7450d50f02ca2a67fb89408a50c05f7639"
+    },
+    {
+      "title": "Align Lido Alliance BORG Bylaws with Other Lido Foundations",
+      "state": "closed",
+      "startTs": 1797264000000,
+      "endTs": 1797868800000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x2cda3c84e20f58f949bb98aca1d5357b762ae2249862a62adc51b83ff7c63e3f"
+    },
+    {
+      "title": "No Drama DAO: Foundations Optimistic Governance Committee",
+      "state": "closed",
+      "startTs": 1797264060000,
+      "endTs": 1797868860000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x8ea459c50752d1df6302603f15033bfac4eaf084e5c70cf7c697d5c7c631cccf"
+    },
+    {
+      "title": "Update the Block Proposals SNOP from v4.0 to v4.5",
+      "state": "closed",
+      "startTs": 1797264120000,
+      "endTs": 1797868920000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x5c939e35e91784bbd70525057284bbe4265894afaa1c691a5941d220124274fe"
+    },
+    {
+      "title": "Authorize an Active Treasury Management Mandate",
+      "state": "closed",
+      "startTs": 1797264180000,
+      "endTs": 1797868980000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0xe0808bda7472cbd57387179873126d239f56e5d318c488fe71d75bc9da5b99f3"
+    },
+    {
+      "title": "Adopt a New Purpose, Vision, and Mission for the Lido DAO",
+      "state": "closed",
+      "startTs": 1797264240000,
+      "endTs": 1797869040000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0xb7eb7d9a72f95eec4d5c77b5900d16d401d641c307087a79523bd6d03864fd3d"
+    },
+    {
+      "title": "2027 Ecosystem Grant Request (EGG): Executing GOOSE-4",
+      "state": "closed",
+      "startTs": 1797264420000,
+      "endTs": 1797869220000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "重要",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x6b5edfbf6fc7ce76d202a755fa67ffda951ac9079d73a36fb4df89ac5c76c86d"
+    },
+    {
+      "title": "GOOSE-4: Lido DAO Goals for 2027",
+      "state": "closed",
+      "startTs": 1797264540000,
+      "endTs": 1797869340000,
+      "chain": "Ethereum",
+      "protocol": "Lido",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x000e4db1b664d86e6e09aa5fc728e7bece3c416873f3567a60179bf430ec2529"
+    },
+    {
+      "title": "Renewing the Community Multisig for 2027",
+      "state": "closed",
+      "startTs": 1797889001000,
+      "endTs": 1798145637000,
+      "chain": "Ethereum",
+      "protocol": "Compound",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:comp-vote.eth/proposal/0x43c87c6cf108d197a150dbf979a234ced9307dfb2920d2a6dfb8364ca23320fa"
     }
   ],
   "news": [
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798187387636,
+      "ts": 1798187955030,
       "source": "Binance 公告"
     },
     {
@@ -800,9 +1328,165 @@
       "url": "https://forum.solana.com/t/quhash-an-efficient-hash-based-commitment-for-account-states/5500",
       "ts": 1797022611000,
       "source": "Solana 治理"
+    },
+    {
+      "title": "Solieum: a Solana-compatible L2 that settles to Solana (public devnet, looking for feedback)",
+      "url": "https://forum.solana.com/t/solieum-a-solana-compatible-l2-that-settles-to-solana-public-devnet-looking-for-feedback/5495",
+      "ts": 1796972585000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "OKX Announces ACE User Protection and Repurchase Plan",
+      "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+      "ts": 1796811611084,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to delist ACE spot trading pairs",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+      "ts": 1796809811163,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "Updates to US VIP Trading Volume Thresholds - December 2026",
+      "url": "https://www.okx.com/en-us/help/updates-to-us-vip-trading-volume-thresholds-december-2026",
+      "ts": 1796774231822,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "PerpGuard Markets — prediction markets with TWAP settlement that resists last-minute manipulation (devnet demo, feedback wanted)",
+      "url": "https://forum.solana.com/t/perpguard-markets-prediction-markets-with-twap-settlement-that-resists-last-minute-manipulation-devnet-demo-feedback-wanted/5483",
+      "ts": 1796759293000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Need help choosing between the Braun i·Expert Pro 7 IPL device and older versions?",
+      "url": "https://forum.solana.com/t/need-help-choosing-between-the-braun-i-expert-pro-7-ipl-device-and-older-versions/5477",
+      "ts": 1796744776000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "ts": 1796738793000,
+      "source": "SEC 監管"
+    },
+    {
+      "title": "[Research &amp; Mainnet Release] LiquidityShield Labs Releases 5-Part Quantitative Monograph Series (Papers I–V), 256-Bit Empirical Enclosures, and Non-Custodial Uniswap v4 Hook Ruleset Alignment",
+      "url": "https://gov.uniswap.org/t/research-mainnet-release-liquidityshield-labs-releases-5-part-quantitative-monograph-series-papers-i-v-256-bit-empirical-enclosures-and-non-custodial-uniswap-v4-hook-ruleset-alignment/26380",
+      "ts": 1796335380000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "Suggestion to register post-quantum public keys under existing Solana addresses in account state data",
+      "url": "https://forum.solana.com/t/suggestion-to-register-post-quantum-public-keys-under-existing-solana-addresses-in-account-state-data/5461",
+      "ts": 1796318359000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Everyday UNI holders and delegation: what they don&#39;t realize, from the wallet-support side",
+      "url": "https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377",
+      "ts": 1796299108000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "OKX to delist ZKJ, NAVX, SD and RVN spot trading pairs ",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+      "ts": 1796198422056,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "Why Solana blockchain keep tokens",
+      "url": "https://forum.solana.com/t/why-solana-blockchain-keep-tokens/5369",
+      "ts": 1795869490000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+      "ts": 1795099142000,
+      "source": "SEC 監管"
+    },
+    {
+      "title": "SEC&#39;s 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization",
+      "url": "https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351",
+      "ts": 1794997517000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "[Executed] Proposal 105: [Temp Check] Protocol Fee Expansion: v4 on Five More Chains",
+      "url": "https://gov.uniswap.org/t/executed-proposal-105-temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349",
+      "ts": 1794852987000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "[Executed] Proposal 104: [Temp Check] Upgrade the v4 Protocol Fee System",
+      "url": "https://gov.uniswap.org/t/executed-proposal-104-temp-check-upgrade-the-v4-protocol-fee-system/26348",
+      "ts": 1794852768000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "About the Archive category",
+      "url": "https://gov.uniswap.org/t/about-the-archive-category/26347",
+      "ts": 1794599604000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "About the Uniswap Foundation category",
+      "url": "https://gov.uniswap.org/t/about-the-uniswap-foundation-category/26345",
+      "ts": 1794345066000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "About the Protocol Fees category",
+      "url": "https://gov.uniswap.org/t/about-the-protocol-fees-category/26344",
+      "ts": 1794340298000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "OKX to support VELODROME crypto migration",
+      "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+      "ts": 1792751410619,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "2026 Year-End Gift Announcement",
+      "url": "https://www.okx.com/en-us/help/2026",
+      "ts": 1790942784190,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX WebSocket Port 8443 Discontinuation Announcement",
+      "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
+      "ts": 1790758418444,
+      "source": "OKX 公告"
     }
   ],
   "cryptoNews": [
+    {
+      "title": "【联诚精密：首次回购公司股份65万股，支付999.79万元】金十数据12月25日讯，联诚精密公告，公司此前审议通过回购公司股份方案，回购股份将用于注销并减少公司注册资本，回购资金总额不低于5000万元（含）且不超过1亿元（含），回购价格不超过23元/股（含）。2026年12月25日，公司首次通过回购专用证券账户以集中竞价交易方式回购公司股份65万股，占公司总股本的0.4363%，最高成交价为15.7元/股，最低成交价为14.97元/股，成交总金额为999.79万元（不含交易费用）。",
+      "url": "https://flash.jin10.com/detail/20261225163750214800",
+      "ts": 1798187870000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十数据整理：每日债券市场要闻速递（2026-12-25）",
+      "url": "https://flash.jin10.com/detail/20261225163229912800",
+      "ts": 1798187549000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "在岸人民币兑美元12月25日16:30收盘报6.68400，较上一交易日下跌26点。",
+      "url": "https://flash.jin10.com/detail/20261225163129109800",
+      "ts": 1798187489000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【国家外汇管理局公布2026年11月中国外汇市场交易概况数据】金十数据12月25日讯，国家外汇管理局统计数据显示，2026年11月，中国外汇市场（不含外币对市场，下同）总计成交32.27万亿元人民币（等值4.81万亿美元）。其中，银行对客户市场成交4.79万亿元人民币（等值0.71万亿美元），银行间市场成交27.48万亿元人民币（等值4.09万亿美元）；即期市场成交10.73万亿元人民币（等值1.60万亿美元），衍生品市场成交21.54万亿元人民币（等值3.21万亿美元）。2026年1-11月，中国外汇市场累计成交294.50万亿元人民币（等值43.14万亿美元）。",
+      "url": "https://flash.jin10.com/detail/20261225163108954800",
+      "ts": 1798187468000,
+      "source": "金十快訊"
+    },
     {
       "title": "Eclipse：将于 2027 年 2 月 1 日解除剩余 ES 代币锁定，作为主网逐步关停的一部分",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151195",
@@ -876,42 +1560,6 @@
       "source": "金十快訊"
     },
     {
-      "title": "【广州市番禺区市监局：对卡蓓诺运营方介入调查】金十数据12月25日讯，从广州市番禺区市场监督管理局了解到，该局已对广州市平辰贸易有限公司就卡蓓诺洗发水宣传内容等介入调查。据公开资料显示，广州市平辰贸易有限公司为卡蓓诺商标持有者及运营方。此前该品牌陷入“假洋牌”争议，引发巨大舆论。",
-      "url": "https://flash.jin10.com/detail/20261225160445255800",
-      "ts": 1798185885000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "金十图示：2026年12月25日（周五）各大货币对表现",
-      "url": "https://flash.jin10.com/detail/20261225160347680800",
-      "ts": 1798185827000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十数据整理：每日房地产行业动态汇总（2026-12-25）",
-      "url": "https://flash.jin10.com/detail/20261225160227915800",
-      "ts": 1798185747000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十图示：2026年12月25日（周五）上海黄金交易所市场行情",
-      "url": "https://flash.jin10.com/detail/20261225160139179800",
-      "ts": 1798185699000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "<b>【上海黄金交易所12月25日（周五）交易行情】金十数据12月25日讯，延期补偿费支付方向：Au(T+D)—多付空，Ag(T+D)—多付空；</b><br/>注：表格数据由12月24日的20:00至次日2:30和12月25日的9:00至15:30的交易时段汇总形成。点击查看>>",
-      "url": "https://flash.jin10.com/detail/20261225160031118800",
-      "ts": 1798185631000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "多投行预测2027油价回落，但美联储或难以因此推动降息| 每日市场观察12.25",
-      "url": "https://flash.jin10.com/detail/20261225155757426800",
-      "ts": 1798185477000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "我在 Bitget Wallet 当数字游民，也在越南刷 Tinder",
       "url": "https://www.techflowpost.com/zh-CN/article/36409",
       "ts": 1798185306772,
@@ -981,6 +1629,18 @@
       "title": "Hack VC 2027 年展望：数据中心自建电源、最强 AI 模型不再外售、代币化股票崛起",
       "url": "https://www.techflowpost.com/zh-CN/article/36407",
       "ts": 1798180266806,
+      "source": "TechFlow"
+    },
+    {
+      "title": "数据：过去 7 日全网稳定币总市值减少约 12.87 亿美元，USDT 减少约 20.02 亿美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151183",
+      "ts": 1798180143039,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "野村维持SMC中性评级：合理市盈率从25倍降至18倍，紧盯半导体市场趋势",
+      "url": "https://www.techflowpost.com/zh-CN/article/36406",
+      "ts": 1798178801021,
       "source": "TechFlow"
     }
   ],
@@ -1107,90 +1767,541 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "中國工業產出年率",
+      "title": "中國製造業PMI",
       "country": "中國",
-      "ts": 1799978400000,
+      "ts": 1799027100000,
       "impact": "高",
       "star": 5,
       "forecast": "—",
-      "previous": "4.6%",
+      "previous": "51.6",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "中國零售銷售年率",
-      "country": "中國",
-      "ts": 1799978400000,
+      "title": "瑞士 Real Retail Sales 年率",
+      "country": "瑞士",
+      "ts": 1799047800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "3.8%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Sentix Investor Confidence",
+      "country": "歐元區",
+      "ts": 1799055000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.7",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大製造業PMI",
+      "country": "加拿大",
+      "ts": 1799073000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "50.1",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "英國 BRC Like-For-Like Retail Sales 年率",
+      "country": "英國",
+      "ts": 1799107260000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.2%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "瑞士CPI月率",
+      "country": "瑞士",
+      "ts": 1799134200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-0.3%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "瑞士CPI年率",
+      "country": "瑞士",
+      "ts": 1799134200000,
       "impact": "高",
       "star": 5,
+      "forecast": "—",
+      "previous": "1.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing Employment Index",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "54.2",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing New Orders Index",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "56.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國製造業PMI",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "55.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing Prices Paid",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "70.2",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 JOLTS Job Openings",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "7.739",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲綜合PMI",
+      "country": "澳洲",
+      "ts": 1799186400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "42.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲服務業PMI",
+      "country": "澳洲",
+      "ts": 1799186400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "42.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲CPI月率",
+      "country": "澳洲",
+      "ts": 1799195400000,
+      "impact": "中",
+      "star": 3,
       "forecast": "—",
       "previous": "0.5%",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "英國GDP月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "0%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國工業產出月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "0.3%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國 Manufacturing Production 月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "-0.4%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 NY Empire State Manufacturing Index",
-      "country": "美國",
-      "ts": 1800019800000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "15.9",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國零售銷售月率",
-      "country": "美國",
-      "ts": 1800019800000,
+      "title": "澳洲CPI年率",
+      "country": "澳洲",
+      "ts": 1799195400000,
       "impact": "高",
       "star": 5,
       "forecast": "—",
-      "previous": "0%",
+      "previous": "4.9%",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "美國工業產出月率",
-      "country": "美國",
-      "ts": 1800022500000,
+      "title": "中國服務業PMI",
+      "country": "中國",
+      "ts": 1799199900000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "51.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區綜合PMI",
+      "country": "歐元區",
+      "ts": 1799226000000,
       "impact": "中",
       "star": 3,
       "forecast": "—",
-      "previous": "-0.1%",
+      "previous": "51.3",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Core Harmonized Index of Consumer Prices 月率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "-0.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Core Harmonized Index of Consumer Prices 年率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "2.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Harmonized Index of Consumer Prices 月率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "-0.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Harmonized Index of Consumer Prices 年率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "3.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ADP Employment Change",
+      "country": "美國",
+      "ts": 1799241300000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "76",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國綜合PMI",
+      "country": "美國",
+      "ts": 1799246700000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "51.3",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 FOMC Minutes",
+      "country": "美國",
+      "ts": 1799262000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "日本 Labor Cash Earnings 年率",
+      "country": "日本",
+      "ts": 1799278200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "3.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Exports 年率",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "30.2%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Exports 年率CNY",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "23.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Imports 年率",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "41.8%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Imports 年率CNY",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "34.3%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國貿易帳",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "791.03",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區消費者信心指數",
+      "country": "歐元區",
+      "ts": 1799312400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-16.1",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Business Climate",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-0.01",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Economic Sentiment Indicator",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "95.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區PPI月率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "1.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區PPI年率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "13.1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區失業率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "6.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Challenger Job Cuts",
+      "country": "美國",
+      "ts": 1799317800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "75.321",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國當周初請失業金人數",
+      "country": "美國",
+      "ts": 1799328600000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Ivey Purchasing Managers Index",
+      "country": "加拿大",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "52",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Ivey Purchasing Managers Index s.a",
+      "country": "加拿大",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "55.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Factory Orders 月率",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services Employment Index",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "48.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services New Orders Index",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "61.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國服務業PMI",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "55.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services Prices Paid",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "68.5",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區零售銷售月率",
+      "country": "歐元區",
+      "ts": 1799402400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區零售銷售年率",
+      "country": "歐元區",
+      "ts": 1799402400000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "0.1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Average Hourly Wages 年率",
+      "country": "加拿大",
+      "ts": 1799415000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "2.3%",
       "actual": "—",
       "source": "FXStreet 日曆"
     }
@@ -13781,12 +14892,12 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116317734.57028443,
-    "netSupply": 883682265.4297156,
+    "deadBalance": 116321734.57028443,
+    "netSupply": 883678265.4297156,
     "burnPrevDay": 38000.0000000149,
     "burn7d": 322153.3564814925,
     "burn30d": 1744153.3564814776,
-    "annualPct": 2.401375848992385,
+    "annualPct": 2.401386718902591,
     "circulating": null
   },
   "uniProto": {
@@ -13938,8 +15049,8 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798187428276,
-      "source": "Farside 整理表 BTC＋AlgoSys/TFTC BTC（CC BY 4.0）",
+      "fetchedAt": 1798187983464,
+      "source": "Farside 整理表 BTC＋Farside 整理表 ETH＋AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
       "latestDate": "2026-12-24",
@@ -13950,68 +15061,69 @@
       "lagDays": 1
     },
     "mvrv": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "Snapshot",
-      "count": 36,
+      "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798187428276,
-      "source": "公告多來源：Cointelegraph／The Block／SEC 監管／Binance 公告／Solana 治理／OKX 公告／Uniswap 治理",
-      "count": 40,
+      "fetchedAt": 1798187983464,
+      "source": "公告多來源：Uniswap 治理／The Block／Cointelegraph／SEC 監管／Solana 治理／OKX 公告／Binance 公告",
+      "count": 62,
       "stale": false,
       "sourceCounts": {
         "Binance 公告": 10,
         "Cointelegraph": 10,
         "The Block": 10,
-        "OKX 公告": 3,
-        "Uniswap 治理": 2,
-        "Solana 治理": 5
+        "OKX 公告": 10,
+        "Uniswap 治理": 10,
+        "Solana 治理": 10,
+        "SEC 監管": 2
       },
-      "latestTs": 1798187387636
+      "latestTs": 1798187955030
     },
     "cryptoNews": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 12,
-        "金十快訊": 12,
-        "金十快訊・重要": 3,
-        "TechFlow": 3
+        "金十快訊": 11,
+        "金十快訊・重要": 2,
+        "TechFlow 快訊": 13,
+        "TechFlow": 4
       },
-      "latestTs": 1798187388233,
-      "jin10Count": 15
+      "latestTs": 1798187870000,
+      "jin10Count": 13
     },
     "econ": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "經濟日曆多源合併",
-      "count": 19,
+      "count": 60,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 19
+        "FXStreet 日曆": 60
       },
-      "latestTs": 1800022500000,
+      "latestTs": 1799415000000,
       "jin10Count": 0,
       "jin10Fetched": 0,
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "經濟日曆累積合併",
       "count": 1144,
       "stale": false,
@@ -14022,19 +15134,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798187428276,
+      "fetchedAt": 1798187983464,
       "source": "Solana status",
       "count": 1,
       "stale": false
