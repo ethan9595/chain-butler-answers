@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798158620215,
+  "publishedAt": 1798160390833,
   "etf": [
     {
       "asset": "BTC",
@@ -31,10 +31,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.40641927398703,
-    "ethPct": 10.474755771052504,
-    "totalMcapUsd": 1817291742228.7148,
-    "totalMcapChange24hPct": 0.3349234963772285
+    "btcPct": 54.451199778116965,
+    "ethPct": 10.471963226351505,
+    "totalMcapUsd": 1819281991781.644,
+    "totalMcapChange24hPct": 0.4702711975056204
   },
   "gov": [
     {
@@ -168,6 +168,78 @@
   ],
   "cryptoNews": [
     {
+      "title": "美股潮向（12 月 25 日）：平安夜美股全线收涨连红两周，Anthropic 创收盘新高，Strategy 涨逾 7%、芯片股承压",
+      "url": "https://www.techflowpost.com/zh-CN/article/36397",
+      "ts": 1798160352203,
+      "source": "TechFlow"
+    },
+    {
+      "title": "加密早报：圣诞全球多地金融市场休市一日，俄罗斯最大银行 Sberbank 开放加密货币交易",
+      "url": "https://www.techflowpost.com/zh-CN/article/36396",
+      "ts": 1798160311668,
+      "source": "TechFlow"
+    },
+    {
+      "title": "【长电科技江阴厂区火情情况说明：火情已被及时扑灭，未造成人员伤亡】金十数据12月25日讯，长电科技发布江阴厂区火情的情况说明，12月24日18时50分许，位于江阴的长电先进封装有限公司一厂房屋顶发生火情。公司立即启动突发事件应急预案，并全力配合消防部门开展灭火救援。火情已被及时扑灭，未造成人员伤亡。事发时，该厂区正按计划开展例行停电检修及施工。经初步排查，过火范围主要位于厂房屋顶，未直接波及主要生产区域。目前，起火原因仍在调查中，公司正协同相关单位开展后续评估与处置工作。",
+      "url": "https://flash.jin10.com/detail/20261225085739085800",
+      "ts": 1798160259000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "BNB Chain 推出 Hooke 升级，引入后量子签名验证功能",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151154",
+      "ts": 1798160198575,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【中国地震局与国家数据集团有限公司签署合作协议】金十数据12月25日讯，近日，中国地震局与国家数据集团有限公司签署公共数据资源开发利用合作框架协议。双方将围绕地震公共数据管理体系建设、数据基础设施互联互通、公共数据开发利用、人工智能创新应用开展合作，协同推进数据归集汇聚、标准规范统一与分类分级管理。依托国家数据基础设施，联合打造防震减灾领域高质量数据集、共建防震减灾领域大模型，筑牢覆盖数据全生命周期的安全防护底线，释放数据价值。",
+      "url": "https://flash.jin10.com/detail/20261225085258037800",
+      "ts": 1798159978000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【两市融资余额减少7.19亿元】截至12月24日，上交所融资余额报11466.02亿元，较前一交易日减少3.3亿元；深交所融资余额报10307.24亿元，较前一交易日减少3.89亿元；两市合计21773.26亿元，较前一交易日减少7.19亿元。",
+      "url": "https://flash.jin10.com/detail/20261225084729748800",
+      "ts": 1798159649000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月25日（周五）投机情绪指数",
+      "url": "https://flash.jin10.com/detail/20261225084014626800",
+      "ts": 1798159214000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "日本11月煤炭进口总量下降6.5%。动力煤进口量同比下降8.4%，炼焦煤进口量环比下降2.2%，无烟煤进口量下降6.8%。",
+      "url": "https://flash.jin10.com/detail/20261225083918995800",
+      "ts": 1798159159000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Paribu：若攻击者在 48 小时内归还 80% 资产，将放弃剩余 20% 追索权",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151153",
+      "ts": 1798159153285,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "日本11月液化天然气进口量增长4.7%；原油进口量增长1.0%。",
+      "url": "https://flash.jin10.com/detail/20261225083645382800",
+      "ts": 1798159005000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "俄罗斯加密货币投资者在迪拜坠楼身亡，生前负债超过 1200 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151152",
+      "ts": 1798158812429,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "2026全球市场十大惊魂：暴跌、逼空、熔断、闪崩，反转比涨跌更刺激！",
+      "url": "https://flash.jin10.com/detail/20261225083145681800",
+      "ts": 1798158705000,
+      "source": "金十快訊・重要"
+    },
+    {
       "title": "WalletConnect 披露内部系统遭未经授权访问，部分用户及合作方信息泄露",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151151",
       "ts": 1798158475819,
@@ -228,64 +300,16 @@
       "source": "金十快訊"
     },
     {
-      "title": "美国总统特朗普：那些说对伊朗的攻击是错误的人都是傻瓜。",
-      "url": "https://flash.jin10.com/detail/20261225081104894800",
-      "ts": 1798157464000,
-      "source": "金十快訊"
-    },
-    {
       "title": "DeDust 恢复路由服务，3099 个旧版 CPMM v2 流动性池仍暂停运行",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151148",
       "ts": 1798157463650,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "美国总统特朗普：刚刚签署文件，对无烟煤进口征收100%关税，这将使我们的煤矿蓬勃发展。",
-      "url": "https://flash.jin10.com/detail/20261225080844807800",
-      "ts": 1798157324000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【柬埔寨国家银行行长称柬部分银行技术系统被非法入侵】金十数据12月25日讯，当地时间12月24日，柬埔寨国家银行行长谢丝蕾在社交媒体发文称，近期有犯罪分子入侵部分银行IT系统，盗取客户账户信息并转移资金。为降低此类风险，柬埔寨国家银行决定暂时限制机构间转账金额，直至各银行完成IT系统升级。",
-      "url": "https://flash.jin10.com/detail/20261225080818301800",
-      "ts": 1798157298000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "新闻交易员：华尔街都在猜方向，真正的风险藏在融资里",
-      "url": "https://flash.jin10.com/detail/20261225080711097800",
-      "ts": 1798157231000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "圣诞当天，全球多地金融市场休市一日",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151147",
       "ts": 1798157160192,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【伊朗国家电视台公开多地无人机生产画面】金十数据12月25日讯，伊朗国家电视台24日播出了伊朗多地无人机生产车间的画面。伊朗陆军司令阿里·贾汉沙希表示，伊朗陆军正在生产包括侦察型、作战型和自杀式等各类无人机。这些无人机由陆军年轻专家利用伊朗最新技术制造，旨在加强部队防御能力。这类无人机可实施精确打击、确保目标被彻底摧毁，并降低作战成本。",
-      "url": "https://flash.jin10.com/detail/20261225080458752800",
-      "ts": 1798157098000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【圣诞当天，全球多地金融市场休市一日】金十数据12月25日讯，圣诞节（12月25日）假期，多地金融市场休市一日。股市方面，新西兰、澳大利亚、韩国、中国台湾、中国香港、印度、德国、意大利、英国、西班牙、法国、美国、加拿大股市休市一日。与此同时，芝商所（CME）和洲际交易所（ICE）也闭市一日，贵金属、美油、布油、外汇、美股、美债期货交易全天暂停。敬请各位投资者留意。",
-      "url": "https://flash.jin10.com/detail/20261225080306221800",
-      "ts": 1798156986000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【2026年外资买入日本股票规模有望创13年来新高】金十数据12月25日讯，今年外资买入日本股票的规模有望达到2013年以来最高水平。随着全球AI行情逐渐降温，部分策略师预计，外资明年的资金流入势头仍将延续。根据日本交易所集团的数据，截至12月18日，海外投资者已连续第四年净买入日本现货股票，2026年累计净买入金额达到8.015万亿日元（约合495亿美元），较上年增长48%。现货股票与期货合计净买入金额为5.8万亿日元，创三年来最高水平。此次资金流入规模为日本前首相安倍晋三推行“安倍经济学”初期以来最大。随着现任首相高市早苗推动总额创纪录的151.7万亿日元支出计划，部分策略师认为，这可能成为推动2027年外资进一步流入的催化剂。",
-      "url": "https://flash.jin10.com/detail/20261225080139880800",
-      "ts": 1798156899000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "日经225指数12月25日（周五）开盘下跌221.76点，跌幅0.37%，报60393.63点。",
-      "url": "https://flash.jin10.com/detail/20261225080118037800",
-      "ts": 1798156878000,
-      "source": "金十快訊"
     },
     {
       "title": "马斯克：Grok 4.8 将采用 1.8T 循环模型",
@@ -321,30 +345,6 @@
       "title": "特朗普称拟签署 AI 出口管制法案",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151141",
       "ts": 1798135840604,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美股盘中：三大股指扩大涨幅，道指涨约 0.8%，Strategy 涨约 7.6%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151140",
-      "ts": 1798134260120,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "XRP 和 SOL 主导 2026 年山寨币 ETF 资金流",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151139",
-      "ts": 1798131853913,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "TradeXYZ 推出 OpenAI 和 Anduril 私募市场永续合约",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151138",
-      "ts": 1798130421247,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "币安钱包：Butter Network 旧版路由合约 Router V3 遭攻击，问题合约不在其跨链供应商范围内",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151137",
-      "ts": 1798128212352,
       "source": "TechFlow 快訊"
     }
   ],
@@ -13177,21 +13177,21 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 1385506.67,
-      "total7d": 9536305.99,
-      "total30d": 50139333.87
+      "total24h": 1685434.99,
+      "total7d": 9722603.98,
+      "total30d": 50431460.14000001
     },
     "revenue": {
-      "total24h": 145743,
-      "total7d": 1019259,
-      "total30d": 6212028
+      "total24h": 150073,
+      "total7d": 990881,
+      "total30d": 6200389
     },
     "volume": {
-      "total24h": 1305931256.01,
-      "total7d": 9140792325.14,
-      "total30d": 52424263671.58
+      "total24h": 1316023955.01,
+      "total7d": 8924942384.02,
+      "total30d": 52129547413.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2635482520
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
@@ -13203,26 +13203,26 @@
       "latestDate": "2026-12-22"
     },
     "mvrv": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-23"
     },
     "dominance": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -13232,20 +13232,21 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 15,
+        "TechFlow": 2,
         "金十快訊": 10,
-        "金十快訊・重要": 5
+        "TechFlow 快訊": 14,
+        "金十快訊・重要": 4
       },
-      "latestTs": 1798158475819,
-      "jin10Count": 15
+      "latestTs": 1798160352203,
+      "jin10Count": 14
     },
     "econ": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "經濟日曆多源合併",
       "count": 21,
       "stale": false,
@@ -13259,7 +13260,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "經濟日曆累積合併",
       "count": 1144,
       "stale": false,
@@ -13270,19 +13271,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798158620215,
+      "fetchedAt": 1798160390833,
       "source": "Solana status",
       "count": 1,
       "stale": false
