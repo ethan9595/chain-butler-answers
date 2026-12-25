@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798230649050,
+  "publishedAt": 1798232417415,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.39766540734616,
-    "ethPct": 10.55322840372576,
-    "totalMcapUsd": 1823056008094.3254,
-    "totalMcapChange24hPct": -1.2078574256795185
+    "btcPct": 54.41619885595498,
+    "ethPct": 10.545818522208576,
+    "totalMcapUsd": 1823201323773.748,
+    "totalMcapChange24hPct": -1.1299045078314978
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798230618879,
+      "ts": 1798232382850,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,36 @@
   ],
   "cryptoNews": [
     {
+      "title": "【伊拉克民兵武装称对美军驻科威特基地发动袭击】金十数据12月26日讯，当地时间25日，伊拉克民兵武装“伊斯兰抵抗组织”发表声明称，为回应美军近期从科威特境内军事基地针对伊拉克实施的侵略行为，该组织24日对位于科威特的美军基地发动了袭击。科威特外交部当天早些时候表示，24日晚针对科威特境内的无人机袭击由伊拉克境内民兵组织发动，科方予以谴责，并保留自卫权。",
+      "url": "https://flash.jin10.com/detail/20261226045726281800",
+      "ts": 1798232246000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【芬兰称一俄罗斯军机涉嫌侵犯芬领空】金十数据12月26日讯，当地时间12月25日，芬兰国防部通报称，当日晚间，一架俄罗斯武装部队飞机涉嫌在波罗的海波尔沃附近侵犯了芬兰领空。据芬兰国防部长海凯宁称，芬兰对此次涉嫌的领空侵犯事件予以高度重视，并已立即展开调查。他还表示，芬兰边防部门负责调查此次涉嫌的领空侵犯事件，并负责该事件后续信息的发布。目前，俄罗斯方面对此暂无回应。",
+      "url": "https://flash.jin10.com/detail/20261226045510393800",
+      "ts": 1798232110000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【伊拉克军方查获74枚“伊斯兰国”遗留火箭弹】金十数据12月26日讯，伊拉克国防部发言人叶海亚·拉苏尔25日发表声明说，伊军方在北部萨拉赫丁省查获一处极端组织“伊斯兰国”遗留的武器弹药库，共收缴74枚火箭弹。",
+      "url": "https://flash.jin10.com/detail/20261226043658689800",
+      "ts": 1798231018000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "芬兰国防部：周五，一架俄罗斯军用飞机涉嫌在芬兰湾上空侵犯芬兰领空。",
+      "url": "https://flash.jin10.com/detail/20261226043416508800",
+      "ts": 1798230856000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【马斯克：SpaceX AI训练效率仍有较大提升空间】金十数据12月26日讯，SpaceX(SPCX.O)创始人马斯克此前表示，公司仅需20天即可利用22万块英伟达GB300训练3.6万亿参数模型，训练数据量约130万亿Token。Epoch AI研究员估算，该训练计算量约为微软MAI-Base-2模型的数倍，马斯克随后进一步上调了计算量估算值，并指出目前训练仍以BF16为最低计算精度，未来采用NVFP4量化技术，并优化NVLink和以太网传输效率，仍有望进一步缩短训练时间。他指出，目前计算资源相对充足，GPU之间的通信效率、网络带宽及大规模集群的故障处理仍是主要瓶颈。其中，星链团队将卫星网络通信优化技术应用于AI训练网络层，有效解决连接不稳定和数据包开销问题，成为此次大规模训练的重要技术支撑。",
+      "url": "https://flash.jin10.com/detail/20261226043339840800",
+      "ts": 1798230819000,
+      "source": "金十快訊"
+    },
+    {
       "title": "据伊朗塔斯尼姆通讯社：伊朗革命卫队声称，两艘违规油轮在关闭导航系统的情况下于霍尔木兹海峡东部航行时，撞上海上水雷并起火。",
       "url": "https://flash.jin10.com/detail/20261226040250237800",
       "ts": 1798228970000,
@@ -1530,40 +1560,10 @@
       "source": "金十快訊"
     },
     {
-      "title": "上海黄金交易所黄金T+D 12月25日（周五）晚盘收盘上涨0.51%报785.35元/克；<br/>上海黄金交易所白银T+D 12月25日（周五）晚盘收盘上涨1.96%报10270.0元/千克。",
-      "url": "https://flash.jin10.com/detail/20261226023214354800",
-      "ts": 1798223534000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【巴基斯坦撤销卡塔尔半岛电视台驻当地办公室许可】金十数据12月26日讯，据法新社报道，巴基斯坦撤销卡塔尔半岛电视台驻伊斯兰堡办公室的运营许可，理由是其未获准续期。此前，巴方不满该媒体报道俾路支省一起矿场袭击事件时，将武装人员称为“战士”和“分离主义者”。巴基斯坦当局此前还曾屏蔽半岛电视台英文网站，原因是其不当报道了巴控克什米尔地区的局势。",
-      "url": "https://flash.jin10.com/detail/20261226022048807800",
-      "ts": 1798222848000,
-      "source": "金十快訊"
-    },
-    {
       "title": "去中心化 VPN 网络 Sentinel 社区通过迁移至 Solana 的提案",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151242",
       "ts": 1798222369933,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美国联邦众议员卡纳：古巴对美国不构成威胁，不需要再打一场战争。",
-      "url": "https://flash.jin10.com/detail/20261226015318457800",
-      "ts": 1798221198000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【普京签署总统令征兵28.6万人】金十数据12月26日讯，俄罗斯总统普京25日签署总统令，征召28.6万俄公民参军服役，同时安排服役期满的一些军人退役。据俄法律信息网站当天公布的这份总统令，俄联邦政府、俄联邦各主体的执行机关和征兵委员会，须在2027年全年确保完成征召28.6万名年龄18岁至30岁、且未列入预备役的俄公民参军服役；为服役期满的士兵、中士和军士长办理退役。该总统令自签署之日起生效。",
-      "url": "https://flash.jin10.com/detail/20261226014706470800",
-      "ts": 1798220826000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【以色列国防部长利伯曼要求调查内塔尼亚胡卸任前下令袭击伊朗一事】金十数据12月26日讯，据《以色列时报》报道，利伯曼要求总检察长调查前总理内塔尼亚胡是否涉嫌违法。利伯曼称，内塔尼亚胡卸任前一日曾下令军方在三天内袭击伊朗，即使没有美国支持也要执行，质疑此举可能出于阻止新政府组建或迫使其陷入安全困境等政治目的。此外，内塔尼亚胡未获政府或安全内阁正式授权便下达袭击命令，可能违反《政府基本法》。利伯曼要求调查命令的合法性及背后动机，并考虑启动刑事调查。此前，内塔尼亚胡指责利伯曼和现任总理埃森科特取消了袭击计划。以军总参谋长扎米尔则称，军方没有足够时间执行命令，且行动需要与美国协调。",
-      "url": "https://flash.jin10.com/detail/20261226012422847800",
-      "ts": 1798219462000,
-      "source": "金十快訊"
     },
     {
       "title": "美国众议院多数党党鞭 Emmer 称计划下届国会将 BRCA 作为单独法案重新提出",
@@ -14476,7 +14476,7 @@
       "total7d": 8921075738.02,
       "total30d": 52125680767.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2660950362
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -14627,7 +14627,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14639,27 +14639,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798230649050,
-      "source": "公告多來源：The Block／Cointelegraph／Binance 公告／SEC 監管／OKX 公告／Solana 治理／Uniswap 治理",
+      "fetchedAt": 1798232417415,
+      "source": "公告多來源：Cointelegraph／Binance 公告／The Block／Uniswap 治理／OKX 公告／SEC 監管／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14671,10 +14671,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798230618879
+      "latestTs": 1798232382850
     },
     "cryptoNews": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -14682,11 +14682,11 @@
         "金十快訊": 15,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798228970000,
+      "latestTs": 1798232246000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "經濟日曆多源合併",
       "count": 19,
       "stale": false,
@@ -14699,7 +14699,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14710,19 +14710,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798230649050,
+      "fetchedAt": 1798232417415,
       "source": "Solana status",
       "count": 1,
       "stale": false
