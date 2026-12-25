@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798207217982,
+  "publishedAt": 1798209030822,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.517640019763355,
-    "ethPct": 10.5799258980284,
-    "totalMcapUsd": 1843011504603.355,
-    "totalMcapChange24hPct": -0.9979743335176486
+    "btcPct": 54.50701593513085,
+    "ethPct": 10.58460587366252,
+    "totalMcapUsd": 1836118880770.1196,
+    "totalMcapChange24hPct": -0.9340174554677249
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798207177550,
+      "ts": 1798208978517,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,42 @@
   ],
   "cryptoNews": [
     {
+      "title": "特朗普将签芯片出口管制法案，AI基建杠杆裂缝显现？ | Plus日报",
+      "url": "https://flash.jin10.com/detail/20261225222614299800",
+      "ts": 1798208774000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美国欧洲司令部：俄乌圣诞停火协议目前仍在维持】金十数据12月25日讯，负责指挥美国驻欧洲军事力量的美国欧洲司令部周五表示，俄罗斯与乌克兰之间的停火协议目前仍在维持。美国欧洲司令部在社交媒体平台X上发文称：“过去24小时内，俄罗斯与乌克兰之间的圣诞停火协议一直得到维持。经过近五年的战争，自停火开始以来，双方均未报告发生重大远程打击行动。”乌克兰谈判代表戴维·阿拉哈米亚周四表示，美国已通过其欧洲司令部启动了一项监督机制，每天将发布数次监测报告。美国欧洲司令部的一名发言人表示：“美国欧洲司令部及其他盟友一直在持续监测乌克兰局势的发展。”",
+      "url": "https://flash.jin10.com/detail/20261225222606073800",
+      "ts": 1798208766000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Solana 圣诞节期间新增 1.42 万个代币化股票钱包",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151234",
+      "ts": 1798208402826,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【美国冬季风暴席卷多地：近24万人圣诞节断电，数百架次航班受影响】金十数据12月25日讯，强风、降雪和降雨席卷美国多地，冬季风暴威胁着美国各地的圣诞节庆祝活动，导致数十万用户停电，并扰乱了交通出行计划。据停电监测网站Poweroutage.us的数据，截至美国东部时间凌晨5时20分（北京时间18时20分），美国约有23.9万用户断电，其中主要集中在美国东海岸地区。据航班追踪服务网站FlightAware的数据，超过600架从美国出发或飞往美国的航班受到影响，其中包括268架次航班取消。就在平安夜当天，已有超过1,200架次航班被取消，另有数千架次航班延误。美国国家气象局（NWS）表示，五大湖地区和美国东部地区在整个圣诞节期间仍将受到影响，期间将持续出现“强雷暴天气”。",
+      "url": "https://flash.jin10.com/detail/20261225221453525800",
+      "ts": 1798208093000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "李林家办旗下 UMX、新火集团等公司启动裁员",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151233",
+      "ts": 1798207662888,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "币安钱包推出跨链桥保护计划，初始预算 100 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151232",
+      "ts": 1798207297100,
+      "source": "TechFlow 快訊"
+    },
+    {
       "title": "美国驻欧洲司令部：俄罗斯与乌克兰之间的圣诞停火正在维持。经过近五年的战争，自停火开始以来，双方均未报告发生重大远程打击。",
       "url": "https://flash.jin10.com/detail/20261225215823555800",
       "ts": 1798207103000,
@@ -1536,22 +1572,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【美国前防长警告特朗普政府：对古巴采取军事行动可能演变为全面战争】金十数据12月25日讯，据美国国会山报报道，美国前国防部长、中央情报局前局长莱昂·帕内塔严厉批评有关特朗普政府正在考虑对古巴发动军事打击的报道。他警告称，对古巴采取军事行动不会像近一年前突袭抓捕委内瑞拉总统尼古拉斯·马杜罗那样简单。帕内塔表示：“当时那是一项情报行动，目的是抓捕马杜罗。而现在听起来，这将是一场针对古巴的全面军事行动。这其中存在许多令人担忧的问题。”两名知情人士透露，特朗普政府正在制定可能入侵古巴的计划，部分专家认为，特朗普可能在1月3日民主党重新掌控国会前下令采取行动。届时，民主党人可能会试图阻止此类行动。帕内塔还指出，美国目前仍将大量军事资源投入对伊朗的战争，而这场原本预计仅持续数周的冲突即将进入第十个月，此时再对古巴采取军事行动将面临更多问题。",
-      "url": "https://flash.jin10.com/detail/20261225212547591800",
-      "ts": 1798205147000,
-      "source": "金十快訊"
-    },
-    {
       "title": "阿联酋「间谍亲王」支持的投资者清退特朗普家族拟议加密银行 49% 股权",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151229",
       "ts": 1798204936002,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "正在直播中",
-      "url": "https://flash.jin10.com/detail/20261225212036959800",
-      "ts": 1798204836000,
-      "source": "金十快訊"
     },
     {
       "title": "OnchainLens：Coinbase 攻击者关联地址涉及转移 8601 万美元",
@@ -1576,24 +1600,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151226",
       "ts": 1798204199425,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【信维通信：MLCC聚焦AI芯片、数据中心及服务器、车载三大赛道，正切入国内外重点客户】金十数据12月25日讯，信维通信在在互动平台表示，MLCC聚焦AI芯片、数据中心及服务器、车载三大高端赛道，正加速切入国内外重点客户，截至三季度，信维电科已进入多家北美科技客户MLCC产品验证阶段，同时也完成国内大客户的服务器高容MLCC核心料号验证并于四季度开始出货，目前已有多款料号稳定量产。",
-      "url": "https://flash.jin10.com/detail/20261225210921549800",
-      "ts": 1798204161000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "优邦科技在互动平台表示，截至目前，公司及子公司主营业务暂不涉及光刻胶相关产品。",
-      "url": "https://flash.jin10.com/detail/20261225210842437800",
-      "ts": 1798204122000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十图示：2026年12月25日（周五）投机情绪指数",
-      "url": "https://flash.jin10.com/detail/20261225210749457800",
-      "ts": 1798204069000,
-      "source": "金十快訊"
     },
     {
       "title": "Butter Router 事件现白帽救援：wh1tehat.eth 称救出逾 60 万美元，用户可在 12 月 27 日前申领退款",
@@ -1632,16 +1638,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "SBI 控股与 GELEX、FPT 签署谅解备忘录，拟联合探索投资越南加密交易所 VIXEX 合计 49% 股份",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151219",
-      "ts": 1798200441989,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "交易员平掉 236.1 枚 BTC 多头仓位，获利约 9.75 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151218",
-      "ts": 1798198827001,
-      "source": "TechFlow 快訊"
+      "title": "摩根大通研报解读：美中芯片规则收紧与贸易协议变薄，短期休战难改供应链碎片化趋势",
+      "url": "https://www.techflowpost.com/zh-CN/article/36416",
+      "ts": 1798198234993,
+      "source": "TechFlow"
     }
   ],
   "econ": [
@@ -11288,7 +11288,7 @@
       "ts": 1798475400000,
       "impact": "低",
       "star": 2,
-      "forecast": "—",
+      "forecast": "4.311%",
       "previous": "4.345%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -14476,7 +14476,7 @@
       "total7d": 8921075738.02,
       "total30d": 52125680767.590004
     },
-    "tvlUsd": 2697874566
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -14627,7 +14627,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14639,27 +14639,27 @@
       "lagDays": 1
     },
     "mvrv": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798207217982,
-      "source": "公告多來源：Binance 公告／The Block／Solana 治理／Cointelegraph／Uniswap 治理／OKX 公告／SEC 監管",
+      "fetchedAt": 1798209030822,
+      "source": "公告多來源：The Block／Cointelegraph／OKX 公告／SEC 監管／Binance 公告／Uniswap 治理／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14671,24 +14671,24 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798207177550
+      "latestTs": 1798208978517
     },
     "cryptoNews": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "TechFlow 快訊": 14,
+        "金十快訊": 12,
+        "TechFlow 快訊": 15,
         "金十快訊・重要": 1,
-        "TechFlow": 1
+        "TechFlow": 2
       },
-      "latestTs": 1798207103000,
-      "jin10Count": 15
+      "latestTs": 1798208774000,
+      "jin10Count": 13
     },
     "econ": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "經濟日曆多源合併",
       "count": 19,
       "stale": false,
@@ -14701,7 +14701,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14712,19 +14712,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798207217982,
+      "fetchedAt": 1798209030822,
       "source": "Solana status",
       "count": 1,
       "stale": false
