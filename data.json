@@ -1,10 +1,15 @@
 {
-  "publishedAt": 1798185611116,
+  "publishedAt": 1798185836837,
   "etf": [
     {
       "asset": "BTC",
       "date": "2026-12-24",
       "totalUsdM": 281.7
+    },
+    {
+      "asset": "ETH",
+      "date": "2026-12-24",
+      "totalUsdM": 36.4
     },
     {
       "asset": "BTC",
@@ -95,11 +100,6 @@
       "asset": "ETH",
       "date": "2026-12-11",
       "totalUsdM": -3
-    },
-    {
-      "asset": "ETH",
-      "date": "2026-12-10",
-      "totalUsdM": 19.1
     }
   ],
   "mvrv": [
@@ -166,10 +166,220 @@
   ],
   "news": [
     {
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+      "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
+      "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
+      "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
+      "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
+      "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+      "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
+      "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
+      "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+      "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Binance Will Resume Listing of Predict (PREDICT)",
+      "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
+      "ts": 1798185811481,
+      "source": "Binance 公告"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798178400000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "6 of the biggest crypto security questions this year",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798163340000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "ts": 1798142462000,
+      "source": "The Block"
+    },
+    {
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "ts": 1798131662000,
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798129560000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "ts": 1798120862000,
+      "source": "The Block"
+    },
+    {
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798115056000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798109782000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798103288000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "ts": 1798100711000,
+      "source": "The Block"
+    },
+    {
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798086425000,
+      "source": "Cointelegraph"
+    },
+    {
       "title": "OKX to delist ZENT, DEGEN and SCR spot trading pairs",
       "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
       "ts": 1798081103726,
       "source": "OKX 公告"
+    },
+    {
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798080787000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+      "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+      "ts": 1798068662000,
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+      "ts": 1798060367000,
+      "source": "The Block"
+    },
+    {
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "ts": 1798054262000,
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798052413000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798049308000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin’s Attention Vacuum",
+      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+      "ts": 1798046820000,
+      "source": "The Block"
+    },
+    {
+      "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+      "ts": 1798037749000,
+      "source": "The Block"
+    },
+    {
+      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+      "ts": 1798011107000,
+      "source": "The Block"
+    },
+    {
+      "title": "Benchmarking an O(1) Gas Uniswap v4 Hook for Cascade Drain Protection &amp; Anti-Sandwich MEV Capture",
+      "url": "https://gov.uniswap.org/t/benchmarking-an-o-1-gas-uniswap-v4-hook-for-cascade-drain-protection-anti-sandwich-mev-capture/26428",
+      "ts": 1797860931000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "Bringing Uniswap into Academic Literature: Seeking Contributors for Brief Interviews",
+      "url": "https://gov.uniswap.org/t/bringing-uniswap-into-academic-literature-seeking-contributors-for-brief-interviews/26422",
+      "ts": 1797768814000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "Proving a transaction succeeded: SIMD-0064 receipts in the bank hash",
+      "url": "https://forum.solana.com/t/proving-a-transaction-succeeded-simd-0064-receipts-in-the-bank-hash/5529",
+      "ts": 1797592352000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Solana DeFi token architecture: mint authority and metadata tips",
+      "url": "https://forum.solana.com/t/solana-defi-token-architecture-mint-authority-and-metadata-tips/5528",
+      "ts": 1797591239000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Post-quantum migration for an SVM layer-2: recovery-key commitments and a cut-off block. Feedback wanted",
+      "url": "https://forum.solana.com/t/post-quantum-migration-for-an-svm-layer-2-recovery-key-commitments-and-a-cut-off-block-feedback-wanted/5526",
+      "ts": 1797582669000,
+      "source": "Solana 治理"
     },
     {
       "title": "OKX to support ZIL crypto migration",
@@ -184,79 +394,37 @@
       "source": "OKX 公告"
     },
     {
-      "title": "OKX Announces ACE User Protection and Repurchase Plan",
-      "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
-      "ts": 1796811611084,
-      "source": "OKX 公告"
+      "title": "Feedback wanted: plain-language issuer-power checks for Solana tokens",
+      "url": "https://forum.solana.com/t/feedback-wanted-plain-language-issuer-power-checks-for-solana-tokens/5506",
+      "ts": 1797149364000,
+      "source": "Solana 治理"
     },
     {
-      "title": "OKX to delist ACE spot trading pairs",
-      "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
-      "ts": 1796809811163,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "Updates to US VIP Trading Volume Thresholds - December 2026",
-      "url": "https://www.okx.com/en-us/help/updates-to-us-vip-trading-volume-thresholds-december-2026",
-      "ts": 1796774231822,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "OKX to delist ZKJ, NAVX, SD and RVN spot trading pairs ",
-      "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
-      "ts": 1796198422056,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "OKX to support VELODROME crypto migration",
-      "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
-      "ts": 1792751410619,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "2026 Year-End Gift Announcement",
-      "url": "https://www.okx.com/en-us/help/2026",
-      "ts": 1790942784190,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "OKX WebSocket Port 8443 Discontinuation Announcement",
-      "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
-      "ts": 1790758418444,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "OKX to delist DORA, ICX, STORJ, ZEUS and ELF spot trading pairs",
-      "url": "https://www.okx.com/en-us/help/okx-to-delist-dora-icx-storj-zeus-and-elf-spot-trading-pairs",
-      "ts": 1790157613684,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "OKX to delist selected USD spot trading pair",
-      "url": "https://www.okx.com/en-us/help/okx-to-delist-aeon-usd-spot-trading-pair",
-      "ts": 1790146816439,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "OKX to delist selected USD spot trading pairs",
-      "url": "https://www.okx.com/en-us/help/okx-to-delist-selected-usd-spot-trading-pairs",
-      "ts": 1789038013041,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "OKX Is Consolidating USD and USDC Spot Order Books — Effective September 30, 2026",
-      "url": "https://www.okx.com/en-us/help/okx-is-consolidating-usd-and-usdc-spot-order-books-effective-september-30-2026",
-      "ts": 1788359156370,
-      "source": "OKX 公告"
-    },
-    {
-      "title": "Notice: Fee Update for USDT-USD, USDG-USDT and RLUSD-USDT — Effective September 1, 2026",
-      "url": "https://www.okx.com/en-us/help/notice-fee-update-for-usdt-usd-usdg-usdt-rlusd-usdt-effective-sept-1",
-      "ts": 1787071762027,
-      "source": "OKX 公告"
+      "title": "QuHash: An efficient hash-based commitment for account states",
+      "url": "https://forum.solana.com/t/quhash-an-efficient-hash-based-commitment-for-account-states/5500",
+      "ts": 1797022611000,
+      "source": "Solana 治理"
     }
   ],
   "cryptoNews": [
+    {
+      "title": "金十数据整理：每日房地产行业动态汇总（2026-12-25）",
+      "url": "https://flash.jin10.com/detail/20261225160227915800",
+      "ts": 1798185747000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月25日（周五）上海黄金交易所市场行情",
+      "url": "https://flash.jin10.com/detail/20261225160139179800",
+      "ts": 1798185699000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<b>【上海黄金交易所12月25日（周五）交易行情】金十数据12月25日讯，延期补偿费支付方向：Au(T+D)—多付空，Ag(T+D)—多付空；</b><br/>注：表格数据由12月24日的20:00至次日2:30和12月25日的9:00至15:30的交易时段汇总形成。点击查看>>",
+      "url": "https://flash.jin10.com/detail/20261225160031118800",
+      "ts": 1798185631000,
+      "source": "金十快訊"
+    },
     {
       "title": "多投行预测2027油价回落，但美联储或难以因此推动降息| 每日市场观察12.25",
       "url": "https://flash.jin10.com/detail/20261225155757426800",
@@ -351,24 +519,6 @@
       "title": "【华工科技：800G和1.6T光模块已批量交付】金十数据12月25日讯，华工科技12月25日在互动平台表示，公司国内算力中心光模块客户覆盖头部互联网厂商和设备厂商，800G和1.6T光模块已批量交付。公司高度关注前沿技术发展情况，对于与主业相关的前沿技术会进行前瞻性的研究。",
       "url": "https://flash.jin10.com/detail/20261225153634587800",
       "ts": 1798184194000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【日本政府门户网站遭黑客攻击，约30万人个人信息或外泄】金十数据12月25日讯，日本数字厅表示，政府门户网站遭黑客攻击，约30万人的个人信息可能外泄，涉及个人身份号码、银行账户资料及其他信息。声明称，上周六，民众使用名为“My Number”的门户网站时出现错误，随后发现系统遭入侵。该网站提供养老金、护照申请等服务。为防范风险，日本数字厅当天暂停网站服务，并于周五表示，调查发现姓名、银行账户号码及住址等信息可能外泄。目前，数字厅已确认约1.1万个银行账户号码及9000个个人身份号码可能遭泄露。该机构计划在查明未经授权访问及信息外泄的具体范围后，于明年1月恢复网站服务。日本的个人身份号码系统为每位居民分配一个独一无二的12位号码，并与税务、医疗等服务挂钩。",
-      "url": "https://flash.jin10.com/detail/20261225153352437800",
-      "ts": 1798184032000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "COMEX铜库存续降：1541吨Eligible转仓单｜铜库存深度日报",
-      "url": "https://flash.jin10.com/detail/20261225153335628800",
-      "ts": 1798184015000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【俄副总理：克里米亚大桥公路桥按临时方案恢复汽车通行】金十数据12月25日讯，12月25日，分管基建相关事务的俄罗斯副总理胡斯努林通报，克里米亚大桥公路桥当天上午已按临时方案恢复汽车通行。克里米亚大桥公路桥自11月中旬遭乌克兰方面袭击后中断通行。铁路桥也因多次遭袭一度中断列车通行，12月21日郊区列车恢复运行，长途列车仍停运。",
-      "url": "https://flash.jin10.com/detail/20261225153220438800",
-      "ts": 1798183940000,
       "source": "金十快訊"
     },
     {
@@ -561,90 +711,541 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "中國工業產出年率",
+      "title": "中國製造業PMI",
       "country": "中國",
-      "ts": 1799978400000,
+      "ts": 1799027100000,
       "impact": "高",
       "star": 5,
       "forecast": "—",
-      "previous": "4.6%",
+      "previous": "51.6",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "中國零售銷售年率",
-      "country": "中國",
-      "ts": 1799978400000,
+      "title": "瑞士 Real Retail Sales 年率",
+      "country": "瑞士",
+      "ts": 1799047800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "3.8%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Sentix Investor Confidence",
+      "country": "歐元區",
+      "ts": 1799055000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.7",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大製造業PMI",
+      "country": "加拿大",
+      "ts": 1799073000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "50.1",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "英國 BRC Like-For-Like Retail Sales 年率",
+      "country": "英國",
+      "ts": 1799107260000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.2%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "瑞士CPI月率",
+      "country": "瑞士",
+      "ts": 1799134200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-0.3%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "瑞士CPI年率",
+      "country": "瑞士",
+      "ts": 1799134200000,
       "impact": "高",
       "star": 5,
+      "forecast": "—",
+      "previous": "1.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing Employment Index",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "54.2",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing New Orders Index",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "56.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國製造業PMI",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "55.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing Prices Paid",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "70.2",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 JOLTS Job Openings",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "7.739",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲綜合PMI",
+      "country": "澳洲",
+      "ts": 1799186400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "42.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲服務業PMI",
+      "country": "澳洲",
+      "ts": 1799186400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "42.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲CPI月率",
+      "country": "澳洲",
+      "ts": 1799195400000,
+      "impact": "中",
+      "star": 3,
       "forecast": "—",
       "previous": "0.5%",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "英國GDP月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "0%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國工業產出月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "0.3%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國 Manufacturing Production 月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "-0.4%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 NY Empire State Manufacturing Index",
-      "country": "美國",
-      "ts": 1800019800000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "15.9",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國零售銷售月率",
-      "country": "美國",
-      "ts": 1800019800000,
+      "title": "澳洲CPI年率",
+      "country": "澳洲",
+      "ts": 1799195400000,
       "impact": "高",
       "star": 5,
       "forecast": "—",
-      "previous": "0%",
+      "previous": "4.9%",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "美國工業產出月率",
-      "country": "美國",
-      "ts": 1800022500000,
+      "title": "中國服務業PMI",
+      "country": "中國",
+      "ts": 1799199900000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "51.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區綜合PMI",
+      "country": "歐元區",
+      "ts": 1799226000000,
       "impact": "中",
       "star": 3,
       "forecast": "—",
-      "previous": "-0.1%",
+      "previous": "51.3",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Core Harmonized Index of Consumer Prices 月率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "-0.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Core Harmonized Index of Consumer Prices 年率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "2.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Harmonized Index of Consumer Prices 月率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "-0.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Harmonized Index of Consumer Prices 年率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "3.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ADP Employment Change",
+      "country": "美國",
+      "ts": 1799241300000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "76",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國綜合PMI",
+      "country": "美國",
+      "ts": 1799246700000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "51.3",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 FOMC Minutes",
+      "country": "美國",
+      "ts": 1799262000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "日本 Labor Cash Earnings 年率",
+      "country": "日本",
+      "ts": 1799278200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "3.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Exports 年率",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "30.2%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Exports 年率CNY",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "23.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Imports 年率",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "41.8%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Imports 年率CNY",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "34.3%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國貿易帳",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "791.03",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區消費者信心指數",
+      "country": "歐元區",
+      "ts": 1799312400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-16.1",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Business Climate",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-0.01",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Economic Sentiment Indicator",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "95.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區PPI月率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "1.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區PPI年率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "13.1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區失業率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "6.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Challenger Job Cuts",
+      "country": "美國",
+      "ts": 1799317800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "75.321",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國當周初請失業金人數",
+      "country": "美國",
+      "ts": 1799328600000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Ivey Purchasing Managers Index",
+      "country": "加拿大",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "52",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Ivey Purchasing Managers Index s.a",
+      "country": "加拿大",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "55.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Factory Orders 月率",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services Employment Index",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "48.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services New Orders Index",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "61.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國服務業PMI",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "55.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services Prices Paid",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "68.5",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區零售銷售月率",
+      "country": "歐元區",
+      "ts": 1799402400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區零售銷售年率",
+      "country": "歐元區",
+      "ts": 1799402400000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "0.1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Average Hourly Wages 年率",
+      "country": "加拿大",
+      "ts": 1799415000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "2.3%",
       "actual": "—",
       "source": "FXStreet 日曆"
     }
@@ -13235,12 +13836,12 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116299734.57028443,
-    "netSupply": 883700265.4297156,
+    "deadBalance": 116311734.57028441,
+    "netSupply": 883688265.4297156,
     "burnPrevDay": 38000.0000000149,
     "burn7d": 322153.3564814925,
     "burn30d": 1744153.3564814776,
-    "annualPct": 2.401326935614204,
+    "annualPct": 2.401359544311586,
     "circulating": null
   },
   "uniProto": {
@@ -13262,78 +13863,210 @@
     "tvlUsd": 2663187143
   },
   "solStatus": "All Systems Operational",
-  "majorNews": null,
+  "majorNews": [
+    {
+      "body": "已排定：治理僵局延續，ADA 維持觀察不推薦。",
+      "direction": "oppose",
+      "level": "一般",
+      "source": "老孫山寨監控紀錄",
+      "symbol": "全市場",
+      "title": "未來事件：ADA Blockfrost 停服（1/31）",
+      "ts": 1801353600000
+    },
+    {
+      "body": "已排定：ONDO 已列地雷不碰；解鎖＋遺產訴訟＋稅務三連環，2027-03 後才重審。",
+      "direction": "oppose",
+      "level": "重大",
+      "source": "老孫山寨審核（地雷）",
+      "symbol": "全市場",
+      "title": "未來事件：ONDO 大額解鎖（1/18，約流通量 35%）",
+      "ts": 1800230400000
+    },
+    {
+      "body": "已排定：每月固定解質押節點，盯入金賣出。",
+      "direction": "oppose",
+      "level": "重要",
+      "source": "老孫山寨監控紀錄",
+      "symbol": "全市場",
+      "title": "未來事件：HYPE 解質押（1/6）",
+      "ts": 1799193600000
+    },
+    {
+      "body": "已排定：看回鎖比例，淨留出多＝賣壓。",
+      "direction": "neutral",
+      "level": "一般",
+      "source": "老孫山寨監控紀錄",
+      "symbol": "全市場",
+      "title": "未來事件：XRP escrow 月度釋放／回鎖（1/1）",
+      "ts": 1798761600000
+    },
+    {
+      "body": "已排定：跨年前解質押，盯賣壓。",
+      "direction": "oppose",
+      "level": "重要",
+      "source": "老孫山寨監控紀錄",
+      "symbol": "全市場",
+      "title": "未來事件：HYPE 解質押（12/31）",
+      "ts": 1798675200000
+    },
+    {
+      "body": "已排定：JUP 回購去向、AAVE 壞帳清理提案結果，影響兩支推薦狀態。",
+      "direction": "neutral",
+      "level": "重要",
+      "source": "老孫山寨監控紀錄",
+      "symbol": "全市場",
+      "title": "未來事件：JUP 投票結果＋AAVE rsETH 投票截止（12/27）",
+      "ts": 1798329600000
+    },
+    {
+      "body": "已排定：盯入金交易所與賣出，山寨季未啟用前不追。",
+      "direction": "oppose",
+      "level": "重要",
+      "source": "老孫山寨監控紀錄",
+      "symbol": "全市場",
+      "title": "未來事件：HYPE 解質押（12/26–27）",
+      "ts": 1798243200000
+    },
+    {
+      "body": "2026-12-23 公布全年量僅次 Binance、市佔升；量大是基本面，價格還要看費用銷毀與大盤。",
+      "direction": "support",
+      "level": "重要",
+      "source": "Uniswap 創辦人／Crypto.News",
+      "symbol": "UNI",
+      "title": "Uniswap 2026 年交易量逾 6,900 億美元",
+      "ts": 1797984000000
+    },
+    {
+      "body": "2026-12-17 執行，v4 費用涵蓋 13 條鏈；每池要更新交易才套新費率，逐步生效。",
+      "direction": "support",
+      "level": "重大",
+      "source": "Uniswap 治理",
+      "symbol": "UNI",
+      "title": "v4 協議費用擴鏈執行生效",
+      "ts": 1797465600000
+    },
+    {
+      "body": "2026-12-15 投票通過，更多交易費進銷毀機制；費用規則擴大不等於收入立刻變大，看實際銷毀量。",
+      "direction": "support",
+      "level": "重大",
+      "source": "Uniswap 治理",
+      "symbol": "UNI",
+      "title": "治理提案 104／105 通過：v4 費用擴到 13 條鏈",
+      "ts": 1797292800000
+    },
+    {
+      "body": "2026-11-09/10 Uniswap v2/v3/v4 上 Hyperliquid 系 L2 Elysium，並說明 SEC 豁免場地如何用 v4 跑。",
+      "direction": "support",
+      "level": "重要",
+      "source": "Uniswap Labs",
+      "symbol": "UNI",
+      "title": "Uniswap 上 Elysium、提出股票代幣場地做法",
+      "ts": 1794268800000
+    },
+    {
+      "body": "2026-10-19 上市（標準 10,000 UNI／微型 1,000 UNI，現金結算）；上市不等於買盤，看未平倉與量。",
+      "direction": "neutral",
+      "level": "重大",
+      "source": "CME Group",
+      "symbol": "UNI",
+      "title": "CME UNI 期貨正式上市",
+      "ts": 1792368000000
+    },
+    {
+      "body": "2026-09-22 CME 宣布 UNI 期貨，機構可合規交易 UNI 價格風險；宣布當天 UNI 衝近 9.70。",
+      "direction": "support",
+      "level": "重大",
+      "source": "CME Group／The Block",
+      "symbol": "UNI",
+      "title": "CME 宣布推出 UNI 期貨（10/19 上市）",
+      "ts": 1790035200000
+    },
+    {
+      "body": "2026-09-17 SEC 發布 Innovation Exemption，許可池可交易美股代幣；UNI 隔日大漲，是 9 月衝上 10 美元的主因之一。",
+      "direction": "support",
+      "level": "重大",
+      "source": "SEC 官方",
+      "symbol": "UNI",
+      "title": "SEC 給股票代幣五年豁免，Uniswap 許可池成合規場地",
+      "ts": 1789603200000
+    }
+  ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798185611116,
-      "source": "Farside 整理表 BTC＋AlgoSys/TFTC BTC（CC BY 4.0）",
+      "fetchedAt": 1798185836837,
+      "source": "Farside 整理表 BTC＋Farside 整理表 ETH＋AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
       "latestDate": "2026-12-24",
       "btcLatestDate": "2026-12-24",
       "btcLagDays": 1,
-      "ethLatestDate": "2026-12-23",
-      "ethLagDays": 2,
+      "ethLatestDate": "2026-12-24",
+      "ethLagDays": 1,
       "lagDays": 1
     },
     "mvrv": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798185611116,
-      "source": "OKX 公告",
-      "count": 15,
+      "fetchedAt": 1798185836837,
+      "source": "公告多來源：The Block／SEC 監管／Binance 公告／Solana 治理／Cointelegraph／OKX 公告／Uniswap 治理",
+      "count": 40,
       "stale": false,
       "sourceCounts": {
-        "OKX 公告": 15
+        "Binance 公告": 10,
+        "Cointelegraph": 10,
+        "The Block": 10,
+        "OKX 公告": 3,
+        "Uniswap 治理": 2,
+        "Solana 治理": 5
       },
-      "latestTs": 1798081103726
+      "latestTs": 1798185811481
     },
     "cryptoNews": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 5,
-        "金十快訊": 10,
+        "金十快訊": 11,
+        "金十快訊・重要": 4,
         "TechFlow": 4,
         "TechFlow 快訊": 11
       },
-      "latestTs": 1798185477000,
+      "latestTs": 1798185747000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "經濟日曆多源合併",
-      "count": 19,
+      "count": 60,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 19
+        "FXStreet 日曆": 60
       },
-      "latestTs": 1800022500000,
+      "latestTs": 1799415000000,
       "jin10Count": 0,
       "jin10Fetched": 0,
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "經濟日曆累積合併",
       "count": 1144,
       "stale": false,
@@ -13344,19 +14077,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798185611116,
+      "fetchedAt": 1798185836837,
       "source": "Solana status",
       "count": 1,
       "stale": false
@@ -13364,10 +14097,19 @@
     "majorNews": {
       "fetchedAt": 1798183840615,
       "source": "未知（舊鏡像無逐欄紀錄）",
-      "count": 0,
+      "count": 14,
       "stale": true,
-      "unknown": true,
-      "sourceCounts": {}
+      "sourceCounts": {
+        "老孫山寨監控紀錄": 6,
+        "老孫山寨審核（地雷）": 1,
+        "Uniswap 創辦人／Crypto.News": 1,
+        "Uniswap 治理": 2,
+        "Uniswap Labs": 1,
+        "CME Group": 1,
+        "CME Group／The Block": 1,
+        "SEC 官方": 1
+      },
+      "latestTs": 1801353600000
     }
   }
 }
