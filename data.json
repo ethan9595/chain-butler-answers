@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798191010425,
+  "publishedAt": 1798192823726,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.58504014415989,
-    "ethPct": 10.571145337695121,
-    "totalMcapUsd": 1841960005325.885,
-    "totalMcapChange24hPct": -0.08970117988789918
+    "btcPct": 54.691513787813406,
+    "ethPct": 10.55287113522782,
+    "totalMcapUsd": 1850885642506.4,
+    "totalMcapChange24hPct": 0.2870133179548488
   },
   "gov": [
     {
@@ -1092,62 +1092,68 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798190967609,
+      "ts": 1798192781330,
       "source": "Binance 公告"
+    },
+    {
+      "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798191745000,
+      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
@@ -1250,12 +1256,6 @@
       "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
       "ts": 1798054262000,
       "source": "The Block"
-    },
-    {
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": 1798052413000,
-      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin’s Attention Vacuum",
@@ -1464,100 +1464,130 @@
   ],
   "cryptoNews": [
     {
-      "title": "【证监会同意江苏耀坤液压股份有限公司首次公开发行股票注册】金十数据12月25日讯，中国证监会批复，同意深圳市华普微电子股份有限公司首次公开发行股票的注册申请。该公司本次发行股票应严格按照报送深圳证券交易所的招股说明书和发行承销方案实施。该批复自同意注册之日起12个月内有效。自同意注册之日起至本次股票发行结束前，该公司如发生重大事项，应及时报告深圳证券交易所并按有关规定处理。",
-      "url": "https://flash.jin10.com/detail/20261225172835492800",
-      "ts": 1798190915000,
+      "title": "某钱包从 Coinbase 提出约 8000 万美元资产并兑换 ETH 和 DAI",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151204",
+      "ts": 1798192723935,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【国科军工：全资子公司签订3.77亿元重大销售合同】金十数据12月25日讯，国科军工公告，公司全资子公司江西航天经纬化工有限公司收到某军工单位某型军贸产品发动机装药订货合同，合同金额合计3.77亿元（含税）。合同自双方签字盖章之日起生效，履行期限至2028年2月29日，产品将在2028年2月前按计划交付。该合同不会对2026年业绩产生重大影响，若顺利履行预计将在履行期内对公司业绩产生积极影响，不会对公司业务独立性构成影响。因涉密要求，销售对象及合同相关信息豁免披露，合同履行存在受宏观环境、政策调整等因素影响的风险。",
+      "url": "https://flash.jin10.com/detail/20261225175811346800",
+      "ts": 1798192691000,
       "source": "金十快訊"
     },
     {
-      "title": "【华人健康：全资子公司达格列净片获药品注册证书】金十数据12月25日讯，华人健康公告，公司全资子公司江苏神华药业有限公司近日获得国家药监局核准签发的达格列净片《药品注册证书》，证书编号2026S04629，药品批准文号国药准字H20267014，规格10mg。公司于2025年10月收到达格列净片药品注册上市许可申请《受理通知书》，近日该产品获得批准上市。达格列净片是一种治疗2型糖尿病的新型口服降糖药物，为国家医保产品，在国家基本药物目录中。",
-      "url": "https://flash.jin10.com/detail/20261225172530028800",
-      "ts": 1798190730000,
+      "title": "【上海莱士：SR618注射液临床试验申请获受理】金十数据12月25日讯，上海莱士公告，公司自主研发的1类治疗用生物制品SR618注射液临床试验申请获国家药监局受理，受理号CXSL2601430，拟定适应症为痛风性关节炎。该产品为全球首创靶向组蛋白H3的全人源单克隆抗体制剂，拥有全球权益，全球尚无相同靶点和机制的药物获批上市。本次拟开展Ⅰ期临床试验，评估产品安全性、耐受性等。本次获受理不代表可开展临床试验，药物研发存在不确定性。",
+      "url": "https://flash.jin10.com/detail/20261225175645727800",
+      "ts": 1798192605000,
       "source": "金十快訊"
     },
     {
-      "title": "【中国人民银行：进一步明确储值账户运营Ⅱ类业务管理要求】金十数据12月25日讯，中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》答记者问表示，出台《办法》，有利于进一步明确储值账户运营Ⅱ类业务管理要求，构建责任更加清晰、经营更加规范、服务更加优化的多用途预付卡市场，让广大商家、消费者使用更加放心。一是有利于强化多用途预付卡行业治理。《办法》立足多用途预付卡业务“小额、便民”核心定位，构建完善涵盖发卡、充值、使用、赎回等业务全生命周期监管规则，夯实行业高质量发展根基。二是有利于服务实体经济发展。《办法》规范储值账户运营Ⅱ类业务行为，促进储值账户运营Ⅱ类机构提高支付服务水平，满足商家多元化经营需要，进一步激发多用途预付卡服务小额便民消费的效能。三是有利于强化业务风险管理。《办法》提出健全风险监测机制、加强交易信息管理等要求，确保交易信息准确、完整、可追溯，提升储值账户运营Ⅱ类机构风险防控能力，保障用户资金安全。",
-      "url": "https://flash.jin10.com/detail/20261225172453747800",
-      "ts": 1798190693000,
+      "title": "【复宏汉霖：H药日本桥接研究取得积极结果，计划明年一季度递交日本上市申请】金十数据12月25日讯，复宏汉霖(02696.HK)宣布，公司自主研发的抗PD-1单抗H药汉斯状®（斯鲁利单抗，欧洲商品名：Hetronifly®）联合化疗一线治疗广泛期小细胞肺癌（ES-SCLC）的日本桥接研究取得积极结果，达到预设主要研究终点，即第24周肿瘤缓解率（完全缓解或部分缓解），安全性特征与既往研究一致，未发现新的安全性信号。基于国际多中心III期临床研究ASTRUM-005及此次日本桥接研究的结果，复宏汉霖计划于2027年第一季度（卫材2026财年内）向日本监管机构递交H药的上市申请。",
+      "url": "https://flash.jin10.com/detail/20261225175541206800",
+      "ts": 1798192541000,
       "source": "金十快訊"
     },
     {
-      "title": "大商所六大期权品种持仓图谱：哪些行权价变化最明显？（12月25日）",
-      "url": "https://flash.jin10.com/detail/20261225172426084800",
-      "ts": 1798190666000,
+      "title": "【红豆股份：拟1.56亿元转让锡商银行5%股份】金十数据12月25日讯，红豆股份公告，公司向锡山环能和东城集团转让所持锡商银行全部5%股份，合计1亿股，交易价格合计1.56亿元。",
+      "url": "https://flash.jin10.com/detail/20261225175452860800",
+      "ts": 1798192492000,
       "source": "金十快訊"
     },
     {
-      "title": "美国关塔那摩湾海军基地因军事演习准备，将Windmill海滩关闭至1月15日。",
-      "url": "https://flash.jin10.com/detail/20261225172346861800",
-      "ts": 1798190626000,
+      "title": "【宏盛华源：中标国家电网项目 金额约12.37亿元】金十数据12月25日讯，宏盛华源公告，公司下属子公司中标国家电网2026年特高压项目第六次材料招标、输变电项目第六次装置性材料招标、输变电项目第二次装置性材料框架协议招标共38个标包，中标金额约12.37亿元，约占公司2025年经审计营业收入的12.92%。截至公告披露日，公司尚未与国家电网相关机构签署正式商务合同，合同条款及对当期业绩的影响存在不确定性。",
+      "url": "https://flash.jin10.com/detail/20261225175409112800",
+      "ts": 1798192449000,
       "source": "金十快訊"
+    },
+    {
+      "title": "摩根士丹利研报：甲骨文日本 11 月季度业绩符合预期，云收入劲增 30.4%，维持 11,000 日元目标价",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151203",
+      "ts": 1798192430161,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "摩根士丹利研报解读：甲骨文日本 11 月季度业绩符合预期，云收入劲增 30.4%贡献超八成增量，维持持股观望",
+      "url": "https://www.techflowpost.com/zh-CN/article/36413",
+      "ts": 1798192429159,
+      "source": "TechFlow"
+    },
+    {
+      "title": "【ST如意：控股股东被债权人申请破产清算及重整】金十数据12月25日讯，ST如意公告，公司控股股东山东如意科技集团有限公司收到济宁高新区法院通知书，债权人伊藤忠商事株式会社以其经强制执行无法清偿到期债务且明显缺乏清偿能力为由，申请对其破产清算；债权人济宁高新区开发建设投资有限责任公司以其无法清偿到期债务为由，申请对其重整。截至公告披露日，如意科技尚未收到法院受理破产重整的裁定书，相关申请能否被受理、是否进入破产程序尚不确定，若进入破产程序可能影响公司股权结构及控制权。公司目前生产经营正常，该事项不会对公司经营产生重大不利影响。",
+      "url": "https://flash.jin10.com/detail/20261225175342315800",
+      "ts": 1798192422000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【亚康股份：下属公司签订算力租赁协议补充协议】金十数据12月25日讯，亚康股份公告，公司下属公司亚康智算与供应商B公司签订《算力租赁协议》补充协议，对原合同部分内容作出调整，调整后合同含税金额为10.22亿元。补充协议约定供应商B公司需于2027年2月20日前完成算力设备等配套设备交付，租赁期限仍为60个月，同时对交付安排、租金计算、担保安排等条款进行调整。该事项不会对公司财务状况及经营成果产生重大不利影响，合同履行存在宏观环境、供应链等风险。",
+      "url": "https://flash.jin10.com/detail/20261225175322250800",
+      "ts": 1798192402000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "AI降低黑客攻击门槛，银行业担忧交易中断引发挤兑",
+      "url": "https://flash.jin10.com/detail/20261225175208716800",
+      "ts": 1798192328000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【*ST湘邮：全资子波士特已收9.92亿元增资款】金十数据12月25日讯，*ST湘邮公告，公司全资子公司湖南长沙波士特科技发展有限公司通过上海联合产权交易所公开挂牌实施增资扩股，引入致新禾烁为投资方。2026年12月9日三方已签署增资协议，截至公告披露日，波士特已收到全部增资款9.92亿元，目前正在办理工商变更登记手续。本次增资完成后，公司持有波士特股权比例将由100%降至51%，波士特仍纳入公司合并报表范围，本次增资对公司净资产或将产生积极影响。公司股票已被实施退市风险警示及叠加其他风险警示，若2026年度触发相关情形，将面临终止上市风险。",
+      "url": "https://flash.jin10.com/detail/20261225175118271800",
+      "ts": 1798192278000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【频准激光：拟变更部分募投项目相关事项并调整投资结构】金十数据12月25日讯，频准激光公告，公司拟变更部分首次公开发行募投项目事项：“精准激光系统产业化建设项目”“研发中心建设项目”变更实施地点至上海市嘉定区南门社区工业区地块；“武汉研发中心建设项目”更名为“激光精密检测仪器研发项目”，实施主体由全资子公司全同芯光变更为公司本身，实施方式由租赁场地改为自有土地自建，实施地点变更至上述同一地块，三个项目集中实施，同时调整上述募投项目内部投资结构。本次变更未改变募投项目建设方向，投资总额及募集资金拟投金额均不变，事项已经董事会审议通过，尚需提交股东会审议，保荐人已出具无异议核查意见。",
+      "url": "https://flash.jin10.com/detail/20261225175051092800",
+      "ts": 1798192251000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【宽基指数ETF自9月28日以来累计净流入规模正式突破万亿元】金十数据12月25日讯，据统计，截至12月24日，宽基指数ETF自9月28日以来累计净流入规模已达10019.28亿元。其中，沪深300指数ETF净流入4219.11亿元；科创50指数ETF、创业板指ETF分别净流入1587.64亿元、1416.48亿元；中证1000指数ETF、中证500指数ETF、上证50指数ETF等净流入额均在500亿元以上。总体看，9月28日以来净流入额超百亿元的10只宽基指数ETF，合计吸金规模已有9776.77亿元，占宽基指数ETF净流入总规模的97.58%。",
+      "url": "https://flash.jin10.com/detail/20261225174828626800",
+      "ts": 1798192108000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "克里姆林宫：（就俄国防部指责乌克兰多次违反停火协议回应）停火正在生效，希望接下来的停战也能同样奏效。",
+      "url": "https://flash.jin10.com/detail/20261225174621612800",
+      "ts": 1798191981000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【风语筑：暂缓实施三个募投项目 涉募资1.6亿元】金十数据12月25日讯，风语筑公告，公司对太原市城市规划博物馆项目、麻城市城乡规划展示馆项目、中韩（长春）国际文化交流中心项目三个募投项目重新论证后，决定暂缓实施。上述项目受土建施工进度、布展方案确定及建设单位资金安排等因素影响，募集资金投入进度不及预期。截至2026年11月30日，三个项目募集资金投资总额合计1.6亿元，累计投入募集资金1116.37万元。本次暂缓不涉及募资用途变更，剩余未使用募资继续留存于专户，项目后续推进存在不确定性。",
+      "url": "https://flash.jin10.com/detail/20261225173942876800",
+      "ts": 1798191582000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【罗曼股份：子公司签订算力设备采购合同合计约3.03亿元】金十数据12月25日讯，罗曼股份公告，公司控股子公司上海武桐树高新技术有限公司近日与中航信云数据有限公司签订《算力设备采购合同》，金额合计约1.48亿元；与上海松江东方有线网络有限公司签订《算力设备采购合同》，金额合计约1.55亿元。上述合同系子公司日常经营行为，已履行内部决策和审批手续，无需董事会或股东会审议，不涉及关联交易。",
+      "url": "https://flash.jin10.com/detail/20261225173719606800",
+      "ts": 1798191439000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据上交所官网显示，中星微技术股份有限公司科创板IPO审核状态变更为“已受理”。",
+      "url": "https://flash.jin10.com/detail/20261225173638484800",
+      "ts": 1798191398000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "XT 300 万 U 双旦狂欢节，您能拆开多少份惊喜？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36412",
+      "ts": 1798191120381,
+      "source": "TechFlow"
+    },
+    {
+      "title": "24 岁创业者用 Claude 创收 51 万美元，复盘 8 种 AI 变现方式（附提示词）",
+      "url": "https://www.techflowpost.com/zh-CN/article/36411",
+      "ts": 1798191064573,
+      "source": "TechFlow"
     },
     {
       "title": "HTX DeepThink：比特币挑战 5 万美元关键阻力，机构资金回流将影响年初行情走势",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151202",
       "ts": 1798190564388,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【阿里发布HappyShrimp 2.0音乐模型】金十数据12月25日讯，阿里巴巴旗下音乐生成大模型HappyShrimp（中文名：快乐虾米）正式发布2.0版本。针对短剧、播客转场、旅行Vlog等中长视频配乐场景，HappyShrimp 2.0将单次生成时长上限提升至10分钟。同时，HappyShrimp音乐生成模型开放API调用服务，在千问AI平台、鲸锐AI、万镜一刻等平台同步上线。",
-      "url": "https://flash.jin10.com/detail/20261225172109348800",
-      "ts": 1798190469000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "财料",
-      "url": "https://flash.jin10.com/detail/20261225171930295800",
-      "ts": 1798190370000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【国家算力互联互通科研行业节点启动建设】金十数据12月25日讯，国家算力互联互通科研行业节点在四川成都启动建设，将打造高性能、自主可控的算力枢纽，实现科研算力资源跨区域、跨机构、跨架构高效互联，助力人工智能赋能科学研究。国家算力互联互通科研行业节点将通过统一的标准接口、资源管理和协同调度机制，将算力资源、科研数据和特色应用场景接入全国算力“一张网”，推动算力、数据、模型与科研场景深度融合，让科研人员既能便捷地使用全国优质的算力资源，也能将本地的特色科研资源和创新成果进行共享。",
-      "url": "https://flash.jin10.com/detail/20261225171852413800",
-      "ts": 1798190332000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【佳驰科技：拟以3000万元-6000万元回购公司股份】金十数据12月25日讯，佳驰科技公告，拟以集中竞价交易方式回购公司股份，回购资金总额不低于人民币3000万元（含）且不超过人民币6000万元（含），回购价格不超过人民币47.22元/股，回购股份用途为用于员工持股计划或股权激励，回购期限为自公司董事会审议通过最终回购股份方案之日起12个月内，资金来源为自有资金。",
-      "url": "https://flash.jin10.com/detail/20261225171647891800",
-      "ts": 1798190207000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【博汇股份：与富晨有限公司重大诉讼仲裁事项完结】金十数据12月25日讯，博汇股份公告，公司与富晨有限公司签署的《和解协议》已履行完毕，双方重大诉讼、仲裁程序正式完结。公司已收到和解款项750万美元，富晨有限公司已撤回天津诉讼程序，公司已撤回香港清盘程序、终止内地执行程序。本次和解预计将增加公司2026年度净利润750万美元。截至公告披露日，公司未披露的其他小额诉讼、仲裁事项涉及金额约1316.83万元，占最近一期经审计净资产的1.73%。",
-      "url": "https://flash.jin10.com/detail/20261225171545577800",
-      "ts": 1798190145000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【万顺新材：拟2018万元出售万顺新富瑞100%股权】金十数据12月25日讯，万顺新材公告，公司拟将持有的江苏万顺新富瑞科技有限公司100%股权作价2018万元转让给广东正元科技有限公司，转让后不再持有万顺新富瑞股权。本次交易不构成关联交易及重大资产重组，无需提交股东会审议。交易完成后万顺新富瑞不再纳入合并报表范围，预计对公司当期损益影响约100万元，出售所得资金主要用于公司日常经营。",
-      "url": "https://flash.jin10.com/detail/20261225171531672800",
-      "ts": 1798190131000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【国务院安委办、应急管理部视频调度岁末年初安全防范工作】金十数据12月25日讯，12月25日上午，国务院安委办、应急管理部视频调度岁末年初安全防范工作。会议强调，岁末年初安全生产工作既面临年底赶工期、抢产量带来的冲击，又受到冬季雨雪冰冻等天气因素的影响，各类风险交织叠加，安全形势严峻复杂。各地区、各有关部门要强化对事故发生规律的认识，抓在平时、严在经常，从源头上防范重特大事故发生。",
-      "url": "https://flash.jin10.com/detail/20261225171439137800",
-      "ts": 1798190079000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据伊通社（IRNA）：消息人士称，以色列战斗机对黎巴嫩南部省份的多个地区进行了轰炸。",
-      "url": "https://flash.jin10.com/detail/20261225171438937800",
-      "ts": 1798190078000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【亿纬锂能：控股股东部分股份解除质押及质押】金十数据12月25日讯，亿纬锂能公告，公司控股股东亿纬控股于2026年12月25日解除质押1620万股，占其所持股份比例2.49%，占公司总股本比例0.73%，质权人为渤海国际信托股份有限公司。亿纬控股合计质押2120万股，占其所持股份比例3.26%，占公司总股本比例0.96%，质押用途为偿还债务。截至公告披露日，亿纬控股及其一致行动人合计质押3.36亿股，占其所持股份比例43.37%，占公司总股本比例15.21%。上述质押事项不会导致公司实际控制权发生变更。",
-      "url": "https://flash.jin10.com/detail/20261225171425868800",
-      "ts": 1798190065000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【两连板三峡新材：股票交易异常波动 调整重大资产重组方案】金十数据12月25日讯，三峡新材公告，公司股票于2026年12月24日、12月25日连续两个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动情形。公司拟发行股份及支付现金购买珠海赛纬100%股份，并募集配套资金，近期已对交易方案作出重大调整：配套募资总额由不超过10亿元调增至不超过12亿元，发行股份购买资产定价基准日相应调整。本次交易尚需多项审批，存在不确定性。公司2026年第三季度营收2.43亿元，同比下降10.7%，净亏损7305.84万元。经核查，除上述已披露事项外，不存在其他应披露未披露重大事项，敬请投资者注意投资风险。",
-      "url": "https://flash.jin10.com/detail/20261225171202866800",
-      "ts": 1798189922000,
-      "source": "金十快訊"
     },
     {
       "title": "阿根廷税务机构更新金融账户信息交换规则，将电子货币、央行数字货币及部分间接加密资产投资纳入申报范围",
@@ -1611,36 +1641,6 @@
       "title": "巨鲸从 Coinbase 提出约 274 万枚 USDC 并兑换 1732 枚 ETH",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151194",
       "ts": 1798186517781,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SpaceX 员工被指每周工作约 80 小时后自杀，其母以未获就医便利起诉",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151193",
-      "ts": 1798186402948,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "我在 Bitget Wallet 当数字游民，也在越南刷 Tinder",
-      "url": "https://www.techflowpost.com/zh-CN/article/36409",
-      "ts": 1798185306772,
-      "source": "TechFlow"
-    },
-    {
-      "title": "BTC 突破 50,000 美元，24 小时涨幅 4.61%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151192",
-      "ts": 1798185064183,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SBI 旗下日元稳定币 JPYSC 将于 1 月 6 日开放以太坊链上流通",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151191",
-      "ts": 1798184629552,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "富达高管：若美股明年估值回升，比特币或迎来联动上涨",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151190",
-      "ts": 1798184352340,
       "source": "TechFlow 快訊"
     }
   ],
@@ -14461,7 +14461,7 @@
       "total30d": 6210101
     },
     "volume": {
-      "total24h": 1244929185,
+      "total24h": 1253017681,
       "total7d": 8921075738.02,
       "total30d": 52125680767.590004
     },
@@ -14607,7 +14607,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "Farside 整理表 BTC＋AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14619,27 +14619,27 @@
       "lagDays": 1
     },
     "mvrv": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798191010425,
-      "source": "公告多來源：Solana 治理／Uniswap 治理／The Block／Cointelegraph／Binance 公告／SEC 監管／OKX 公告",
+      "fetchedAt": 1798192823726,
+      "source": "公告多來源：The Block／Cointelegraph／SEC 監管／Binance 公告／Uniswap 治理／OKX 公告／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14651,24 +14651,24 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798190967609
+      "latestTs": 1798192781330
     },
     "cryptoNews": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "TechFlow 快訊": 13,
-        "金十快訊・重要": 1,
-        "TechFlow": 2
+        "TechFlow 快訊": 11,
+        "金十快訊": 13,
+        "TechFlow": 4,
+        "金十快訊・重要": 2
       },
-      "latestTs": 1798190915000,
+      "latestTs": 1798192723935,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "經濟日曆多源合併",
       "count": 19,
       "stale": false,
@@ -14681,7 +14681,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "經濟日曆累積合併",
       "count": 1144,
       "stale": false,
@@ -14692,19 +14692,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798191010425,
+      "fetchedAt": 1798192823726,
       "source": "Solana status",
       "count": 1,
       "stale": false
