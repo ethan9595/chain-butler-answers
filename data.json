@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798173028722,
+  "publishedAt": 1798174838336,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.38228518853897,
-    "ethPct": 10.497606866959135,
-    "totalMcapUsd": 1819820057738.5183,
-    "totalMcapChange24hPct": 0.3525086928352806
+    "btcPct": 54.43768859294291,
+    "ethPct": 10.487398361142581,
+    "totalMcapUsd": 1823964462773.029,
+    "totalMcapChange24hPct": 0.4505816845339166
   },
   "gov": [
     {
@@ -258,6 +258,42 @@
   ],
   "cryptoNews": [
     {
+      "title": "【MLCC利润率只有不到20%，是否属实？信维通信回应】金十数据12月25日讯，有投资者向信维通信提问，请问Mlcc利润率只有不到20%？这情况是否属实？12月25日，公司回答表示，目前，高端MLCC仍处于供不应求的状态。公司正在扎实推进产能建设、客户认证与批量交付。收入层面，益阳信维电科同比去年已实现数倍增长；利润层面，预计随着量产扩大和收入增长，益阳信维电科即将实现扭亏转盈。",
+      "url": "https://flash.jin10.com/detail/20261225125741883800",
+      "ts": 1798174661000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【上海：到2030年底，全市和美乡村建设覆盖率达到60%左右】金十数据12月25日讯，《上海市关于加快推进宜居宜业和美乡村建设的实施方案》印发。其中提出，坚持规划先行、建设提质、产业升级、治理赋能，推动规划保留村和规划非保留村同步规划、同步建设，充分挖掘乡村资源潜能，激活乡村内生动力，持续壮大集体经济，增加农民收入；坚持合力推进，强化部门协同，形成上下贯通、条块结合的工作格局。到2030年底，全市和美乡村建设覆盖率达到60%左右。",
+      "url": "https://flash.jin10.com/detail/20261225124101651800",
+      "ts": 1798173661000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "铜价跌了，矿企却不敢停手！全球铜矿未来需要3320亿美元投资",
+      "url": "https://flash.jin10.com/detail/20261225123941400800",
+      "ts": 1798173581000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【追觅回应重新出现在CES展商名录】金十数据12月25日讯，两天前，京东宣布向追觅注资，多少让这座园区内外的人有了盼头。注资的消息迅速转化。CES2027官网展商名录显示，此前已确认退出的追觅重新出现在参展名单中。对此，追觅回应称，今年CES将不设独立展台，而是安排团队赴现场与全球合作伙伴进行商务交流。",
+      "url": "https://flash.jin10.com/detail/20261225123909899800",
+      "ts": 1798173549000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "BIT 最新研报：标普 500 突破模型 10 月以来首次翻多，回调或接近尾声",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151176",
+      "ts": 1798173456727,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【浙江开出首张脑机接口处方 首例植入手术在杭完成】金十数据12月25日讯，据杭州发布，近日，西湖大学医学院附属杭州市第一人民医院为一名高位脊髓损伤患者成功实施植入式脑机接口手术。这是博睿康植入式脑机接口手部运动功能代偿系统（NEO）获批上市后浙江省开出的首张处方，也是该产品在浙江的首次临床应用，标志着浙江省侵入式脑机接口已经从临床研究阶段进入临床应用阶段。",
+      "url": "https://flash.jin10.com/detail/20261225123658114800",
+      "ts": 1798173418000,
+      "source": "金十快訊"
+    },
+    {
       "title": "Smartestmoney 持有 HYPE 多仓超 415 天，浮盈约 4362 万美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151175",
       "ts": 1798172908957,
@@ -342,40 +378,10 @@
       "source": "金十快訊"
     },
     {
-      "title": "金十图示：2026年12月25日（周五）黄金ETF持仓报告",
-      "url": "https://flash.jin10.com/detail/20261225115412251800",
-      "ts": 1798170852000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十数据整理：每日人工智能动态汇总（2026-12-25）",
-      "url": "https://flash.jin10.com/detail/20261225114905391800",
-      "ts": 1798170545000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "荷兰法院判处比特币洗钱案被告 36 个月监禁，出狱 9 天后转移 5.48 枚 BTC",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151171",
       "ts": 1798170121657,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【财政部：2027年财政政策更加积极有效】金十数据12月25日讯，12月24日至25日，全国财政工作会议在北京召开。会议指出，2027年财政政策更加积极有效，既要持续用力，用好用足政策空间，加强年度间政策衔接，保持适当支出强度；更要突出提效，精准发力、协同施策、强化管理，使政策效果更好、资金效益更高。要扩大支出规模，对经济增长形成有力支撑。合理分配新增地方政府债务限额，债券资金使用更加聚焦。加强财政金融协同，放大财政资金乘数效应。优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。加大对地方转移支付力度，多措并举增强地方自主财力和统筹能力。",
-      "url": "https://flash.jin10.com/detail/20261225114051639800",
-      "ts": 1798170051000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【财政部：适当提高城乡居民基础养老金和退休人员基本养老金】金十数据12月25日讯，12月24日至25日，全国财政工作会议在北京召开。会议强调，2027年要更加注重投资于人，着力保障和改善民生。促进高质量充分就业，持续优化教育支出结构，落实学前一年免保育教育费、育儿补贴政策，适当提高城乡居民基础养老金和退休人员基本养老金，支持加快建立长期护理保险制度，优化基本公共卫生服务，全力保障防灾减灾救灾。",
-      "url": "https://flash.jin10.com/detail/20261225114017799800",
-      "ts": 1798170017000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "泰国商务部：泰国出口增长将在2027年放缓。",
-      "url": "https://flash.jin10.com/detail/20261225114010363800",
-      "ts": 1798170010000,
-      "source": "金十快訊"
     },
     {
       "title": "Arthur Hayes 最新专访：看好 ZEC、HYPE、ENA 和 UNI，不买 AI 股票",
@@ -430,12 +436,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151164",
       "ts": 1798165495184,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Four Pillars 年度观察：亚洲机构加速上链，下一步还缺什么？",
-      "url": "https://www.techflowpost.com/zh-CN/article/36401",
-      "ts": 1798164582922,
-      "source": "TechFlow"
     }
   ],
   "econ": [
@@ -13255,16 +13255,16 @@
       "total30d": 6210101
     },
     "volume": {
-      "total24h": 1291727258.01,
+      "total24h": 1287949231.01,
       "total7d": 8921075738.02,
       "total30d": 52125680767.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2648855398
   },
   "solStatus": "All Systems Operational",
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -13277,26 +13277,26 @@
       "pendingDate": "2026-12-24"
     },
     "mvrv": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "Snapshot",
       "count": 6,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "OKX 公告",
       "count": 15,
       "stale": false,
@@ -13306,21 +13306,21 @@
       "latestTs": 1798081103726
     },
     "cryptoNews": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 12,
-        "金十快訊": 9,
-        "金十快訊・重要": 6,
-        "TechFlow": 3
+        "金十快訊": 11,
+        "金十快訊・重要": 4,
+        "TechFlow 快訊": 13,
+        "TechFlow": 2
       },
-      "latestTs": 1798172908957,
+      "latestTs": 1798174661000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "經濟日曆多源合併",
       "count": 19,
       "stale": false,
@@ -13333,7 +13333,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "經濟日曆累積合併",
       "count": 1144,
       "stale": false,
@@ -13344,19 +13344,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798173028722,
+      "fetchedAt": 1798174838336,
       "source": "Solana status",
       "count": 1,
       "stale": false
