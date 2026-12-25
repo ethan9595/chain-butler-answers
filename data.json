@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798223421107,
+  "publishedAt": 1798225201154,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.46266213138053,
-    "ethPct": 10.541388673311088,
-    "totalMcapUsd": 1827344171797.198,
-    "totalMcapChange24hPct": -2.8044832844424366
+    "btcPct": 54.44559706646949,
+    "ethPct": 10.547091450430445,
+    "totalMcapUsd": 1825650945899.4705,
+    "totalMcapChange24hPct": -2.8615282758556204
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798223375814,
+      "ts": 1798225172442,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,24 @@
   ],
   "cryptoNews": [
     {
+      "title": "马斯克：（回应对其AI研发能力的质疑）如果让现有超级智能（SI）公司从零开始创建SpaceX和特斯拉，它们是否有能力做到？我当初创立OpenAI，是因为认为谷歌联合创始人拉里·佩奇对AI安全缺乏足够重视，而佩奇曾因我主张以人为本而称我为物种主义者。后来，Anthropic又从OpenAI分拆出来。",
+      "url": "https://flash.jin10.com/detail/20261226023921289800",
+      "ts": 1798223961000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【夜盘主力合约收盘】金十数据12月26日讯，截至2:30收盘，沪金主力合约收涨0.45%，报788元/克，沪银主力合约收涨1.42%，报10281元/千克，SC原油主力合约收涨1.06%，报573元/桶。",
+      "url": "https://flash.jin10.com/detail/20261226023223961800",
+      "ts": 1798223543000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "上海黄金交易所黄金T+D 12月25日（周五）晚盘收盘上涨0.51%报785.35元/克；<br/>上海黄金交易所白银T+D 12月25日（周五）晚盘收盘上涨1.96%报10270.0元/千克。",
+      "url": "https://flash.jin10.com/detail/20261226023214354800",
+      "ts": 1798223534000,
+      "source": "金十快訊"
+    },
+    {
       "title": "【巴基斯坦撤销卡塔尔半岛电视台驻当地办公室许可】金十数据12月26日讯，据法新社报道，巴基斯坦撤销卡塔尔半岛电视台驻伊斯兰堡办公室的运营许可，理由是其未获准续期。此前，巴方不满该媒体报道俾路支省一起矿场袭击事件时，将武装人员称为“战士”和“分离主义者”。巴基斯坦当局此前还曾屏蔽半岛电视台英文网站，原因是其不当报道了巴控克什米尔地区的局势。",
       "url": "https://flash.jin10.com/detail/20261226022048807800",
       "ts": 1798222848000,
@@ -1530,46 +1548,16 @@
       "source": "金十快訊"
     },
     {
-      "title": "据半岛电视台：以色列总理埃森科特称，将在接下来的几周深入研究所有战线，并回顾尚未实现的目标。已与美国达成协议，将成立一个专注于战争目标和长期规划的战略论坛。",
-      "url": "https://flash.jin10.com/detail/20261226000229615800",
-      "ts": 1798215062000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "俄罗斯外贸银行：增发股票总额达3749亿卢布。",
-      "url": "https://flash.jin10.com/detail/20261226000237456800",
-      "ts": 1798214683000,
-      "source": "金十快訊"
-    },
-    {
       "title": "美国众议院多数党党鞭 Emmer 称计划下届国会将 BRCA 作为单独法案重新提出",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151241",
       "ts": 1798213759706,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【2026年市场剧烈波动，多策略对冲基金业绩分化明显】金十数据12月25日讯，据《华尔街日报》报道，2026年，受美国对伊朗军事行动引发的市场震荡及人工智能股票估值调整等因素影响，多策略对冲基金遭遇挑战，部分原本相互独立的投资策略同步亏损。截至11月，Balyasny、HudsonBay和Walleye旗下旗舰基金均出现不同寻常的亏损。其中，Balyasny旗下AtlasEnhanced基金年内一度亏损1.2%；HudsonBay前三季度旗下五项策略均出现亏损；Walleye则因股票投资表现不佳，决定调整管理层和投资团队。相比之下，大型基金表现相对稳健。城堡投资旗下Wellington基金截至11月底收益率为15.3%，Point72为11.2%，千禧管理公司为6.6%。与此同时，多策略基金还面临成本压力。去年部分基金运营费用达到资产规模的约7%，业绩不佳可能使其在2027年面临更大的客户和投资者压力。",
-      "url": "https://flash.jin10.com/detail/20261225234751083800",
-      "ts": 1798213671000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Impauer 扩展 PauerOne 全球法币入金功能，支持 180 多个国家购买数字资产",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151240",
       "ts": 1798213160750,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【希拉里·克林顿：“异类智能”可能支配人类，呼吁各阶段设置紧急关闭机制】金十数据12月25日讯，美国前国务卿希拉里·克林顿在播客节目中警告，人工智能缺乏人类的价值观和情感，可能以目前难以想象的方式支配人类。她认同将AI称为“异类智能”（Alien Intelligence）的说法，认为人类顺利渡过AI时代的概率最多只有五成，并呼吁在AI发展的每个阶段设置紧急关闭机制。希拉里主张尽快推动美国AI监管立法，并就AI及数据中心建设形成国内共识。她认为，若总统支持，相关立法有望于2027年3月底前通过，即使特朗普不配合，也可能在6月前完成国会立法程序。她还建议赋予各州总检察长、地方检察官及普通公民提起诉讼的权利，以防司法部拒绝执法。",
-      "url": "https://flash.jin10.com/detail/20261225233134626800",
-      "ts": 1798212694000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "沪铜主力合约日内涨超2.00%，现报93890.00元/吨。",
-      "url": "https://flash.jin10.com/detail/20261225232843601800",
-      "ts": 1798212523000,
-      "source": "金十快訊・重要"
     },
     {
       "title": "过去 24 小时全网爆仓 3.56 亿美元，多空双爆",
@@ -1641,6 +1629,18 @@
       "title": "Donut 升级：你的交易 Agent，陪你关注每个市场",
       "url": "https://www.techflowpost.com/zh-CN/article/36417",
       "ts": 1798204464650,
+      "source": "TechFlow"
+    },
+    {
+      "title": "Peter Schiff 喊话：趁比特币价格高于 5 万美元时赶紧卖出，可能不会有下一次了",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151227",
+      "ts": 1798204345341,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "摩根大通研报解读：美中芯片规则收紧与贸易协议变薄，短期休战难改供应链碎片化趋势",
+      "url": "https://www.techflowpost.com/zh-CN/article/36416",
+      "ts": 1798198234993,
       "source": "TechFlow"
     }
   ],
@@ -14476,7 +14476,7 @@
       "total7d": 8921075738.02,
       "total30d": 52125680767.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2683513981
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -14627,7 +14627,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14639,27 +14639,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798223421107,
-      "source": "公告多來源：The Block／Cointelegraph／Binance 公告／SEC 監管／Uniswap 治理／OKX 公告／Solana 治理",
+      "fetchedAt": 1798225201154,
+      "source": "公告多來源：Uniswap 治理／Cointelegraph／The Block／Binance 公告／OKX 公告／SEC 監管／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14671,24 +14671,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798223375814
+      "latestTs": 1798225172442
     },
     "cryptoNews": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "TechFlow 快訊": 14,
-        "金十快訊・重要": 1,
-        "TechFlow": 1
+        "金十快訊": 13,
+        "TechFlow 快訊": 15,
+        "TechFlow": 2
       },
-      "latestTs": 1798222848000,
-      "jin10Count": 15
+      "latestTs": 1798223961000,
+      "jin10Count": 13
     },
     "econ": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "經濟日曆多源合併",
       "count": 19,
       "stale": false,
@@ -14701,7 +14700,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14712,19 +14711,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798223421107,
+      "fetchedAt": 1798225201154,
       "source": "Solana status",
       "count": 1,
       "stale": false
