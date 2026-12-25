@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798210822827,
+  "publishedAt": 1798212608095,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.44144593234025,
-    "ethPct": 10.563257175503407,
-    "totalMcapUsd": 1823736356382.41,
-    "totalMcapChange24hPct": -1.5799641621345197
+    "btcPct": 54.42594415996274,
+    "ethPct": 10.527420044304831,
+    "totalMcapUsd": 1821804169510.737,
+    "totalMcapChange24hPct": -2.554176930003751
   },
   "gov": [
     {
@@ -1092,62 +1092,68 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798210782181,
+      "ts": 1798212576346,
       "source": "Binance 公告"
+    },
+    {
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "ts": 1798210863000,
+      "source": "The Block"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -1267,12 +1273,6 @@
       "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
       "ts": 1798037749000,
-      "source": "The Block"
-    },
-    {
-      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-      "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-      "ts": 1798011107000,
       "source": "The Block"
     },
     {
@@ -1464,6 +1464,78 @@
   ],
   "cryptoNews": [
     {
+      "title": "沪铜主力合约日内涨超2.00%，现报93890.00元/吨。",
+      "url": "https://flash.jin10.com/detail/20261225232843601800",
+      "ts": 1798212523000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【品种交易逻辑】铂金租赁利率飙升至5%以上，现货偏紧与进口买盘的共振还能撑多久？津巴布韦锂精矿出口禁令进入倒计时，延期申请悬而未决，国内去库能否对冲明年上半年的原料缺口？尿素、原油、棕榈油等热门品种需要关注的重点有哪些？点击阅读文章。",
+      "url": "https://flash.jin10.com/detail/20261225232207203800",
+      "ts": 1798212127000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "国际铜主力合约日内涨幅扩大至2.00%，现报87100.00元/吨。",
+      "url": "https://flash.jin10.com/detail/20261225232100083800",
+      "ts": 1798212060000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十数据整理：欧盘美盘重要新闻汇总（2026-12-25）",
+      "url": "https://flash.jin10.com/detail/20261225232055430800",
+      "ts": 1798212055000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "过去 24 小时全网爆仓 3.56 亿美元，多空双爆",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151238",
+      "ts": 1798211974816,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "StoneX：预计 2027 年底金价升至 4700 美元，市场不确定性或利好黄金",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151237",
+      "ts": 1798211792088,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【英国国王圣诞致辞：科技再耀眼，也不能遮蔽人性光辉】金十数据12月25日讯，英国国王查尔斯三世在圣诞致辞中呼吁，无论科技发展多么迅速，都不能让它遮蔽人们内心的人性光辉。他表示，技术进步和社会变迁容易让人感到不安甚至恐惧，也容易让人忽略彼此之间的共同点。新技术的潜力近乎无限，既能给人类带来巨大福祉，也可能造成严重伤害。查尔斯说，许多人为了创造更美好的未来而投身社区服务，让他深感希望。他们都有一种共同的品质，就是愿意无私地向有需要的人伸出援手。在他看来，这份善意是人之所以为人的根本，无法写进计算机代码，也无法嵌入芯片。王室一名高级助理表示，查尔斯看到了人工智能带来的长期机遇，同时强调应妥善使用和引导这项技术。这番话也呼应了伊丽莎白二世1983年的圣诞致辞。她当时曾提醒人们，不能让对技术的掌握取代人与人之间的关怀和交流。",
+      "url": "https://flash.jin10.com/detail/20261225231535637800",
+      "ts": 1798211735000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金价将创13年来最大年度跌幅，华尔街预计明年底将回升至4500美元",
+      "url": "https://flash.jin10.com/detail/20261225230422499800",
+      "ts": 1798211062000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "LME一个月四次出手，铝挤仓何时结束？",
+      "url": "https://flash.jin10.com/detail/20261225230132527800",
+      "ts": 1798210892000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【StoneX：预计2027年底金价升至4700美元，市场不确定性或利好黄金】金十数据12月25日讯，StoneX公司欧洲、中东和非洲及亚洲市场分析主管罗娜·奥康奈尔表示：“目前，我们已经经历了一轮必要的稳定调整，近期市场的剧烈出清也具有重要意义。”她补充说：“2027年的一大未知因素是，美国民主党能否借助中期选举中取得的‘蓝色浪潮’进一步扩大影响力，并提出连贯的经济和政治政策。这种不确定性可能有利于黄金。”StoneX预计，明年年底金价将达到4700美元/盎司，这一预测在业内属于较为乐观的水平。该大宗商品研究机构也是少数提前预见到今年黄金所面临部分压力的机构之一。12个月前，该机构曾预测，2026年底金价将在3500美元左右。",
+      "url": "https://flash.jin10.com/detail/20261225230130049800",
+      "ts": 1798210890000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "截至23:00收盘，国内期货主力合约涨多跌少，合成橡胶涨近4%，沥青涨超3%，燃料油、丙烯、聚乙烯月均涨超2%，低硫燃料油（LU）、20号胶、聚氯乙烯（PVC）涨超1%。跌幅方面，棉花跌近2%，烧碱、棉纱、瓦楞原纸跌超1%，乙二醇（EG）跌近1%。",
+      "url": "https://flash.jin10.com/detail/20261225230100407800",
+      "ts": 1798210860000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "Lido：Launchnodes 基础设施遭入侵后，其运营的全部以太坊验证者将有序退出",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151236",
+      "ts": 1798210812813,
+      "source": "TechFlow 快訊"
+    },
+    {
       "title": "【华尔街看好黄金2027年反弹，多家银行预计金价重返5000美元】金十数据12月25日讯，英国《金融时报》的一项调查显示，黄金价格预计将在2027年反弹。在对业内分析师进行的调查中，受访者对2027年年底金价的预测中值约为4500美元/盎司，较黄金在2026年年底的交易价格上涨逾20%。多数分析师预计，2027年上半年，黄金价格仍将受到美国利率上升的压力，之后货币政策环境才会逐渐转向有利。各国央行持续购金，以及国家投资者的买入需求，加上中东紧张局势缓和，被认为将推动金价走高。因此，包括美国银行、德意志银行和瑞银在内的多家银行预计，金价将重新升至5000美元。渣打银行的预测更为乐观，预计到2027年第四季度，金价将达到5100美元。预测较为保守的是英国投资银行Peel Hunt，该机构预计2027年第四季度金价为4000美元。法国外贸银行、麦格理集团和MKS Pamp均预计，明年年底金价将在4100美元左右。",
       "url": "https://flash.jin10.com/detail/20261225225945348800",
       "ts": 1798210785000,
@@ -1500,52 +1572,16 @@
       "source": "金十快訊"
     },
     {
-      "title": "【成都：深入实施“人工智能+”行动、激发产业创新活力专项行动】金十数据12月25日讯，12月25日，成都市委财经委员会第二十次会议召开。会议传达学习中央和省委经济工作会议精神，听取2026年经济工作领域情况汇报，研究谋划明年经济工作。会议强调，要突出动能接续转换，加快推动经济转型发展。深入实施“人工智能+”行动、激发产业创新活力专项行动，纵深推进“立园满园”、加快产业建圈强链，统筹推进传统产业改造升级、新兴产业培育壮大、未来产业前瞻布局，推动科技创新和产业创新深度融合、先进制造业和现代服务业深度融合，因地制宜发展新质生产力。",
-      "url": "https://flash.jin10.com/detail/20261225224136637800",
-      "ts": 1798209696000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Blockaid：Sifi 合约遭攻击，授权钱包损失约 23.5 万美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151235",
       "ts": 1798209385386,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【伊朗拟将能源交易所出售石油纳入2027年预算案】金十数据12月25日讯，据伊朗塔斯尼姆通讯社报道，通过伊朗能源交易所销售石油已被列入下一年度预算案。由伊朗经济部、石油部、计划与预算组织以及中央银行组成的工作组，目前正在敲定相关实施细节。按照实际原油产量的5%计算，此类交易的年度名义总额可能超过500万亿托曼。不过，这一数字并不意味着全部资金都将上缴国库，相关收入还需要按照政府、国家发展基金和石油部各自的份额进行划分。",
-      "url": "https://flash.jin10.com/detail/20261225223525217800",
-      "ts": 1798209325000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【普京签署总统令，明年将征召28.6万名新兵】金十数据12月25日讯，在俄罗斯与乌克兰处于停火状态之际，俄罗斯总统弗拉基米尔·普京于25日签署总统令，决定明年征召28.6万名新兵。据塔斯社报道，该总统令明确规定：“2027年1月1日至12月31日期间，将从尚未编入预备役的18至30岁俄罗斯公民中，征召28.6万人服兵役。”明年的征兵人数较今年的26.1万人增加2.5万人。自2022年2月俄罗斯对乌克兰发动全面军事行动以来，俄罗斯已多次实施大规模动员。普京在前一天接受采访时表示，俄罗斯将继续推进“解放仍处于乌克兰控制之下的领土”，暗示即使停火结束，俄军仍将继续发动军事行动。",
-      "url": "https://flash.jin10.com/detail/20261225223204837800",
-      "ts": 1798209124000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "特朗普将签芯片出口管制法案，AI基建杠杆裂缝显现？ | Plus日报",
-      "url": "https://flash.jin10.com/detail/20261225222614299800",
-      "ts": 1798208774000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【美国欧洲司令部：俄乌圣诞停火协议目前仍在维持】金十数据12月25日讯，负责指挥美国驻欧洲军事力量的美国欧洲司令部周五表示，俄罗斯与乌克兰之间的停火协议目前仍在维持。美国欧洲司令部在社交媒体平台X上发文称：“过去24小时内，俄罗斯与乌克兰之间的圣诞停火协议一直得到维持。经过近五年的战争，自停火开始以来，双方均未报告发生重大远程打击行动。”乌克兰谈判代表戴维·阿拉哈米亚周四表示，美国已通过其欧洲司令部启动了一项监督机制，每天将发布数次监测报告。美国欧洲司令部的一名发言人表示：“美国欧洲司令部及其他盟友一直在持续监测乌克兰局势的发展。”",
-      "url": "https://flash.jin10.com/detail/20261225222606073800",
-      "ts": 1798208766000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Solana 圣诞节期间新增 1.42 万个代币化股票钱包",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151234",
       "ts": 1798208402826,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【美国冬季风暴席卷多地：近24万人圣诞节断电，数百架次航班受影响】金十数据12月25日讯，强风、降雪和降雨席卷美国多地，冬季风暴威胁着美国各地的圣诞节庆祝活动，导致数十万用户停电，并扰乱了交通出行计划。据停电监测网站Poweroutage.us的数据，截至美国东部时间凌晨5时20分（北京时间18时20分），美国约有23.9万用户断电，其中主要集中在美国东海岸地区。据航班追踪服务网站FlightAware的数据，超过600架从美国出发或飞往美国的航班受到影响，其中包括268架次航班取消。就在平安夜当天，已有超过1,200架次航班被取消，另有数千架次航班延误。美国国家气象局（NWS）表示，五大湖地区和美国东部地区在整个圣诞节期间仍将受到影响，期间将持续出现“强雷暴天气”。",
-      "url": "https://flash.jin10.com/detail/20261225221453525800",
-      "ts": 1798208093000,
-      "source": "金十快訊"
     },
     {
       "title": "李林家办旗下 UMX、新火集团等公司启动裁员",
@@ -1606,42 +1642,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151225",
       "ts": 1798203855312,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Hyperunit 花费约 19.48 万美元购入 5 个 Hyperliquid HIP-3 永续合约代码",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151224",
-      "ts": 1798203220192,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Coinbase 黑客正将大量稳定币兑换为 ETH，后续可能陆续转入 Tornado Cash 进行混币",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151223",
-      "ts": 1798202518655,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Coinbase 平台漏洞致公司资金被转移，用户资金未受影响",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151222",
-      "ts": 1798202205770,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "日本数字厅设立 PQC 迁移工作组，加速抗量子加密应对",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151221",
-      "ts": 1798200801839,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "摩根大通研报解读：美中芯片规则收紧与贸易协议变薄，短期休战难改供应链碎片化趋势",
-      "url": "https://www.techflowpost.com/zh-CN/article/36416",
-      "ts": 1798198234993,
-      "source": "TechFlow"
-    },
-    {
-      "title": "被大模型加速的“廉价”知识",
-      "url": "https://www.techflowpost.com/zh-CN/article/36415",
-      "ts": 1798194997388,
-      "source": "TechFlow"
     }
   ],
   "econ": [
@@ -14476,7 +14476,7 @@
       "total7d": 8921075738.02,
       "total30d": 52125680767.590004
     },
-    "tvlUsd": 2697865670
+    "tvlUsd": 2697841749
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -14627,7 +14627,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14639,55 +14639,56 @@
       "lagDays": 1
     },
     "mvrv": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798210822827,
-      "source": "公告多來源：Solana 治理／The Block／Uniswap 治理／Binance 公告／OKX 公告／Cointelegraph／SEC 監管",
+      "fetchedAt": 1798212608095,
+      "source": "公告多來源：The Block／Cointelegraph／SEC 監管／Binance 公告／Uniswap 治理／OKX 公告／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
         "Binance 公告": 10,
-        "Cointelegraph": 10,
         "The Block": 10,
+        "Cointelegraph": 10,
         "OKX 公告": 10,
         "Uniswap 治理": 10,
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798210782181
+      "latestTs": 1798212576346
     },
     "cryptoNews": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 12,
-        "TechFlow 快訊": 15,
-        "TechFlow": 3
+        "金十快訊・重要": 5,
+        "金十快訊": 10,
+        "TechFlow 快訊": 14,
+        "TechFlow": 1
       },
-      "latestTs": 1798210785000,
-      "jin10Count": 12
+      "latestTs": 1798212523000,
+      "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "經濟日曆多源合併",
       "count": 19,
       "stale": false,
@@ -14700,7 +14701,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14711,19 +14712,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798210822827,
+      "fetchedAt": 1798212608095,
       "source": "Solana status",
       "count": 1,
       "stale": false
