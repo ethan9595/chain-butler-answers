@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798185836837,
+  "publishedAt": 1798186084298,
   "etf": [
     {
       "asset": "BTC",
@@ -128,101 +128,497 @@
   },
   "gov": [
     {
+      "title": "[6.45][Social] Renewal of the Security Council",
+      "state": "closed",
+      "startTs": 1782233012000,
+      "endTs": 1782665012000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「Abstain」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0x9ed89cf79760eb92d220fee2da08896bf027317f394aab87863011f964e19453"
+    },
+    {
+      "title": "[6.46] [Social] 2026 Endowment Investment Policy Update",
+      "state": "closed",
+      "startTs": 1782262800000,
+      "endTs": 1782694800000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0x0b5fde95f53bbcda7935cdc0d29c852f3447cc324a618b031bd6f4ec3a0aeee0"
+    },
+    {
+      "title": "Term 7 Meta-Governance Working Group Election",
+      "state": "closed",
+      "startTs": 1782475071000,
+      "endTs": 1782907071000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「Alex Netto / netto.eth」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0xa736ce4411be14ceaab141989ac271ce1ca96aee6d3ac26bb893ec3c898385d0"
+    },
+    {
+      "title": "[Constitutional] AIP: Automate Timeboost Proceeds Split",
+      "state": "closed",
+      "startTs": 1782405000000,
+      "endTs": 1783009800000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x5b67a2c7c8f9b0e4ee46d2e7e9d580c90b069e0bbf8ed1a1e025a372886aabc4"
+    },
+    {
+      "title": "AGV Wind-Down: Structured Transition & Return of Capital to the DAO Treasury",
+      "state": "closed",
+      "startTs": 1782416682000,
+      "endTs": 1783021482000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x05dcd430c800d5cd0763cd2424033739abab0f3117ee7423d90f59ef56f9b41d"
+    },
+    {
+      "title": "[Temp Check] - Update Crosschain Governance Parameters for Avalanche, MegaETH, Soneium, and X Layer",
+      "state": "closed",
+      "startTs": 1782746897000,
+      "endTs": 1783178897000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x5d596a4b437b2e7fe598a3c12552d8c91704f5615108d152b9facababac3a975"
+    },
+    {
+      "title": "Fast Feed: Constitutional AIP",
+      "state": "closed",
+      "startTs": 1783018472000,
+      "endTs": 1783623272000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xe98ec21fc4212d98ef86d513b69e24c7d082359d735632bb4e4d9df3e857fde9"
+    },
+    {
+      "title": "[Temp Check] Activate v4 Protocol Fees",
+      "state": "closed",
+      "startTs": 1783435278000,
+      "endTs": 1783867278000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x3fda3c04fa106ad45173011ef4dfa5db2f14cd35c3c3a7a40f067a44cbadd5f4"
+    },
+    {
+      "title": "[6.47] [Social] Election of the New ENS DAO Security Council",
+      "state": "closed",
+      "startTs": 1783450672000,
+      "endTs": 1783882672000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「Nick Johnson (nick.eth)」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0x3e7acd4a47b246382bf9a3aeb71d0fd1562d38dbb9f7b7760445cf9731229b9d"
+    },
+    {
+      "title": "[Temp Check] Protocol Fee Expansion: Robinhood Chain",
+      "state": "closed",
+      "startTs": 1783770071000,
+      "endTs": 1784202071000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xc5fd6e916655b293c903b060906c994ff1ff1df348336b3b3e22ceecd2d13d7c"
+    },
+    {
+      "title": "OAT Elections",
+      "state": "closed",
+      "startTs": 1783637662000,
+      "endTs": 1784242462000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「A.J. Warner」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xf2ca6637ad74a993354006def22c1e2a64468c269883616353e0c9fe8b4f4fd4"
+    },
+    {
+      "title": "[7.1] [Social] SPP3: Marketplace RFP",
+      "state": "closed",
+      "startTs": 1783988115000,
+      "endTs": 1784420115000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0x943e585d1a4996525c5c7d229401d604ea56fe08c2c9c615c44f048ba42487b7"
+    },
+    {
+      "title": "[Constitutional] AIP: Ratification of Security Council Election Process Improvements",
+      "state": "closed",
+      "startTs": 1784209500000,
+      "endTs": 1784814300000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xe9373b2226ab14005ae14075953e5755448d7ac7dc61a21a9c1d51dcae427e42"
+    },
+    {
+      "title": "[Temp Check] - Four for V4",
+      "state": "closed",
+      "startTs": 1784675724000,
+      "endTs": 1785107724000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x5ae3426216321df66a67eb677874b725f80e51888ad2da72b382b21669c554ee"
+    },
+    {
+      "title": "Arbitrum Security Program",
+      "state": "closed",
+      "startTs": 1787238000000,
+      "endTs": 1787842800000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x666a31ac239818a8b90f9d5784adad5974009fe6254da9c3be7f39aed57391bc"
+    },
+    {
+      "title": "Banning projects identified in the high-severity Watchdog Program cases - Good Entry",
+      "state": "closed",
+      "startTs": 1789075800000,
+      "endTs": 1789680600000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「FOR - Ban Good Entry」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x472fb3b40d3df9b1a65de03b85e4867a76f7b1ec014e2d69f347256b0d08184c"
+    },
+    {
+      "title": "Banning projects identified in the high-severity Watchdog Program cases - Limitless",
+      "state": "closed",
+      "startTs": 1789075800000,
+      "endTs": 1789680600000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「FOR - Ban Limitless」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x57e83d4df2139ff67626852cf2693146318492cc973ba5084a2a2625e78578a9"
+    },
+    {
+      "title": "Banning projects identified in the high-severity Watchdog Program cases - APX Finance",
+      "state": "closed",
+      "startTs": 1789075800000,
+      "endTs": 1789680600000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「FOR - Ban APX Finance」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xddcea6a783aaabce1d616508999078e45ca95932b2b536c0620a9f5e57fa1899"
+    },
+    {
+      "title": "Protocol Fee Expansion: Arc",
+      "state": "closed",
+      "startTs": 1789742513000,
+      "endTs": 1790174513000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xe1ac3254ff43d5d780fc6ae1f13a0c027c2ef138fadb316198d3ed814a154b7e"
+    },
+    {
+      "title": "Rotate Sentinel Addresses on the DUNI-Owned Uniswap Earn Vaults",
+      "state": "closed",
+      "startTs": 1789742751000,
+      "endTs": 1790174751000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xa11332c5c326f34fd4d252853378f0041c4baf6a92094a2dbe91ac5c6ad855d9"
+    },
+    {
+      "title": "Transfer 1,700 ETH from the Treasury to the Arbitrum Developer Guild & ATMC’s ETH Treasury Strategies",
+      "state": "closed",
+      "startTs": 1792094400000,
+      "endTs": 1792699200000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xe4e1011484f2c499a39d0ebce83ae2d402e8e8d61a56c336e3ceb09ecc1e5776"
+    },
+    {
+      "title": "[Constitutional] AIP: Establish an L1 Voting Recovery System",
+      "state": "closed",
+      "startTs": 1792094400000,
+      "endTs": 1792699200000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x8b670b4e3d960905dcd91be58e9588c3aa2449822cc761e2324fe7a70e5a7fdc"
+    },
+    {
+      "title": "[CONSTITUTIONAL] AIP: Update Arbitrum One and Nova L1-Pricing Parameters for Ethereum Glamsterdam",
+      "state": "closed",
+      "startTs": 1792094400000,
+      "endTs": 1792699200000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x6bb55945d25b6a5ffe8469533b6c4953d27e0fd79e74ce1b5711eea9a3c47f4c"
+    },
+    {
+      "title": "Adopting USDG as a Core Strategic Initiative for the ArbitrumDAO",
+      "state": "closed",
+      "startTs": 1792094700000,
+      "endTs": 1792699500000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x2281f0e25992b203f0318542f74cd4ebd4d61625383c09e11839807834857906"
+    },
+    {
+      "title": "[7.2] [Social] Funding Request: ENS Meta-Governance Working Group Term 7 (Oct. Window)",
+      "state": "closed",
+      "startTs": 1792616400000,
+      "endTs": 1793048400000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0xbbadb404accf9dddd246f8942f51f7e3511b6145d57e62197f163380128b720b"
+    },
+    {
+      "title": "[7.3] [Social] Governor Nexus Update",
+      "state": "closed",
+      "startTs": 1793297708000,
+      "endTs": 1793729708000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「Against」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0x5bc7802637848e22f47e23615d3dcb2649e10b5feed5033a974eb556cdf3627a"
+    },
+    {
+      "title": "[Constitutional] AIP: Stylus Activation Contract",
+      "state": "closed",
+      "startTs": 1793306700000,
+      "endTs": 1793911500000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0xbb3a36f5149d731c9fd11c150634b9bf90f95e73b8ec85e88cd5541149c6a8b6"
+    },
+    {
+      "title": "[Constitutional] AIP: Approve Release of Frozen ETH and ARB",
+      "state": "closed",
+      "startTs": 1794234600000,
+      "endTs": 1794839400000,
+      "chain": "Arbitrum",
+      "protocol": "Arbitrum",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x83774601c51c3d35a5247d19dcef0651cde49aafa72e5eaf6f3f263411441e17"
+    },
+    {
+      "title": "Upgrade VolatilePair hook and update X Layer Releaser",
+      "state": "closed",
+      "startTs": 1794774873000,
+      "endTs": 1795206873000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xd010fad9c1abd897c165f2ff93cee3d321251330c977cb354bb59ddf3ae713df"
+    },
+    {
+      "title": "[7.4] [Social] IPS Amendment No. 1: Endowment Options Overlay",
+      "state": "closed",
+      "startTs": 1794846753000,
+      "endTs": 1795278753000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0x90961e226c594e9619089c549355502ead999955d2d24c27cd92d96408e5bec9"
+    },
+    {
       "title": "Protocol Fee Expansion: v4 on Five More Chains",
       "state": "closed",
+      "startTs": 1794853800000,
       "endTs": 1795285800000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
       "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x28780882407a7a45326f0d72a036c02cb4a48591813d7847afd87e30e8e17f8c"
     },
     {
       "title": "Upgrade the v4 Protocol Fee Adapter",
       "state": "closed",
+      "startTs": 1794853800000,
       "endTs": 1795285800000,
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "result": "已結束・最高票「For」",
+      "level": "重大",
+      "source": "Snapshot",
       "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x65503933c85b5c813a350603a6f4be143e911f073ae17ff109aa978f494ae4bc"
     },
     {
-      "title": "Upgrade VolatilePair hook and update X Layer Releaser",
+      "title": "[7.5] [Social] IPS Amendment No. 2: IPS Amendment Authority",
       "state": "closed",
-      "endTs": 1795206873000,
-      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xd010fad9c1abd897c165f2ff93cee3d321251330c977cb354bb59ddf3ae713df"
+      "startTs": 1794853800000,
+      "endTs": 1795285800000,
+      "chain": "Ethereum",
+      "protocol": "ENS",
+      "result": "已結束・最高票「For」",
+      "level": "一般",
+      "source": "Snapshot",
+      "url": "https://snapshot.box/#/s:ens.eth/proposal/0x8862cc2d5574b17aaa97108635ee39a260d7e8a710acb8928538361bbd22e2f4"
     },
     {
-      "title": "Rotate Sentinel Addresses on the DUNI-Owned Uniswap Earn Vaults",
+      "chain": "Ethereum",
+      "protocol": "Uniswap",
+      "title": "提案 103／104／105：v4 協議費用擴鏈與銷毀",
       "state": "closed",
-      "endTs": 1790174751000,
-      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xa11332c5c326f34fd4d252853378f0041c4baf6a92094a2dbe91ac5c6ad855d9"
+      "startTs": 1796860800000,
+      "endTs": 1797292800000,
+      "result": "通過・2026-12-17 執行生效",
+      "level": "重大",
+      "source": "Uniswap 治理 Snapshot",
+      "url": "https://snapshot.box/#/s:uniswapgovernance.eth"
     },
     {
-      "title": "Protocol Fee Expansion: Arc",
-      "state": "closed",
-      "endTs": 1790174513000,
-      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0xe1ac3254ff43d5d780fc6ae1f13a0c027c2ef138fadb316198d3ed814a154b7e"
+      "chain": "Solana",
+      "protocol": "Jupiter (JUP)",
+      "title": "JUP 回購去向投票",
+      "state": "active",
+      "startTs": 1797724800000,
+      "endTs": 1798329600000,
+      "result": "投票中・12/27 結果",
+      "level": "重要",
+      "source": "老孫山寨監控紀錄",
+      "url": "https://vote.jup.ag"
     },
     {
-      "title": "[Temp Check] - Four for V4",
-      "state": "closed",
-      "endTs": 1785107724000,
-      "url": "https://snapshot.box/#/s:uniswapgovernance.eth/proposal/0x5ae3426216321df66a67eb677874b725f80e51888ad2da72b382b21669c554ee"
+      "chain": "Ethereum",
+      "protocol": "Aave (AAVE)",
+      "title": "rsETH 壞帳清理提案",
+      "state": "active",
+      "startTs": 1797897600000,
+      "endTs": 1798329600000,
+      "result": "投票中・約 12/27 凌晨截止",
+      "level": "重要",
+      "source": "老孫山寨監控紀錄",
+      "url": "https://governance.aave.com"
     }
   ],
   "news": [
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798185811481,
+      "ts": 1798186063846,
       "source": "Binance 公告"
     },
     {
@@ -408,6 +804,18 @@
   ],
   "cryptoNews": [
     {
+      "title": "【广州市番禺区市监局：对卡蓓诺运营方介入调查】金十数据12月25日讯，从广州市番禺区市场监督管理局了解到，该局已对广州市平辰贸易有限公司就卡蓓诺洗发水宣传内容等介入调查。据公开资料显示，广州市平辰贸易有限公司为卡蓓诺商标持有者及运营方。此前该品牌陷入“假洋牌”争议，引发巨大舆论。",
+      "url": "https://flash.jin10.com/detail/20261225160445255800",
+      "ts": 1798185885000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十图示：2026年12月25日（周五）各大货币对表现",
+      "url": "https://flash.jin10.com/detail/20261225160347680800",
+      "ts": 1798185827000,
+      "source": "金十快訊"
+    },
+    {
       "title": "金十数据整理：每日房地产行业动态汇总（2026-12-25）",
       "url": "https://flash.jin10.com/detail/20261225160227915800",
       "ts": 1798185747000,
@@ -507,18 +915,6 @@
       "title": "【复仇者联盟5票房破9亿】金十数据12月25日讯，据灯塔专业版实时数据，截至12月25日15时33分，影片《复仇者联盟5》票房突破9亿。",
       "url": "https://flash.jin10.com/detail/20261225153819916800",
       "ts": 1798184299000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【金十期货图示】金十期货APP独家整理：12月25日国内期货基差数据已更新，点击查看。",
-      "url": "https://flash.jin10.com/detail/20261225153757806800",
-      "ts": 1798184277000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【华工科技：800G和1.6T光模块已批量交付】金十数据12月25日讯，华工科技12月25日在互动平台表示，公司国内算力中心光模块客户覆盖头部互联网厂商和设备厂商，800G和1.6T光模块已批量交付。公司高度关注前沿技术发展情况，对于与主业相关的前沿技术会进行前瞻性的研究。",
-      "url": "https://flash.jin10.com/detail/20261225153634587800",
-      "ts": 1798184194000,
       "source": "金十快訊"
     },
     {
@@ -13836,12 +14232,12 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116311734.57028441,
-    "netSupply": 883688265.4297156,
+    "deadBalance": 116317734.57028443,
+    "netSupply": 883682265.4297156,
     "burnPrevDay": 38000.0000000149,
     "burn7d": 322153.3564814925,
     "burn30d": 1744153.3564814776,
-    "annualPct": 2.401359544311586,
+    "annualPct": 2.401375848992385,
     "circulating": null
   },
   "uniProto": {
@@ -13993,7 +14389,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "Farside 整理表 BTC＋Farside 整理表 ETH＋AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14005,27 +14401,27 @@
       "lagDays": 1
     },
     "mvrv": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "Snapshot",
-      "count": 6,
+      "count": 36,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798185836837,
-      "source": "公告多來源：The Block／SEC 監管／Binance 公告／Solana 治理／Cointelegraph／OKX 公告／Uniswap 治理",
+      "fetchedAt": 1798186084298,
+      "source": "公告多來源：The Block／Cointelegraph／Binance 公告／OKX 公告／SEC 監管／Solana 治理／Uniswap 治理",
       "count": 40,
       "stale": false,
       "sourceCounts": {
@@ -14036,24 +14432,24 @@
         "Uniswap 治理": 2,
         "Solana 治理": 5
       },
-      "latestTs": 1798185811481
+      "latestTs": 1798186063846
     },
     "cryptoNews": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 11,
         "金十快訊・重要": 4,
+        "金十快訊": 11,
         "TechFlow": 4,
         "TechFlow 快訊": 11
       },
-      "latestTs": 1798185747000,
+      "latestTs": 1798185885000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -14066,7 +14462,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "經濟日曆累積合併",
       "count": 1144,
       "stale": false,
@@ -14077,19 +14473,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798185836837,
+      "fetchedAt": 1798186084298,
       "source": "Solana status",
       "count": 1,
       "stale": false
