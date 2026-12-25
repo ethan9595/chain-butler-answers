@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798219835589,
+  "publishedAt": 1798220016254,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.48562171155524,
-    "ethPct": 10.520494308050218,
-    "totalMcapUsd": 1827189802176.7915,
-    "totalMcapChange24hPct": -3.2780362679985604
+    "btcPct": 54.54167874050275,
+    "ethPct": 10.53191404332154,
+    "totalMcapUsd": 1821483290202.3225,
+    "totalMcapChange24hPct": -3.271911306468546
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798219780871,
+      "ts": 1798219984218,
       "source": "Binance 公告"
     },
     {
@@ -1767,90 +1767,541 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "中國工業產出年率",
+      "title": "中國製造業PMI",
       "country": "中國",
-      "ts": 1799978400000,
+      "ts": 1799027100000,
       "impact": "高",
       "star": 5,
       "forecast": "—",
-      "previous": "4.6%",
+      "previous": "51.6",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "中國零售銷售年率",
-      "country": "中國",
-      "ts": 1799978400000,
+      "title": "瑞士 Real Retail Sales 年率",
+      "country": "瑞士",
+      "ts": 1799047800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "3.8%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Sentix Investor Confidence",
+      "country": "歐元區",
+      "ts": 1799055000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.7",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大製造業PMI",
+      "country": "加拿大",
+      "ts": 1799073000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "50.1",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "英國 BRC Like-For-Like Retail Sales 年率",
+      "country": "英國",
+      "ts": 1799107260000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.2%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "瑞士CPI月率",
+      "country": "瑞士",
+      "ts": 1799134200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-0.3%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "瑞士CPI年率",
+      "country": "瑞士",
+      "ts": 1799134200000,
       "impact": "高",
       "star": 5,
+      "forecast": "—",
+      "previous": "1.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing Employment Index",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "54.2",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing New Orders Index",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "56.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國製造業PMI",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "55.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Manufacturing Prices Paid",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "70.2",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 JOLTS Job Openings",
+      "country": "美國",
+      "ts": 1799161200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "7.739",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲綜合PMI",
+      "country": "澳洲",
+      "ts": 1799186400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "42.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲服務業PMI",
+      "country": "澳洲",
+      "ts": 1799186400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "42.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "澳洲CPI月率",
+      "country": "澳洲",
+      "ts": 1799195400000,
+      "impact": "中",
+      "star": 3,
       "forecast": "—",
       "previous": "0.5%",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "英國GDP月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "0%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國工業產出月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "0.3%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國 Manufacturing Production 月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "-0.4%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 NY Empire State Manufacturing Index",
-      "country": "美國",
-      "ts": 1800019800000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "15.9",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國零售銷售月率",
-      "country": "美國",
-      "ts": 1800019800000,
+      "title": "澳洲CPI年率",
+      "country": "澳洲",
+      "ts": 1799195400000,
       "impact": "高",
       "star": 5,
       "forecast": "—",
-      "previous": "0%",
+      "previous": "4.9%",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
     {
-      "title": "美國工業產出月率",
-      "country": "美國",
-      "ts": 1800022500000,
+      "title": "中國服務業PMI",
+      "country": "中國",
+      "ts": 1799199900000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "51.4",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區綜合PMI",
+      "country": "歐元區",
+      "ts": 1799226000000,
       "impact": "中",
       "star": 3,
       "forecast": "—",
-      "previous": "-0.1%",
+      "previous": "51.3",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Core Harmonized Index of Consumer Prices 月率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "-0.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Core Harmonized Index of Consumer Prices 年率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "2.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Harmonized Index of Consumer Prices 月率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "-0.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Harmonized Index of Consumer Prices 年率",
+      "country": "歐元區",
+      "ts": 1799229600000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "3.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ADP Employment Change",
+      "country": "美國",
+      "ts": 1799241300000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "76",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國綜合PMI",
+      "country": "美國",
+      "ts": 1799246700000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "51.3",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 FOMC Minutes",
+      "country": "美國",
+      "ts": 1799262000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "日本 Labor Cash Earnings 年率",
+      "country": "日本",
+      "ts": 1799278200000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "3.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Exports 年率",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "30.2%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Exports 年率CNY",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "23.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Imports 年率",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "41.8%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國 Imports 年率CNY",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "34.3%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "中國貿易帳",
+      "country": "中國",
+      "ts": 1799290800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "791.03",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區消費者信心指數",
+      "country": "歐元區",
+      "ts": 1799312400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-16.1",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Business Climate",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "-0.01",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 Economic Sentiment Indicator",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "95.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區PPI月率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "1.7%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區PPI年率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "13.1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區失業率",
+      "country": "歐元區",
+      "ts": 1799316000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "6.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Challenger Job Cuts",
+      "country": "美國",
+      "ts": 1799317800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "75.321",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國當周初請失業金人數",
+      "country": "美國",
+      "ts": 1799328600000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Ivey Purchasing Managers Index",
+      "country": "加拿大",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "52",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Ivey Purchasing Managers Index s.a",
+      "country": "加拿大",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "55.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Factory Orders 月率",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services Employment Index",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "48.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services New Orders Index",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "61.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國服務業PMI",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "55.8",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 ISM Services Prices Paid",
+      "country": "美國",
+      "ts": 1799334000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "68.5",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區零售銷售月率",
+      "country": "歐元區",
+      "ts": 1799402400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "0.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區零售銷售年率",
+      "country": "歐元區",
+      "ts": 1799402400000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "0.1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大 Average Hourly Wages 年率",
+      "country": "加拿大",
+      "ts": 1799415000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "2.3%",
       "actual": "—",
       "source": "FXStreet 日曆"
     }
@@ -14627,8 +15078,8 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798219835589,
-      "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
+      "fetchedAt": 1798220016254,
+      "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
       "latestDate": "2026-12-24",
@@ -14639,27 +15090,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798219835589,
-      "source": "公告多來源：OKX 公告／Solana 治理／Binance 公告／SEC 監管／Uniswap 治理／The Block／Cointelegraph",
+      "fetchedAt": 1798220016254,
+      "source": "公告多來源：SEC 監管／OKX 公告／Solana 治理／The Block／Cointelegraph／Uniswap 治理／Binance 公告",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14671,10 +15122,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798219780871
+      "latestTs": 1798219984218
     },
     "cryptoNews": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -14688,20 +15139,20 @@
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "經濟日曆多源合併",
-      "count": 19,
+      "count": 60,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 19
+        "FXStreet 日曆": 60
       },
-      "latestTs": 1800022500000,
+      "latestTs": 1799415000000,
       "jin10Count": 0,
       "jin10Fetched": 0,
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14712,19 +15163,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798219835589,
+      "fetchedAt": 1798220016254,
       "source": "Solana status",
       "count": 1,
       "stale": false
