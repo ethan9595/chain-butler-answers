@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798311623765,
+  "publishedAt": 1798313441989,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.41818396678615,
-    "ethPct": 10.744751621516011,
-    "totalMcapUsd": 1798045707625.216,
-    "totalMcapChange24hPct": -4.060381790545258
+    "btcPct": 55.36284771429647,
+    "ethPct": 10.749538627019712,
+    "totalMcapUsd": 1795613095648.2153,
+    "totalMcapChange24hPct": -4.41896188315328
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798311578081,
+      "ts": 1798313417604,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,36 @@
   ],
   "cryptoNews": [
     {
+      "title": "【波兰军方称俄罗斯无人机侵入波兰领空】金十数据12月27日讯，波兰军方：今天19时24分，一架俄罗斯无人机侵入波兰领空。初步调查结果显示，该飞行物进入波兰领空，很可能是受到乌克兰电子战措施干扰所致。",
+      "url": "https://flash.jin10.com/detail/20261227032153578800",
+      "ts": 1798312913000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Michael Burry 据称将 Uber 列入投资机会区间",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151329",
+      "ts": 1798312666082,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "古巴总统米格尔·迪亚斯-卡内尔周六发布了一段视频，显示他正在视察部队和应急救援人员,称赞他们“为保护我们的人民作出了英勇贡献”。",
+      "url": "https://flash.jin10.com/detail/20261227031314130800",
+      "ts": 1798312394000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【俄驻荷大使：荷兰因Destinus公司一事正接近成为乌冲突参与方】金十数据12月27日讯，俄罗斯驻荷兰大使弗拉基米尔·塔拉布林在接受卫星通讯社采访时表示，通过纵容防务公司Destinus的鲁莽行为，荷兰正接近成为乌克兰冲突参与方。荷兰防务公司Destinus于11月在社交媒体公开宣称，乌军使用该企业生产的Ruta导弹以及无人机被用于袭击俄罗斯克里米亚大桥。此外，《新鹿特丹报》报道称，Destinus公司的工作人员在2023年于哈尔科夫州测试携带炸药的攻击无人机，协助乌军向俄罗斯沃罗涅日方向发射这些装备。塔拉布林说：“从法律角度分析当前局势可知，海牙方面通过纵容Destinus公司的鲁莽行为，实际上已极其接近于成为冲突的参与方。”据他介绍，俄方注意到荷兰检察院已关注该案的相关情况。塔拉布林补充道：“我们拭目以待这项工作会带来何种结果。”荷兰检察院此前表示，已开始调查Destinus公司在乌克兰的活动。",
+      "url": "https://flash.jin10.com/detail/20261227030316487800",
+      "ts": 1798311796000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【以军称在加沙地带打击一名哈马斯高级指挥官】金十数据12月27日讯，据巴勒斯坦方面消息，以军于26日晚对加沙城里马勒社区发动袭击，造成巴勒斯坦伊斯兰抵抗运动（哈马斯）高级指挥官沙基卜·阿维维死亡。消息称，阿维维原籍约旦河西岸希伯伦，曾被以色列监禁，后被以方驱逐至加沙。",
+      "url": "https://flash.jin10.com/detail/20261227030016030800",
+      "ts": 1798311616000,
+      "source": "金十快訊"
+    },
+    {
       "title": "【俄称一客车遭袭致3死2伤】金十数据12月27日讯，俄罗斯任命的扎波罗热地区行政长官巴利茨基12月26日晚间通报称，“新俄罗斯”公路上一辆客车遭乌军无人机袭击，3人死亡、2人受伤。袭击发生时车内共有37名乘客。乌方对此暂无回应。“新俄罗斯”公路是连接俄本土与克里米亚地区的主要陆路通道。",
       "url": "https://flash.jin10.com/detail/20261227024554978800",
       "ts": 1798310754000,
@@ -1533,30 +1563,6 @@
       "title": "伊朗陆军指挥官：武装力量坚定捍卫国家的领土完整、独立和国家主权。",
       "url": "https://flash.jin10.com/detail/20261227010250153800",
       "ts": 1798304570000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "乌克兰总统泽连斯基：俄罗斯今日动用弹道导弹，对基辅境内的一座发电厂发起袭击。",
-      "url": "https://flash.jin10.com/detail/20261227005434633800",
-      "ts": 1798304074000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "乌克兰总统泽连斯基：乌克兰国防情报官员已获得明确信息，俄罗斯正在准备发动新的打击。",
-      "url": "https://flash.jin10.com/detail/20261227005414009800",
-      "ts": 1798304054000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "伊朗外交部长在接受乌兹别克斯坦通讯社采访时表示，我们关于禁止大规模杀伤性武器和核武器的政策没有改变，仍然奉行此前的政策。",
-      "url": "https://flash.jin10.com/detail/20261227005115091800",
-      "ts": 1798303875000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【航班追踪数据显示，多架美国空军加油机飞往佛罗里达州或准备转场】金十数据12月27日讯，公开航班追踪数据显示，12月25日至26日，多架美国空军加油机飞往佛罗里达州或准备转场。相关调动发生之际，特朗普政府正考虑对古巴采取进一步行动的选项。不过，目前尚无美国官方证实这些飞机调动与古巴局势有关。",
-      "url": "https://flash.jin10.com/detail/20261227004735692800",
-      "ts": 1798303655000,
       "source": "金十快訊"
     },
     {
@@ -1635,12 +1641,6 @@
       "title": "比特币社区围绕限制独立secp256k1交易爆发争论，Adam Back否认设定双重标准",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151315",
       "ts": 1798288652415,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "分析师：BTC长期持有者活动强度达到历史极值，安全迁移或是主因",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151314",
-      "ts": 1798288234243,
       "source": "TechFlow 快訊"
     }
   ],
@@ -14923,11 +14923,11 @@
       "total30d": 6089488
     },
     "volume": {
-      "total24h": 1176896703,
+      "total24h": 1173494516,
       "total7d": 8967386558.01,
       "total30d": 51506205589.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2675075859
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15078,7 +15078,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15090,27 +15090,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798311623765,
-      "source": "公告多來源：OKX 公告／SEC 監管／Uniswap 治理／Solana 治理／Binance 公告／Cointelegraph／The Block",
+      "fetchedAt": 1798313441989,
+      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／OKX 公告／SEC 監管／Solana 治理／Uniswap 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15122,10 +15122,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798311578081
+      "latestTs": 1798313417604
     },
     "cryptoNews": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -15134,11 +15134,11 @@
         "TechFlow 快訊": 15,
         "金十快訊・重要": 1
       },
-      "latestTs": 1798310754000,
+      "latestTs": 1798312913000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15151,7 +15151,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -15162,19 +15162,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798311623765,
+      "fetchedAt": 1798313441989,
       "source": "Solana status",
       "count": 1,
       "stale": false
