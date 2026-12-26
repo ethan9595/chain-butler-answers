@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798241428936,
+  "publishedAt": 1798243220416,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.53379348398866,
-    "ethPct": 10.566319470056095,
-    "totalMcapUsd": 1839226249335.777,
-    "totalMcapChange24hPct": -1.4053713013979963
+    "btcPct": 54.544876232021345,
+    "ethPct": 10.563625145164396,
+    "totalMcapUsd": 1839808545933.5225,
+    "totalMcapChange24hPct": -1.3621204043151598
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798241384281,
+      "ts": 1798243177894,
       "source": "Binance 公告"
     },
     {
@@ -1741,94 +1741,6 @@
       "star": 3,
       "forecast": "185",
       "previous": "181",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "中國工業產出年率",
-      "country": "中國",
-      "ts": 1799978400000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "—",
-      "previous": "4.6%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "中國零售銷售年率",
-      "country": "中國",
-      "ts": 1799978400000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "—",
-      "previous": "0.5%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國GDP月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "0%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國工業產出月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "0.3%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "英國 Manufacturing Production 月率",
-      "country": "英國",
-      "ts": 1799996400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "-0.4%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 NY Empire State Manufacturing Index",
-      "country": "美國",
-      "ts": 1800019800000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "15.9",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國零售銷售月率",
-      "country": "美國",
-      "ts": 1800019800000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "—",
-      "previous": "0%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國工業產出月率",
-      "country": "美國",
-      "ts": 1800022500000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "-0.1%",
       "actual": "—",
       "source": "FXStreet 日曆"
     }
@@ -14450,11 +14362,11 @@
       "total30d": 6210101
     },
     "volume": {
-      "total24h": 1180479448,
+      "total24h": 1213111350,
       "total7d": 8921075738.02,
       "total30d": 52125680767.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2660973679
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -14605,7 +14517,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14617,27 +14529,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798241428936,
-      "source": "公告多來源：Solana 治理／The Block／Cointelegraph／OKX 公告／SEC 監管／Binance 公告／Uniswap 治理",
+      "fetchedAt": 1798243220416,
+      "source": "公告多來源：Cointelegraph／Binance 公告／Solana 治理／Uniswap 治理／SEC 監管／OKX 公告／The Block",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14649,10 +14561,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798241384281
+      "latestTs": 1798243177894
     },
     "cryptoNews": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -14665,20 +14577,20 @@
       "jin10Count": 13
     },
     "econ": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "經濟日曆多源合併",
-      "count": 17,
+      "count": 9,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 17
+        "FXStreet 日曆": 9
       },
-      "latestTs": 1800022500000,
+      "latestTs": 1798723800000,
       "jin10Count": 0,
       "jin10Fetched": 0,
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14689,19 +14601,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798241428936,
+      "fetchedAt": 1798243220416,
       "source": "Solana status",
       "count": 1,
       "stale": false
