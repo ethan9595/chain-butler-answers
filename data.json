@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798272051636,
+  "publishedAt": 1798273854355,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.31191439019621,
-    "ethPct": 10.697909322753773,
-    "totalMcapUsd": 1790588512827.2175,
-    "totalMcapChange24hPct": -5.197877149643607
+    "btcPct": 55.29667225188106,
+    "ethPct": 10.718201075782313,
+    "totalMcapUsd": 1785757441951.644,
+    "totalMcapChange24hPct": -5.445083909210435
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798272026810,
+      "ts": 1798273821327,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,84 @@
   ],
   "cryptoNews": [
     {
+      "title": "【受厄尔尼诺影响 部分非洲国家出现恶劣天气】金十数据12月26日讯，部分非洲国家受到超强厄尔尼诺影响。刚果（金）首都金沙萨近日因强降雨引发洪灾，已造成115人死亡。该国气象部门表示，金沙萨及南部地区降雨量呈现高于正常水平的趋势，这种情况可能持续至2027年3月。莫桑比克部分地区近日则出现严重干旱，当地农民生计受影响。",
+      "url": "https://flash.jin10.com/detail/20261226162908367800",
+      "ts": 1798273748000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "UniSat提醒RGB用户：仅备份助记词无法恢复资产，还需保存RGB数据",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151297",
+      "ts": 1798273568737,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "“白毛股神”Serenity关注日本西铁城：业务覆盖AI数据中心与机器人",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151296",
+      "ts": 1798273426122,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "分析师：矿工大规模关机或为小型矿工创造机会，算力跌破1ZH/s已创历史较大跌幅之一",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151295",
+      "ts": 1798273252550,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【日本妥协，将为美军多支付50%费用】金十数据12月26日讯，据美国《纽约时报》报道，日本政府25日表示，将增加用于驻日美军的经费开支，这是向特朗普政府的妥协。此前特朗普政府一直向日本施压，要求其承担更多费用，否则美军可能撤离。日本政府在一份声明中说，将在未来五年内把所谓的“东道国支援经费”提高50%以上，达到102.5亿美元。此外，日本还表示将出资协助建造新的驻日美军司令部大楼。",
+      "url": "https://flash.jin10.com/detail/20261226161804331800",
+      "ts": 1798273084000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【苏丹东南部遭无人机袭击 已致多人死伤】金十数据12月26日讯，当地时间12月26日，苏丹民间机构“苏丹人权观察组织”发表声明称，苏丹东南部青尼罗州一个流离失所者营地25日遭无人机袭击，已造成7名平民死亡，另有50多人受伤。声明表示，遇袭营地收容着为躲避战火而流离失所、寻求安全庇护的民众，并非军事目标。该组织谴责苏丹快速支援部队发动此次袭击。对此，快速支援部队暂无回应。",
+      "url": "https://flash.jin10.com/detail/20261226161651106800",
+      "ts": 1798273011000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【到2030年工伤保险参保人数力争达3.45亿人】金十数据12月26日讯，国家卫生健康委等部门日前发布《国家职业健康保护“十五五”规划》，提出到2030年工伤保险（含职业伤害保障）参保人数力争达3.45亿人。根据规划，到2030年，职业健康治理体系和治理能力现代化水平显著提升，法定职业病发病趋势持续稳定向好，工作相关疾病风险防控措施日益完善，劳动者职业健康素养水平持续提高。在重点任务方面，规划部署健全完善服务体系、强化科技人才双轮驱动、强化全周期管理、优化提升职业健康服务、落实工作责任、强化监督执法、加强法治建设、健全体制机制和数智赋能提质增效9项重点任务；设置职业健康服务能力提升行动、重点职业病危害控制行动和劳动者健康关爱行动3个专栏，着力解决存在的突出问题，有效应对当前面临的新旧危害交织复杂形势。",
+      "url": "https://flash.jin10.com/detail/20261226161259771800",
+      "ts": 1798272779000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伊拉克总理扎伊迪：宪法规定，伊拉克是一个联邦制国家。库尔德斯坦地区是伊拉克的一部分。该地区不会脱离伊拉克，伊拉克也不会抛弃该地区。",
+      "url": "https://flash.jin10.com/detail/20261226161105730800",
+      "ts": 1798272665000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【我国锂电池储能柜首次实现铁路运输】金十数据12月26日讯，今天（26日）上午，一列搭载两台锂电池储能柜的列车从重庆长寿区渝巴铁路专用线驶往厦门，再换装海轮发往中东地区，这是锂电池储能柜首次在我国实现铁路运输。与使用集装箱装运动力锂电池不同，此次试运的储能柜是集储能电池、电池管理系统、热管理系统、消防系统等于一体的终端产品，箱体本身就是储能系统的重要组成部分。",
+      "url": "https://flash.jin10.com/detail/20261226160735424800",
+      "ts": 1798272455000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段】金十数据12月26日讯，自动驾驶商业化进程如何？近日发布的《2026车路云一体化暨自动驾驶创新发展指数报告》称，当前，中国自动驾驶产业总体处于由制度与立法赋能向运营赋能过渡的关键阶段。面向未来，《2026车路云一体化暨自动驾驶创新发展指数报告》提出自动驾驶商业化发展的五大趋势：一是载物场景将继续引领城市商用扩张；二是扩张单元将由车辆投放转向运营网络；三是运营绩效将成为准入管理、路权调整和资源配置的重要依据；四是总量管控将由静态额度转向绩效约束下的动态扩容；五是运营主体和专业服务网络将重塑产业组织。该报告认为，下一阶段，中国自动驾驶产业发展的核心任务，是将局部创新成果沉淀为可持续的规模扩张机制，推动经营身份、有效路权、真实运力、价值回流与运营保障进一步贯通。",
+      "url": "https://flash.jin10.com/detail/20261226160614221800",
+      "ts": 1798272374000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "币安向不丹GMC央行提交监管批准申请将变更服务主体为Binance Asia",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151294",
+      "ts": 1798272319131,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【乌称基辅遭袭 全市实施紧急停电】金十数据12月26日讯，据乌克兰一能源公司12月26日通报，俄罗斯当天凌晨对基辅市发动导弹袭击后，乌克兰基辅市全市实施紧急停电措施。通报称，目前电力工作人员正轮流为居民恢复供电。当地时间12月26日，俄罗斯国防部通报称，随着停火期限结束，俄军当天凌晨使用陆基高精度武器对乌克兰实施了集群打击。俄国防部称，俄军打击了位于乌首都基辅、为乌军工企业提供能源保障的一座热电厂。",
+      "url": "https://flash.jin10.com/detail/20261226160230606800",
+      "ts": 1798272150000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【台湾岛以东海域交通执法和救助演练结束】金十数据12月26日讯，记者从海事巡逻船“海巡06”轮上了解到，交通运输部台湾岛以东海域海上交通专项执法和海上人命安全救助演练圆满结束。本次行动为期4天，重点维护了通航秩序和船舶航行安全，进一步检验了海上应急救援能力。为全面履行我国海上行政执法管辖权，保障船舶航行安全，12月23日至26日，交通运输部组织福建海事局、上海海事局、东海救助局共同执行第2次台湾岛以东海域海上交通专项执法，并开展海上人命安全救助演练。这也是针对日本和菲律宾单方面宣布启动中国台湾岛以东海域划界谈判、严重侵犯中国领土主权和海洋权益采取的必要行动。",
+      "url": "https://flash.jin10.com/detail/20261226160040521800",
+      "ts": 1798272040000,
+      "source": "金十快訊"
+    },
+    {
       "title": "【胡塞武装称也门多地遭空袭 致多人死伤】金十数据12月26日讯，据也门胡塞武装方面消息，当地时间26日，也门荷台达省萨利夫港和拉斯伊萨港遭到连续空袭，阿姆兰省阿姆兰市东部一座发电站遭空袭，造成1人死亡、9人受伤。此外，也门塔伊兹省萨拉地区一处居民区以及萨布尔山上的扎耶德公园遭到空袭，造成1人死亡、5人受伤。",
       "url": "https://flash.jin10.com/detail/20261226155749536800",
       "ts": 1798271869000,
@@ -1512,70 +1590,16 @@
       "source": "金十快訊"
     },
     {
-      "title": "【日本政务平台再遭入侵 约30万人信息或外泄】金十数据12月26日讯，日本数字厅25日说，日本政务平台“我的号码”电子申请系统Mynaportal近期遭非法访问，约30万人的个人信息可能泄露。共同社25日以数字厅为消息源报道，约30万人的姓名、地址信息或遭泄露，约9000人的“我的号码”（即身份证号码）、约1.1万人的银行账号信息可能泄露。目前尚未收到该事件造成多大损失的报告。",
-      "url": "https://flash.jin10.com/detail/20261226151526338800",
-      "ts": 1798269326000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【中信证券：AI驱动下网安市场持续扩容 头部平台核心受益】金十数据12月26日讯，中信证券认为，AI不仅加速网络攻防迭代，更通过改变企业网络架构及业务交互模式，持续催生身份管理、网络访问、应用防护及安全运营等新增需求。预算供给方面，常规IT预算向安全领域倾斜、AI专项预算增加及存量安全服务支出向软件产品转移，将共同支撑行业增长。此外，随着安全需求由集中漏洞排查向持续防护及自动化处置延伸，具备完善产品矩阵、丰富安全数据及深度模型合作能力的头部厂商有望获取更多增量价值。展望2027年，中信证券维持对信息安全行业景气度持续上行的判断，但考虑到当前板块估值已提前反映部分中长期增长预期，建议关注业绩兑现节奏，择机在更具性价比的时点布局。",
-      "url": "https://flash.jin10.com/detail/20261226151504532800",
-      "ts": 1798269304000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【华南地区最长公路隧道建成通车】金十数据12月26日讯，今天（26日），海南琼中什运至白沙高速公路鹦哥岭隧道及连接线工程建成通车。鹦哥岭隧道左线长8282米、右线长8260米，双洞合计16542米，是目前华南地区已建成通车的最长公路隧道。",
-      "url": "https://flash.jin10.com/detail/20261226151029595800",
-      "ts": 1798269029000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【中信证券：预计短期内社保基金大类资产配置格局仍将保持相对稳定】金十数据12月26日讯，据中信证券，2027年1月1日，《全国社会保障基金境内投资管理办法》将正式施行，社保基金资产配置空间进一步拓宽，投资运作管理持续优化。中信证券认为，考虑到此次新规部分内容是对既有投资政策的整合与规范，预计短期内社保基金大类资产配置格局仍将保持相对稳定。中长期来看，投资品种及风险对冲工具的丰富、长周期考核及市场化激励约束机制的完善有望进一步提升社保基金跨周期资产配置能力，充分发挥其作为长期资金和耐心资本的市场稳定作用。",
-      "url": "https://flash.jin10.com/detail/20261226150957913800",
-      "ts": 1798268997000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【Nvidia开源新AI智能体 可将代码转化为可编辑的3D场景】金十数据12月26日讯，英伟达(NVDA.O)研究员Yukang Chen发文宣布，推出名为nano-code2video的开源AI智能体，该智能体能够直接根据代码生成可编辑的3D场景。在一段拉力赛演示中，AI 智能体在Blender软件中构建了一辆赛车（细化至底盘结构），模拟了轮胎物理特性​​，甚至还呈现了挡风玻璃上的泥水被雨刮器清除的过程。Yukang Chen团队将这套智能体框架与公开可用的GPT-6.3 Astra模型进行了结合。Chen表示，其生成的效果与OpenAI在发布GPT-Ada（尚未正式推出）时所展示的拉力赛场景不相上下。据该团队介绍，生成这段视频共动用了515个智能体，运行耗时33小时；期间总计消耗了62.8亿个Token，成本为4518.60美元。",
-      "url": "https://flash.jin10.com/detail/20261226150101634800",
-      "ts": 1798268461000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【英机构改进AI模型提升天气预报精细度】金十数据12月26日讯，英国气象局近日发布消息说，研究人员通过采用新的训练方法，使人工智能（AI）天气预报模型在具有预测大尺度大气环流形势能力的同时，能更好呈现狭窄雨带等小尺度天气现象的细节。该局与英国艾伦·图灵研究所联合开发的新版天气预报模型FastNetv2.0采用间距约为31公里的全球网格。与此前版本模型相比，新版模型增加了总降水量等预报要素。此外，新版模型采用了一种特定数学方法，在按不同尺度区分天气特征的同时，能够保留其位置信息；而此前模型在训练过程中，虽能分析不同尺度天气特征，但在分析过程中会丢失相关的位置信息。以雨带为例，这种数学方法有助于模型在训练时获得对雨带大小、位置、走向等更准确预测的能力。英国气象局的评估显示，与该局目前用于业务运行的网格间距为10公里的全球天气预报模型相比，新版模型对几乎所有参评气象要素的预报误差都有所降低，衡量预报误差的指标“均方根误差”总体降低约13%。不过，新版模型目前仅涵盖现行业务模型预报的部分重要气象要素。",
-      "url": "https://flash.jin10.com/detail/20261226145040007800",
-      "ts": 1798267840000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Manta Network回应主网停止出块：正调查区块构建异常，暂未发现用户资金受影响迹象",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151291",
       "ts": 1798267652552,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【2026贺岁档总票房破16亿】金十数据12月26日讯，据灯塔专业版，截至12月26日，2026年贺岁档（11月27日—12月31日）档期总票房（含预售）突破16亿，《复仇者联盟5》《王俊凯“当·潮汐漫溢”演唱会》《悲惨世界》暂列档期票房前三。",
-      "url": "https://flash.jin10.com/detail/20261226143904744800",
-      "ts": 1798267144000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Boss Token遭闪电贷式重入攻击，攻击者单笔交易盗取11,125枚BOSS并兑换为23.42枚ETH",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151290",
       "ts": 1798267130965,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【韩国启动核潜艇建造程序】金十数据12月26日讯，韩国总统李在明26日在社交媒体上宣布，韩国已启动核动力潜艇建造程序，将通过落实相关预算，着手展开详细的设计工作。李在明称，韩国可以凭借自主技术建造核动力潜艇。根据此前韩美两国元首达成的协议，美方已同意韩国将核材料用于潜艇建造。目前，韩美双方正就从美国引进潜艇燃料用浓缩铀的相关程序进行协商。2025年11月，李在明宣布韩美敲定两国关税和国家安全磋商成果文件“联合事实清单”。根据该清单，韩美通过协商，就共同推进韩国建造核动力潜艇事宜达成一致。",
-      "url": "https://flash.jin10.com/detail/20261226143004140800",
-      "ts": 1798266604000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【美军舰艇现身古巴附近 美官员证实：五角大楼更新了军事行动预案】金十数据12月26日讯，据ABC新闻报道，周四上午，一艘美国海军军舰被目击正驶向古巴。美国南方司令部一名官员在回应有关“赫舍尔·伍迪·威廉姆斯”号及其所在位置的询问时表示：“美国南方司令部正在加勒比地区开展一系列海上和两栖训练活动，其中包括在古巴关塔那摩湾美国海军基地附近海域进行的演练。”该官员重复了本周早些时候发布的一份声明。本周早些时候，南方司令部一名发言人曾向ABC News表示，美军人员很快将前往古巴关塔那摩湾军事基地，参加“一系列海上和两栖”训练活动。美国国防部一名官员也向ABC News作出回应，重申此前发布的声明称：“美国军队在全球各地调动兵力，以支持训练和演习，这是维持军事战备状态的常规举措。尽管我们不会对假设性或未来可能开展的行动作出猜测，但战争部始终承担作战规划职能，并随时准备执行总司令下达的任何任务。”<b>两名美国官员向ABC News证实，上周，五角大楼高级官员举行会议，审查并更新了针对古巴的潜在军事行动计划。</b>",
-      "url": "https://flash.jin10.com/detail/20261226141946611800",
-      "ts": 1798265986000,
-      "source": "金十快訊・重要"
     },
     {
       "title": "某大户清仓近 1.2 万枚 ETH，获利约 80.8 万美元",
@@ -1617,30 +1641,6 @@
       "title": "加密财库模式年度回顾：头部企业转向资产收益，部分退出囤币战略",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151283",
       "ts": 1798257867139,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SOL 突破 60 美元，24 小时跌幅 2.32%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151282",
-      "ts": 1798257358648,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "BTC 跌破 49,000 美元，24 小时跌幅 0.72%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151281",
-      "ts": 1798257357848,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "萨尔瓦多过去 30 天累计增持 31 枚 BTC",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151280",
-      "ts": 1798257075018,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "蚂蚁百灵发布并开源Ling-3.3-flash：参数规模不变",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151279",
-      "ts": 1798256951625,
       "source": "TechFlow 快訊"
     }
   ],
@@ -14342,12 +14342,12 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116329734.57028443,
-    "netSupply": 883670265.4297156,
+    "deadBalance": 116347734.57028443,
+    "netSupply": 883652265.4297156,
     "burnPrevDay": 34000,
     "burn7d": 324153.3564814925,
     "burn30d": 1748153.3564814776,
-    "annualPct": 2.406915792304243,
+    "annualPct": 2.4069648211880654,
     "circulating": null
   },
   "uniProto": {
@@ -14366,7 +14366,7 @@
       "total7d": 8967386558.01,
       "total30d": 51506205589.590004
     },
-    "tvlUsd": 2656065276
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -14517,7 +14517,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14529,27 +14529,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798272051636,
-      "source": "公告多來源：The Block／Cointelegraph／SEC 監管／OKX 公告／Uniswap 治理／Binance 公告／Solana 治理",
+      "fetchedAt": 1798273854355,
+      "source": "公告多來源：The Block／Cointelegraph／OKX 公告／SEC 監管／Binance 公告／Uniswap 治理／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14561,23 +14561,22 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798272026810
+      "latestTs": 1798273821327
     },
     "cryptoNews": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "TechFlow 快訊": 15,
-        "金十快訊・重要": 1
+        "金十快訊": 15,
+        "TechFlow 快訊": 15
       },
-      "latestTs": 1798271869000,
+      "latestTs": 1798273748000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "經濟日曆多源合併",
       "count": 9,
       "stale": false,
@@ -14590,7 +14589,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14601,19 +14600,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798272051636,
+      "fetchedAt": 1798273854355,
       "source": "Solana status",
       "count": 1,
       "stale": false
