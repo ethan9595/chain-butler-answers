@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798259421480,
+  "publishedAt": 1798261210797,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.28884595743764,
-    "ethPct": 10.518496619589278,
-    "totalMcapUsd": 1806451308486.5198,
-    "totalMcapChange24hPct": -3.6295217131341406
+    "btcPct": 54.337559544172265,
+    "ethPct": 10.507367620590038,
+    "totalMcapUsd": 1811181068556.9534,
+    "totalMcapChange24hPct": -3.4689607999524164
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798259385427,
+      "ts": 1798261185618,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,30 @@
   ],
   "cryptoNews": [
     {
+      "title": "【冬季风暴致美国上万航班取消或延误】金十数据12月26日讯，美国多地连日遭遇冬季风暴，25日影响仍在持续，暴雨、降雪和大风天气导致民众出行受阻，本周已有上万架次航班取消或延误。美国交通部长肖恩·达菲说，眼下正值美国20年来最繁忙的假期出行季，按计划仅23日一天就有近5万架次航班，创下纪录。12月21日至27日期间，全美计划安排超过30.5万架次航班。然而，恶劣天气打乱了人们的出行。美国航班跟踪网站数据显示，仅24日，全美就有超过8000架次航班延误、788架次取消；25日截至美国东部时间中午，已有近1500架次航班延误、347架次取消。",
+      "url": "https://flash.jin10.com/detail/20261226125830719800",
+      "ts": 1798261110000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【遵义—吉安天然气管道开工建设 年输气能力达90亿立方米】金十数据12月26日讯，今天（12月26日），国家“十五五”油气管道重点项目，遵义—吉安天然气管道在湖南开工建设。这条横跨黔、湘、赣三省的主干输气通道建成后，将进一步提升“全国一张网”的资源调配和应急保供能力。遵义—吉安天然气管道起自贵州遵义联络压气站，止于江西吉安，途经黔、湘、赣三省8市29个县（市、区），全长约1050公里，设计年输气能力90亿立方米。本次首段开工建设的怀化至衡阳段线路全长413.6公里，途经湖南怀化、邵阳、衡阳三市9县（市），将新建站场5座。",
+      "url": "https://flash.jin10.com/detail/20261226124901874800",
+      "ts": 1798260541000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "中共中央批准：蒋健同志任天津市委委员、常委。",
+      "url": "https://flash.jin10.com/detail/20261226124118321800",
+      "ts": 1798260078000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "乌克兰武装力量总参谋部：在48小时停火期间，俄罗斯共违反停火协议7383次。顿涅茨克、扎波罗热、第聂伯罗彼得罗夫斯克、苏梅、哈尔科夫、卢甘斯克和赫尔松地区的多个社区遭到袭击。由于俄罗斯的袭击，一名平民遇难，另有十二人受伤。乌克兰军人也有伤亡。",
+      "url": "https://flash.jin10.com/detail/20261226123359925800",
+      "ts": 1798259639000,
+      "source": "金十快訊"
+    },
+    {
       "title": "大行齐看跌油价，布油回到7字头还要多久？",
       "url": "https://flash.jin10.com/detail/20261226120820190800",
       "ts": 1798258100000,
@@ -1581,30 +1605,6 @@
       "title": "【工信部：加强原始创新和关键核心技术攻关 支持瞪羚企业、独角兽企业发展壮大】金十数据12月26日讯，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，要推进科技创新和产业创新深度融合。强化企业创新主体地位，组织实施高新技术企业优化提升专项行动，支持瞪羚企业、独角兽企业发展壮大。加强原始创新和关键核心技术攻关，完善制造业中试平台高质量发展政策举措，加快科技成果产业化应用。推动国家高新区新赛道培育，打造一批世界级先进制造业集群。加快建设先进国防科技工业体系。",
       "url": "https://flash.jin10.com/detail/20261226111306850800",
       "ts": 1798254786000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【工信部：扎实推进产业链供应链自主可控 加快发展新一代智能制造】金十数据12月26日讯，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，扎实推进产业链供应链自主可控。实施新一轮制造业重点产业链高质量发展行动。深入实施产业基础再造工程，突破一批零部件、元器件、材料、工艺和软件。提升关键矿产资源产业核心竞争力。此外，还要加快发展新一代智能制造。推进“人工智能+制造”行动，打造高质量数据集和工业可信数据空间。实施新一代智能制造工程，加强智能工厂梯度培育，完善制造业数智化转型服务体系。实施工业互联网创新发展工程，培育发展智能体互联网。促进软件产业高质量发展。",
-      "url": "https://flash.jin10.com/detail/20261226111151419800",
-      "ts": 1798254711000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【工信部：实施优质企业梯度培育行动 启动首批专精特新赋能中心建设】金十数据12月26日讯，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，要增强中小企业发展动力与活力。优化企业发展环境，制定实施“十五五”时期中小企业发展专项资金接续政策，加快加力清理拖欠企业账款，实施减轻企业负担专项行动，修订中小企业划型标准，进一步加强对企服务。实施优质企业梯度培育行动，启动首批专精特新赋能中心建设。",
-      "url": "https://flash.jin10.com/detail/20261226111020632800",
-      "ts": 1798254620000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【工信部：综合整治无序非理性竞争 做好光伏、锂电池等的产能调控】金十数据12月26日讯，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，要加强和改进行业治理。健全规划政策落实机制，增强政策实施效果。综合整治无序非理性竞争，做好光伏、锂电池等的产能调控。围绕培育全国一体化技术市场等改革任务推出一系列政策举措。完善标准体系，实施以国家标准提升引领传统产业优化升级行动和新产业标准化领航工程。推动工信领域全国性行业协会商会规范健康发展。",
-      "url": "https://flash.jin10.com/detail/20261226110922536800",
-      "ts": 1798254562000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【工信部：积极推进6G创新发展建设超大规模智算集群】金十数据12月26日讯，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，要持续推进信息通信业高质量发展。加快建设新一代通信网，积极推进6G创新发展，建设超大规模智算集群。制定“人工智能+平台经济健康发展”政策措施。办好“信息通信暖心服务十件实事”，开展电信资费方案清理规范专项，深化骚扰电话整治。加大电信网络诈骗防范治理力度。强化网络和数据安全保障，筑牢电磁空间安全屏障。",
-      "url": "https://flash.jin10.com/detail/20261226110820191800",
-      "ts": 1798254500000,
       "source": "金十快訊"
     },
     {
@@ -14366,7 +14366,7 @@
       "total7d": 8967386558.01,
       "total30d": 51506205589.590004
     },
-    "tvlUsd": 2676542199
+    "tvlUsd": 2676525461
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -14517,7 +14517,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14529,27 +14529,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798259421480,
-      "source": "公告多來源：SEC 監管／The Block／Binance 公告／Cointelegraph／Solana 治理／Uniswap 治理／OKX 公告",
+      "fetchedAt": 1798261210797,
+      "source": "公告多來源：OKX 公告／Binance 公告／The Block／Cointelegraph／Solana 治理／Uniswap 治理／SEC 監管",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14561,23 +14561,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798259385427
+      "latestTs": 1798261185618
     },
     "cryptoNews": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 3,
-        "TechFlow 快訊": 15,
-        "金十快訊": 12
+        "金十快訊": 13,
+        "金十快訊・重要": 2,
+        "TechFlow 快訊": 15
       },
-      "latestTs": 1798258100000,
+      "latestTs": 1798261110000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "經濟日曆多源合併",
       "count": 9,
       "stale": false,
@@ -14590,7 +14590,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14601,19 +14601,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798259421480,
+      "fetchedAt": 1798261210797,
       "source": "Solana status",
       "count": 1,
       "stale": false
