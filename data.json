@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798282789514,
+  "publishedAt": 1798284619334,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.26229351362356,
-    "ethPct": 10.747749313746564,
-    "totalMcapUsd": 1789459556915.7095,
-    "totalMcapChange24hPct": -6.061579607550966
+    "btcPct": 55.322608251594474,
+    "ethPct": 10.737530657055636,
+    "totalMcapUsd": 1788695437635.5115,
+    "totalMcapChange24hPct": -4.589635900418192
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798282762538,
+      "ts": 1798284578150,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,48 @@
   ],
   "cryptoNews": [
     {
+      "title": "沙特领导的联军称，防空部队拦截了一枚也门胡塞武装向利雅得地区发射的巡航导弹。",
+      "url": "https://flash.jin10.com/detail/20261226192815258800",
+      "ts": 1798284495000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【巴基斯坦下令关闭半岛电视台 后者曾报道外资矿区袭击事件】金十数据12月26日讯，巴基斯坦已关闭卡塔尔媒体机构“半岛电视台”（Al Jazeera）在该国的业务，原因在于其对12月4日针对巴里克黄金公司旗下大型“雷科迪克”（Reko Diq）铜金矿项目的袭击事件进行了相关报道。根据巴基斯坦政府12月24日发布的一份文件，巴政府称半岛电视台未能达到监管要求，因此决定撤销其在巴基斯坦的运营许可。12月4日，针对巴里克黄金公司矿区项目的袭击，对巴基斯坦军方主导的招商引资努力造成了重大打击。巴方此前一直致力于吸引国际投资，以开发俾路支省的矿产资源。",
+      "url": "https://flash.jin10.com/detail/20261226192810757800",
+      "ts": 1798284490000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "unlost money称首笔104万枚KAS已全额返还，约15.86亿枚KAS通过初步核验",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151310",
+      "ts": 1798284386940,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【日本多地大雪致大量航班取消和列车停运】金十数据12月26日讯，据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消，400多趟列车停运，位于日本北海道的新千岁机场暂时停止航班进港。据日本广播协会报道，截至当地时间26日18时，日本鸟取县大山地区的24小时降雪量达到77厘米，北海道罗臼町和大树町均为52厘米，广岛县庄原市高野地区为51厘米。报道说，受降雪影响，截至当地时间26日15时，日本国内已有117个航班取消，部分高速路段封闭。",
+      "url": "https://flash.jin10.com/detail/20261226192409970800",
+      "ts": 1798284249000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "比特币供应量公钥暴露比例降至约 27.1%，创历史新低",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151309",
+      "ts": 1798283760589,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "伊朗Press TV：沙特空袭在也门各地造成2名平民死亡、14人受伤。",
+      "url": "https://flash.jin10.com/detail/20261226190239660800",
+      "ts": 1798282959000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "以色列国防军：2名武装分子在加沙北部越过“黄线”，并以构成直接威胁的方式靠近以军部队，已被击毙。",
+      "url": "https://flash.jin10.com/detail/20261226190206897800",
+      "ts": 1798282926000,
+      "source": "金十快訊"
+    },
+    {
       "title": "<b>伊朗军方称，周六有四艘油轮在霍尔木兹海峡附近触雷后起火。</b>",
       "url": "https://flash.jin10.com/detail/20261226185750994800",
       "ts": 1798282670000,
@@ -1548,36 +1590,6 @@
       "source": "金十快訊"
     },
     {
-      "title": "【又一座大型金矿被发现！】金十数据12月26日讯，12月24日，自然资源部官网显示，新疆伊吾县腾龙岭矿区（Ⅲ号矿带108—119线）金矿勘探项目累计探获金金属量27.4吨。随着项目勘探成果正式发布，腾龙岭矿床规模由小型矿床跃升为大型金矿。2024年，山东黄金集团所属西部地勘公司竞拍取得腾龙岭金矿矿权时，矿床规模为3.7吨。此后30个月，项目团队持续勘查，将矿区金资源量提升至27.4吨。",
-      "url": "https://flash.jin10.com/detail/20261226180819009800",
-      "ts": 1798279699000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【刚果金埃博拉致死人数超7000人】金十数据12月26日讯，据刚果（金）政府今天（12月26日）公布的数据，本轮埃博拉疫情已经导致该国超过7000人死亡。",
-      "url": "https://flash.jin10.com/detail/20261226180057503800",
-      "ts": 1798279257000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【俄罗斯发射“联盟-2.1b”运载火箭】金十数据12月26日讯，俄罗斯国防部12月26日称，俄空天军从普列谢茨克航天发射场成功发射一枚“联盟-2.1b”运载火箭。据了解，该火箭搭载一枚俄国防部航天器。",
-      "url": "https://flash.jin10.com/detail/20261226180032918800",
-      "ts": 1798279232000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【意大利支付集团Nexi被攻击 4.2万笔交易受影响】金十数据12月26日讯，意大利支付集团Nexi SpA表示，本周早些时候披露的一起网络安全事件仅波及了少数交易和客户。该集团此举旨在消除客户对此次数据泄露事件的担忧。Nexi在周五发布于其官网的一份声明中称，此次事件导致约4.2万笔交易相关的银行卡数据受损。这一数字仅占该集团每年处理的420亿笔交易总量的0.0001%。根据12月21日发布的另一份声明，这家总部位于米兰的支付公司于12月10日发现其某个系统遭到未经授权的访问，并随即采取措施控制了事态。后续调查显示，部分支付交易数据已被窃取，其中包括银行卡详细信息；在极少数情况下，还涉及银行卡安全码。Nexi表示，仅凭这些泄露的数据，无法完成需要“强客户身份验证”的支付操作，例如生物识别验证或通过智能手机应用程序进行确认。该公司已通知所有受影响的客户及支付网络，加强了欺诈监测，并向包括意大利数据保护监管机构在内的有关部门进行了通报。",
-      "url": "https://flash.jin10.com/detail/20261226175511971800",
-      "ts": 1798278911000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【茅台来年加码代售制：采取赛马机制，渠道商佣金最高8%】金十数据12月26日讯，12月26日，2027年贵州茅台酒全国渠道商会在贵阳举行。从现场了解到，为推动渠道商向品牌运营商转型，茅台提高了2027年代售制茅台酒的渠道商佣金，最高达到8%。茅台2026年开展市场化改革以来，针对飞天茅台之上的多款高附加值茅台酒开展了“代售制”——渠道商不拥有产品、不打款压货，只是代茅台进行销售，可赚取5%的佣金。2027年，茅台针对代售制采取了“赛马机制”——代售合作商按照“超额累进”方式获取提成，合作商完成基底销售额的佣金按照5%计提，在此之上的“激励包”佣金则根据6.5%、8%两档计提。全国所有代售合作商的基底销售额统一，激励包则有所不同，取决于合作商基础销售的完成进度。2027年茅台酒实施代售制的产品分别是精品茅台、茅台酒陈年（15、30、50）、羊年生肖酒（经典款）5款产品。",
-      "url": "https://flash.jin10.com/detail/20261226175219742800",
-      "ts": 1798278739000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Solana隐私层Umbra已退役V1资金池出现异常，V2、V3未受影响",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151304",
       "ts": 1798277540812,
@@ -1629,18 +1641,6 @@
       "title": "“白毛股神”Serenity关注日本西铁城：业务覆盖AI数据中心与机器人",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151296",
       "ts": 1798273426122,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "分析师：矿工大规模关机或为小型矿工创造机会，算力跌破1ZH/s已创历史较大跌幅之一",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151295",
-      "ts": 1798273252550,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "币安向不丹GMC央行提交监管批准申请将变更服务主体为Binance Asia",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151294",
-      "ts": 1798272319131,
       "source": "TechFlow 快訊"
     }
   ],
@@ -14923,11 +14923,11 @@
       "total30d": 6089488
     },
     "volume": {
-      "total24h": 1345148151,
+      "total24h": 1351354646,
       "total7d": 8967386558.01,
       "total30d": 51506205589.590004
     },
-    "tvlUsd": 2659960822
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15078,7 +15078,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15090,27 +15090,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798282789514,
-      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／SEC 監管／OKX 公告／Uniswap 治理／Solana 治理",
+      "fetchedAt": 1798284619334,
+      "source": "公告多來源：Binance 公告／SEC 監管／Cointelegraph／OKX 公告／The Block／Solana 治理／Uniswap 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15122,10 +15122,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798282762538
+      "latestTs": 1798284578150
     },
     "cryptoNews": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -15134,11 +15134,11 @@
         "TechFlow 快訊": 15,
         "金十快訊・重要": 1
       },
-      "latestTs": 1798282670000,
+      "latestTs": 1798284495000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15151,7 +15151,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -15162,19 +15162,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798282789514,
+      "fetchedAt": 1798284619334,
       "source": "Solana status",
       "count": 1,
       "stale": false
