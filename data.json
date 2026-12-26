@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798302635262,
+  "publishedAt": 1798304421384,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.355546144989354,
-    "ethPct": 10.744135029376041,
-    "totalMcapUsd": 1796447669943.1895,
-    "totalMcapChange24hPct": -4.451675951733346
+    "btcPct": 55.32920008267881,
+    "ethPct": 10.747761339651378,
+    "totalMcapUsd": 1790346705055.4402,
+    "totalMcapChange24hPct": -4.564603158320532
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798302575430,
+      "ts": 1798304381837,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,30 @@
   ],
   "cryptoNews": [
     {
+      "title": "乌克兰总统泽连斯基：俄罗斯今日动用弹道导弹，对基辅境内的一座发电厂发起袭击。",
+      "url": "https://flash.jin10.com/detail/20261227005434633800",
+      "ts": 1798304074000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "乌克兰总统泽连斯基：乌克兰国防情报官员已获得明确信息，俄罗斯正在准备发动新的打击。",
+      "url": "https://flash.jin10.com/detail/20261227005414009800",
+      "ts": 1798304054000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伊朗外交部长在接受乌兹别克斯坦通讯社采访时表示，我们关于禁止大规模杀伤性武器和核武器的政策没有改变，仍然奉行此前的政策。",
+      "url": "https://flash.jin10.com/detail/20261227005115091800",
+      "ts": 1798303875000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【航班追踪数据显示，多架美国空军加油机飞往佛罗里达州或准备转场】金十数据12月27日讯，公开航班追踪数据显示，12月25日至26日，多架美国空军加油机飞往佛罗里达州或准备转场。相关调动发生之际，特朗普政府正考虑对古巴采取进一步行动的选项。不过，目前尚无美国官方证实这些飞机调动与古巴局势有关。",
+      "url": "https://flash.jin10.com/detail/20261227004735692800",
+      "ts": 1798303655000,
+      "source": "金十快訊"
+    },
+    {
       "title": "凯投宏观高级气候与大宗商品经济学家哈马德·侯赛因：从整体来看，强势美元以及美联储进一步收紧货币政策的预期仍在给黄金带来压力。展望未来，美联储的鹰派立场限制了金价短期内的上涨空间。",
       "url": "https://flash.jin10.com/detail/20261227002732642800",
       "ts": 1798302452000,
@@ -1558,30 +1582,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151323",
       "ts": 1798295444528,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【尼日利亚发生踩踏事件造成至少20人死亡】金十数据12月26日讯，尼日利亚包奇州州长12月26日表示，当天在包奇州举行的一场礼物分发活动上发生踩踏事件，造成至少20人死亡，多人受伤。",
-      "url": "https://flash.jin10.com/detail/20261226222943950800",
-      "ts": 1798295383000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "沙特民防部门：利雅得地区拦截巡航导弹的碎片坠落，造成两名女性死亡、24人受伤。",
-      "url": "https://flash.jin10.com/detail/20261226222309359800",
-      "ts": 1798294989000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "伊拉克情报局表示，重申其致力于打击针对总理和国家机构的威胁。",
-      "url": "https://flash.jin10.com/detail/20261226221601531800",
-      "ts": 1798294561000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "伊拉克外长：我们希望避免升级和流血。",
-      "url": "https://flash.jin10.com/detail/20261226221004584800",
-      "ts": 1798294204000,
-      "source": "金十快訊"
     },
     {
       "title": "分析：BTC已升至震荡区间上沿，持续突破5.1万美元将释放看涨信号",
@@ -14927,7 +14927,7 @@
       "total7d": 8967386558.01,
       "total30d": 51506205589.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2668731039
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15078,7 +15078,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15090,27 +15090,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798302635262,
-      "source": "公告多來源：Binance 公告／OKX 公告／SEC 監管／The Block／Cointelegraph／Uniswap 治理／Solana 治理",
+      "fetchedAt": 1798304421384,
+      "source": "公告多來源：The Block／Binance 公告／OKX 公告／Cointelegraph／SEC 監管／Solana 治理／Uniswap 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15122,10 +15122,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798302575430
+      "latestTs": 1798304381837
     },
     "cryptoNews": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -15134,11 +15134,11 @@
         "TechFlow 快訊": 15,
         "金十快訊・重要": 1
       },
-      "latestTs": 1798302452000,
+      "latestTs": 1798304074000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15151,7 +15151,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -15162,19 +15162,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798302635262,
+      "fetchedAt": 1798304421384,
       "source": "Solana status",
       "count": 1,
       "stale": false
