@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798318811491,
+  "publishedAt": 1798320624442,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.3479251709626,
-    "ethPct": 10.747925583282692,
-    "totalMcapUsd": 1794526893193.608,
-    "totalMcapChange24hPct": -4.446364315635332
+    "btcPct": 55.3201576371777,
+    "ethPct": 10.735740609653636,
+    "totalMcapUsd": 1786070627487.6086,
+    "totalMcapChange24hPct": -4.643065214831324
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798318784702,
+      "ts": 1798320579036,
       "source": "Binance 公告"
     },
     {
@@ -1464,7 +1464,31 @@
   ],
   "cryptoNews": [
     {
-      "title": "以色列军方：“打击并清除”黎巴嫩真主党参谋长。",
+      "title": "SOL 突破 60 美元，24 小时跌幅 1.45%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151330",
+      "ts": 1798319973623,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【胡塞武装称击落沙特一架“扫描鹰”侦察无人机，累计已击落10架】金十数据12月27日讯，也门胡塞武装：我方武装力量使用适当武器，成功击落一架敌方沙特‘扫描鹰’（Scan Eagle）型侦察无人机。当时，该无人机正在哈杰省（Hajjah）领空执行敌对活动。这是自局势升级以来，我方武装力量击落的第10架同型号无人机。",
+      "url": "https://flash.jin10.com/detail/20261227051448096800",
+      "ts": 1798319688000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【黎真主党武装总参谋长，将真主党造成重大打击】金十数据12月27日讯，以军称打死黎真主党武装总参谋长比拉尔·阿布·伊萨。据AXIOS网站记者称，这是埃森科特领导的新一届以色列政府于本月初上台以来，以色列国防军实施的最重要一次打击行动。如果阿布·伊萨身亡，将真主党造成重大打击。与此同时，真主党支持者正在举行示威，抗议黎巴嫩政府推动解散真主党军事部门。一名以色列国防军高级军官表示，此次袭击及其实施时机，与黎巴嫩国内政治事件无关。“我们一直在关注黎巴嫩局势，但之所以将阿布·伊萨列为打击目标，是因为他对以色列构成迫在眉睫的威胁，而不是为了在黎巴嫩国内支持政府。此次袭击完全是出于以色列自身利益。它将如何影响黎巴嫩局势，还有待观察。”",
+      "url": "https://flash.jin10.com/detail/20261227050852207800",
+      "ts": 1798319332000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【丹麦国防部：将组建新巡逻部队加强格陵兰岛防务】金十数据12月27日讯，丹麦国防部26日说，丹麦与其自治领地格陵兰岛达成协议，将组建一支新的巡逻部队，以加强格陵兰岛的防务和应急保障能力。",
+      "url": "https://flash.jin10.com/detail/20261227045938534800",
+      "ts": 1798318778000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【以军称打死黎真主党武装总参谋长】金十数据12月27日讯，以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
       "url": "https://flash.jin10.com/detail/20261227044843977800",
       "ts": 1798318123000,
       "source": "金十快訊"
@@ -1533,30 +1557,6 @@
       "title": "古巴总统米格尔·迪亚斯-卡内尔周六发布了一段视频，显示他正在视察部队和应急救援人员,称赞他们“为保护我们的人民作出了英勇贡献”。",
       "url": "https://flash.jin10.com/detail/20261227031314130800",
       "ts": 1798312394000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【俄驻荷大使：荷兰因Destinus公司一事正接近成为乌冲突参与方】金十数据12月27日讯，俄罗斯驻荷兰大使弗拉基米尔·塔拉布林在接受卫星通讯社采访时表示，通过纵容防务公司Destinus的鲁莽行为，荷兰正接近成为乌克兰冲突参与方。荷兰防务公司Destinus于11月在社交媒体公开宣称，乌军使用该企业生产的Ruta导弹以及无人机被用于袭击俄罗斯克里米亚大桥。此外，《新鹿特丹报》报道称，Destinus公司的工作人员在2023年于哈尔科夫州测试携带炸药的攻击无人机，协助乌军向俄罗斯沃罗涅日方向发射这些装备。塔拉布林说：“从法律角度分析当前局势可知，海牙方面通过纵容Destinus公司的鲁莽行为，实际上已极其接近于成为冲突的参与方。”据他介绍，俄方注意到荷兰检察院已关注该案的相关情况。塔拉布林补充道：“我们拭目以待这项工作会带来何种结果。”荷兰检察院此前表示，已开始调查Destinus公司在乌克兰的活动。",
-      "url": "https://flash.jin10.com/detail/20261227030316487800",
-      "ts": 1798311796000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【以军称在加沙地带打击一名哈马斯高级指挥官】金十数据12月27日讯，据巴勒斯坦方面消息，以军于26日晚对加沙城里马勒社区发动袭击，造成巴勒斯坦伊斯兰抵抗运动（哈马斯）高级指挥官沙基卜·阿维维死亡。消息称，阿维维原籍约旦河西岸希伯伦，曾被以色列监禁，后被以方驱逐至加沙。",
-      "url": "https://flash.jin10.com/detail/20261227030016030800",
-      "ts": 1798311616000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【俄称一客车遭袭致3死2伤】金十数据12月27日讯，俄罗斯任命的扎波罗热地区行政长官巴利茨基12月26日晚间通报称，“新俄罗斯”公路上一辆客车遭乌军无人机袭击，3人死亡、2人受伤。袭击发生时车内共有37名乘客。乌方对此暂无回应。“新俄罗斯”公路是连接俄本土与克里米亚地区的主要陆路通道。",
-      "url": "https://flash.jin10.com/detail/20261227024554978800",
-      "ts": 1798310754000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【古巴驻法国大使：在美国发动袭击的情况下古巴将拿起武器自卫，双方都将面临重大损失】金十数据12月27日讯，古巴驻法国大使尤里尔基斯·马丁内斯表示，在美国对古巴发动袭击的情况下古巴将通过军事途径自卫至最后，在这种情况下双方都将面临重大损失。马丁内斯在接受BFMTV电视台采访时表示：“我可以确认，我们将通过军事途径自卫。我们拥有自卫的武器，我们将自卫到最后一刻，双方都会有大量人员伤亡。”她表示，古巴对美国不构成任何威胁，在受到直接攻击的情况下古巴有权进行合法的自卫。她指出，美国入侵古巴将违反国际法且没有任何法律依据。马丁内斯同时强调，谈判才是优先选项。她表示，古巴和美国保持着直接的沟通渠道，但迄今为止会谈尚未取得任何成果。",
-      "url": "https://flash.jin10.com/detail/20261227024526362800",
-      "ts": 1798310726000,
       "source": "金十快訊"
     },
     {
@@ -1638,10 +1638,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "比特币社区围绕限制独立secp256k1交易爆发争论，Adam Back否认设定双重标准",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151315",
-      "ts": 1798288652415,
-      "source": "TechFlow 快訊"
+      "title": "Donut 升级：你的交易 Agent，陪你关注每个市场",
+      "url": "https://www.techflowpost.com/zh-CN/article/36417",
+      "ts": 1798204464650,
+      "source": "TechFlow"
     }
   ],
   "econ": [
@@ -14927,7 +14927,7 @@
       "total7d": 8967386558.01,
       "total30d": 51506205589.590004
     },
-    "tvlUsd": 2675067305
+    "tvlUsd": 2675063074
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15078,7 +15078,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15090,27 +15090,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798318811491,
-      "source": "公告多來源：The Block／Cointelegraph／Uniswap 治理／OKX 公告／Binance 公告／Solana 治理／SEC 監管",
+      "fetchedAt": 1798320624442,
+      "source": "公告多來源：Binance 公告／Uniswap 治理／Solana 治理／OKX 公告／SEC 監管／The Block／Cointelegraph",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15122,22 +15122,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798318784702
+      "latestTs": 1798320579036
     },
     "cryptoNews": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 15,
-        "TechFlow 快訊": 15
+        "TechFlow 快訊": 15,
+        "金十快訊": 14,
+        "TechFlow": 1
       },
-      "latestTs": 1798318123000,
-      "jin10Count": 15
+      "latestTs": 1798319973623,
+      "jin10Count": 14
     },
     "econ": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15150,7 +15151,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -15161,19 +15162,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798318811491,
+      "fetchedAt": 1798320624442,
       "source": "Solana status",
       "count": 1,
       "stale": false
