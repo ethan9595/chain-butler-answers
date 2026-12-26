@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798286410821,
+  "publishedAt": 1798288229486,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.316835068166434,
-    "ethPct": 10.7361613065445,
-    "totalMcapUsd": 1788511612187.0347,
-    "totalMcapChange24hPct": -4.654966898131719
+    "btcPct": 55.30931626987592,
+    "ethPct": 10.736814539664795,
+    "totalMcapUsd": 1788859238045.2615,
+    "totalMcapChange24hPct": -6.090898272790184
   },
   "gov": [
     {
@@ -1092,62 +1092,68 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798286379073,
+      "ts": 1798288177958,
       "source": "Binance 公告"
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798286400000,
+      "source": "Cointelegraph"
     },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -1231,12 +1237,6 @@
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
       "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": 1798115056000,
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": 1798109782000,
       "source": "Cointelegraph"
     },
     {
@@ -1464,6 +1464,78 @@
   ],
   "cryptoNews": [
     {
+      "title": "Antarctic Wallet内部系统遭黑客入侵，关闭服务器并承诺全额储备赔偿",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151313",
+      "ts": 1798288005474,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【美国-伊朗对抗向伊拉克延伸，“真主旅”威胁总理关联企业】金十数据12月26日讯，据外媒报道，伊拉克实力强大的“真主旅”周六发表声明，警告居住在巴格达美国大使馆附近的居民撤离，并威胁要对得到美国支持的伊拉克总理阿里·扎伊迪（Alial-Zaidi）的商业合作伙伴采取行动。“真主旅”据称受到伊朗支持。扎伊迪一直在寻求将实力强大的武装派别及其武器纳入中央政府管辖。“真主旅”指控扎伊迪逮捕该组织成员，并威胁在属于扎伊迪的银行开户的储户在三天内取出存款。该组织还要求与扎伊迪有关联的企业员工在同一期限内辞职。警告发布的前一天，“真主旅”曾表示，该组织于周四袭击了科威特境内的一处美军基地，以回应美国近期“对伊拉克实施的侵略行为”。本月早些时候，扎伊迪设定最后期限，下令“真主旅”武装人员撤出其在朱尔夫萨赫尔（Jurfal-Sakhar）的据点，并解除武装、解散组织。最后期限过后，“真主旅”表现出不服从的态度。自2月底美国和以色列对伊朗发动战争以来，伊拉克亲伊朗民兵组织已声称在支持德黑兰的行动中袭击了该地区多个美国军事基地。海湾国家因此呼吁伊拉克政府采取措施，阻止袭击者利用伊拉克领土发动攻击。",
+      "url": "https://flash.jin10.com/detail/20261226202551152800",
+      "ts": 1798287951000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "国家数据局：将加快出台数据规则，支持依法获取的数据用于 AI 训练和推理",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151312",
+      "ts": 1798287831420,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "伊拉克国防部：致力于落实武装部队总司令的指示，并与安全机构协调，保护重要设施和利益。",
+      "url": "https://flash.jin10.com/detail/20261226202123243800",
+      "ts": 1798287683000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伊拉克国防部：将坚决应对任何威胁伊拉克安全及公民安全的行为。",
+      "url": "https://flash.jin10.com/detail/20261226202119785800",
+      "ts": 1798287679000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伊拉克内政部：绝不容忍任何企图破坏安全、稳定、国家权威或法治的行为。",
+      "url": "https://flash.jin10.com/detail/20261226201405196800",
+      "ts": 1798287245000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【我国成功发射遥感五十六号04-09星】金十数据12月26日讯，12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。遥感五十六号04-09星主要用于科学试验、国土资源普查、农产品估产和防灾减灾等领域。这次任务是长征系列运载火箭的第690次飞行。",
+      "url": "https://flash.jin10.com/detail/20261226201252185800",
+      "ts": 1798287172000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【优必选工业人形机器人累计下线突破5000台】金十数据12月26日讯，12月26日，优必选工业人形机器人累计下线突破5000台。仪式现场，数十台Walker S3同时自主出箱，第5000台工业人形机器人Walker S3跑步登场。优必选累计量产的5000台工业人形机器人，覆盖Walker S系列、Cruzr S2、Cruzr Y1等多款产品，面向不同工业任务形成丰富产品矩阵，为行业提供多场景落地实践样本。优必选创始人、董事长兼CEO周剑表示：“工业是优必选人形机器人应用的基本盘，也是检验具身智能技术成色最硬核的主战场。”",
+      "url": "https://flash.jin10.com/detail/20261226200924756800",
+      "ts": 1798286964000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "欧盟 MiCA 加密登记册被指存在链接失效及记录重复问题",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151311",
+      "ts": 1798286840293,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【美媒：2027年不确定性高企 美国人正在做“武装准备”】金十数据12月26日讯，据AXIOS，在2026年中期选举之后，受政治和技术焦虑情绪的影响，美国人正纷纷囤积枪支和武器。这折射出美国人在迈向2027年之际所担忧的问题，既包括华盛顿的政治变局，也包括由人工智能驱动、“已超出人类掌控”的技术加速发展。根据美国国家射击运动基金会（NSSF）的数据，11月份经调整后的枪支背景调查次数达到182万次，同比增长29%，创下自2021年3月以来的月度新高。NSSF的数据反映的是背景调查次数，而非实际销售量；不过，业内常将这一指标作为衡量枪支销量的“代理指标”。事实上，“末日准备者”的心态正逐渐成为主流。出于对AI引发的网络攻击以及电网脆弱性的恐慌，美国人正纷纷准备应急包，囤积饮用水和储备食物。自10月以来，科罗拉多州民众在应急物资零售网站“生存之蛙”（Survival Frog）购买“末日生存”物资的金额同比增长了39%；而在美国其他地区，这一增幅则高达112%。",
+      "url": "https://flash.jin10.com/detail/20261226200718785800",
+      "ts": 1798286838000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伊拉克内政部长下令在巴格达各地部署安全部队，并加强各项安保措施。",
+      "url": "https://flash.jin10.com/detail/20261226200637762800",
+      "ts": 1798286797000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "VIP年终85折·赠AI终端机",
+      "url": "https://flash.jin10.com/detail/20261226200126604800",
+      "ts": 1798286486000,
+      "source": "金十快訊・重要"
+    },
+    {
       "title": "据沙特媒体哈达斯：伊拉克“真主旅”的10名成员及领导人在巴格达被捕。",
       "url": "https://flash.jin10.com/detail/20261226195345322800",
       "ts": 1798286025000,
@@ -1500,70 +1572,16 @@
       "source": "金十快訊・重要"
     },
     {
-      "title": "沙特领导的联军称，防空部队拦截了一枚也门胡塞武装向利雅得地区发射的巡航导弹。",
-      "url": "https://flash.jin10.com/detail/20261226192815258800",
-      "ts": 1798284495000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【巴基斯坦下令关闭半岛电视台 后者曾报道外资矿区袭击事件】金十数据12月26日讯，巴基斯坦已关闭卡塔尔媒体机构“半岛电视台”（Al Jazeera）在该国的业务，原因在于其对12月4日针对巴里克黄金公司旗下大型“雷科迪克”（Reko Diq）铜金矿项目的袭击事件进行了相关报道。根据巴基斯坦政府12月24日发布的一份文件，巴政府称半岛电视台未能达到监管要求，因此决定撤销其在巴基斯坦的运营许可。12月4日，针对巴里克黄金公司矿区项目的袭击，对巴基斯坦军方主导的招商引资努力造成了重大打击。巴方此前一直致力于吸引国际投资，以开发俾路支省的矿产资源。",
-      "url": "https://flash.jin10.com/detail/20261226192810757800",
-      "ts": 1798284490000,
-      "source": "金十快訊"
-    },
-    {
       "title": "unlost money称首笔104万枚KAS已全额返还，约15.86亿枚KAS通过初步核验",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151310",
       "ts": 1798284386940,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【日本多地大雪致大量航班取消和列车停运】金十数据12月26日讯，据日本媒体26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消，400多趟列车停运，位于日本北海道的新千岁机场暂时停止航班进港。据日本广播协会报道，截至当地时间26日18时，日本鸟取县大山地区的24小时降雪量达到77厘米，北海道罗臼町和大树町均为52厘米，广岛县庄原市高野地区为51厘米。报道说，受降雪影响，截至当地时间26日15时，日本国内已有117个航班取消，部分高速路段封闭。",
-      "url": "https://flash.jin10.com/detail/20261226192409970800",
-      "ts": 1798284249000,
-      "source": "金十快訊"
-    },
-    {
       "title": "比特币供应量公钥暴露比例降至约 27.1%，创历史新低",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151309",
       "ts": 1798283760589,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "伊朗Press TV：沙特空袭在也门各地造成2名平民死亡、14人受伤。",
-      "url": "https://flash.jin10.com/detail/20261226190239660800",
-      "ts": 1798282959000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "以色列国防军：2名武装分子在加沙北部越过“黄线”，并以构成直接威胁的方式靠近以军部队，已被击毙。",
-      "url": "https://flash.jin10.com/detail/20261226190206897800",
-      "ts": 1798282926000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "<b>伊朗军方称，周六有四艘油轮在霍尔木兹海峡附近触雷后起火。</b>",
-      "url": "https://flash.jin10.com/detail/20261226185750994800",
-      "ts": 1798282670000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "市场消息：乌克兰基辅再次响起空袭警报。",
-      "url": "https://flash.jin10.com/detail/20261226185455729800",
-      "ts": 1798282495000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【阿根廷超万人因河水水位暴涨被迫撤离】金十数据12月26日讯，受超级厄尔尼诺事件影响，阿根廷东北部地区多条河流近期水位暴涨。25日，巴拉那河在阿根廷境内部分河段水位打破历史纪录。阿根廷东北部多省超万人被迫撤离家园。",
-      "url": "https://flash.jin10.com/detail/20261226185410759800",
-      "ts": 1798282450000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "伊朗PressTV：伊朗革命卫队表示，两艘在霍尔木兹海峡以西海域航行的油轮触碰水雷，随后发生爆炸并起火。这两艘油轮在美军战斗机的掩护下，企图通过霍尔木兹海峡秘密运送走私石油；尽管有此空中掩护，它们的行动最终还是以失败告终。",
-      "url": "https://flash.jin10.com/detail/20261226184246253800",
-      "ts": 1798281766000,
-      "source": "金十快訊"
     },
     {
       "title": "Coinbase安全事件资金追踪：暂已流向38个关联钱包，攻击者尚未发起新的链上交易",
@@ -1623,24 +1641,6 @@
       "title": "Injective量子抗性测试网提案IIP-729获99.35%质押者支持，预计明日通过",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151299",
       "ts": 1798274564722,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "0G调整代币释放计划：团队及私募解锁推迟一年，生态月度释放量下调",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151298",
-      "ts": 1798274064276,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "UniSat提醒RGB用户：仅备份助记词无法恢复资产，还需保存RGB数据",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151297",
-      "ts": 1798273568737,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "“白毛股神”Serenity关注日本西铁城：业务覆盖AI数据中心与机器人",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151296",
-      "ts": 1798273426122,
       "source": "TechFlow 快訊"
     }
   ],
@@ -11404,6 +11404,17 @@
       "source": "FXStreet 日曆"
     },
     {
+      "title": "日本 Annualized Housing Starts",
+      "country": "日本",
+      "ts": 1798174800000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "—",
+      "previous": "0.715",
+      "actual": "0.749",
+      "source": "FXStreet 日曆"
+    },
+    {
       "title": "日本 Construction Orders 年率",
       "country": "日本",
       "ts": 1798174800000,
@@ -11415,28 +11426,6 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "加拿大聖誕節假日",
-      "country": "加拿大",
-      "ts": 1798174800000,
-      "impact": "低",
-      "star": 1,
-      "forecast": "—",
-      "previous": "—",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "日本 Annualized Housing Starts",
-      "country": "日本",
-      "ts": 1798174800000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "—",
-      "previous": "0.715",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
       "title": "日本 Housing Starts 年率",
       "country": "日本",
       "ts": 1798174800000,
@@ -11444,6 +11433,17 @@
       "star": 2,
       "forecast": "—",
       "previous": "-10%",
+      "actual": "4.9%",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大聖誕節假日",
+      "country": "加拿大",
+      "ts": 1798174800000,
+      "impact": "低",
+      "star": 1,
+      "forecast": "—",
+      "previous": "—",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
@@ -14927,7 +14927,7 @@
       "total7d": 8967386558.01,
       "total30d": 51506205589.590004
     },
-    "tvlUsd": 2659960822
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15078,7 +15078,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15090,27 +15090,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798286410821,
-      "source": "公告多來源：Binance 公告／Cointelegraph／The Block／SEC 監管／Uniswap 治理／OKX 公告／Solana 治理",
+      "fetchedAt": 1798288229486,
+      "source": "公告多來源：Binance 公告／Cointelegraph／Uniswap 治理／SEC 監管／The Block／OKX 公告／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15122,23 +15122,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798286379073
+      "latestTs": 1798288177958
     },
     "cryptoNews": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "金十快訊・重要": 1,
-        "TechFlow 快訊": 15
+        "TechFlow 快訊": 15,
+        "金十快訊・重要": 4,
+        "金十快訊": 11
       },
-      "latestTs": 1798286025000,
+      "latestTs": 1798288005474,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15151,7 +15151,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -15162,19 +15162,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798286410821,
+      "fetchedAt": 1798288229486,
       "source": "Solana status",
       "count": 1,
       "stale": false
