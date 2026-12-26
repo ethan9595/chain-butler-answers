@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798246832303,
+  "publishedAt": 1798248639501,
   "etf": [
     {
       "asset": "BTC",
@@ -121,24 +121,12 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.55882642937926,
-    "ethPct": 10.558377659680977,
-    "totalMcapUsd": 1845565045547.0024,
-    "totalMcapChange24hPct": -1.5914741843896303
+    "btcPct": 54.55232784033084,
+    "ethPct": 10.551326166805799,
+    "totalMcapUsd": 1841811305846.2295,
+    "totalMcapChange24hPct": -1.7908397816019093
   },
   "gov": [
-    {
-      "title": "[6.46] [Social] 2026 Endowment Investment Policy Update",
-      "state": "closed",
-      "startTs": 1782262800000,
-      "endTs": 1782694800000,
-      "chain": "Ethereum",
-      "protocol": "ENS",
-      "result": "已結束・最高票「For」",
-      "level": "一般",
-      "source": "Snapshot",
-      "url": "https://snapshot.box/#/s:ens.eth/proposal/0x0b5fde95f53bbcda7935cdc0d29c852f3447cc324a618b031bd6f4ec3a0aeee0"
-    },
     {
       "title": "Term 7 Meta-Governance Working Group Election",
       "state": "closed",
@@ -1086,67 +1074,79 @@
       "level": "重要",
       "source": "老孫山寨監控紀錄",
       "url": "https://vote.jup.ag"
+    },
+    {
+      "chain": "Ethereum",
+      "protocol": "Aave (AAVE)",
+      "title": "rsETH 壞帳清理提案",
+      "state": "active",
+      "startTs": 1797897600000,
+      "endTs": 1798329600000,
+      "result": "投票中・約 12/27 凌晨截止",
+      "level": "重要",
+      "source": "老孫山寨監控紀錄",
+      "url": "https://governance.aave.com"
     }
   ],
   "news": [
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798246777010,
+      "ts": 1798248584241,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,54 @@
   ],
   "cryptoNews": [
     {
+      "title": "【胡塞武装指责沙特主导多国联军空袭货船】金十数据12月26日讯，据也门军方消息人士25日透露，当天在也门胡塞武装控制下的荷台达省拉斯伊萨港，一艘卸载燃料的船只遭到空袭。也门胡塞武装控制的马西拉电视台援引初步统计数据报道称，此次袭击造成2人死亡、10人受伤。目前，沙特主导的多国联军尚未就该事件作出回应。胡塞武装随后威胁要袭击沙特境内的红海港口，并敦促航运公司撤回船只，要求相关工作人员撤离。",
+      "url": "https://flash.jin10.com/detail/20261226092318894800",
+      "ts": 1798248198000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "分析：以太坊趋势模型出现看涨信号，但市场反转仍待关键价位确认",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151262",
+      "ts": 1798248176848,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【印尼中苏拉威西省西北海域发生5.9级地震】金十数据12月26日讯，据印尼气象、气候和地球物理局发布的报告，雅加达时间12月26日04时52分，印尼中苏拉威西省托利托利县西北104公里海域发生5.9级地震，震源深度10公里。预计不会有海啸风险。",
+      "url": "https://flash.jin10.com/detail/20261226092232031800",
+      "ts": 1798248152000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【北京：支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效】金十数据12月26日讯，中共北京市委金融委员会近日印发《北京市“十五五”时期金融业发展规划》，其中提出，支持科创板“1+6”、创业板改革、再融资改革等政策在京落地见效。优化企业上市服务工作机制，深入实施“钻石工程”“育英计划”“千帆百舸”等企业挂牌上市专项培育行动。搭建资源对接平台，支持上市公司通过再融资、并购重组向新质生产力方向转型升级，引导鼓励链主企业与股权投资机构设立并购基金,推动并购基金对政府投资基金被投企业接续支持，用好并购重组与发展服务平台。推动上市公司优化分红回购、股权激励和员工持股等制度安排。",
+      "url": "https://flash.jin10.com/detail/20261226092008844800",
+      "ts": 1798248008000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【北京：鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术】金十数据12月26日讯，中共北京市委金融委员会近日印发《北京市“十五五”时期金融业发展规划》，其中提出，要系统推进金融机构数智化转型，鼓励在金融领域稳妥安全应用人工智能、区块链等数字技术，探索量子技术在金融领域的适用场景，支持全栈式信创解决方案在金融领域开放应用场景。稳步推进数字人民币应用。开展数字金融创新和项目孵化，助力数字经济核心产业发展和产业数字化转型。深化金融科技创新监管工具运用，推进资本市场金融科技创新试点和“数据要素×资本市场”专项试点。做优做强国家级金融科技示范区。",
+      "url": "https://flash.jin10.com/detail/20261226091928285800",
+      "ts": 1798247968000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "日本区块链协会提出9项加密税改建议，呼吁引入20%分离课税",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151261",
+      "ts": 1798247454663,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "金十数据整理：昨日今晨重要新闻汇总（2026-12-26）",
+      "url": "https://flash.jin10.com/detail/20261226090517021800",
+      "ts": 1798247117000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "Bitdeer澄清世纪华通持股：上市前通过二级市场取得，持股比例已进一步下降",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151260",
+      "ts": 1798247089049,
+      "source": "TechFlow 快訊"
+    },
+    {
       "title": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月26日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 芬兰称一俄罗斯军机涉嫌侵犯芬领空。</span><br/><span class=\"section-news\">2. 俄称挫败乌情报部门在莫斯科对俄高级军官的恐袭图谋。</span><br/><span class=\"section-news\">3. 俄罗斯国防部：乌克兰在过去24小时内违反停火协议3210次。尽管已达成停火，乌克兰军队仍继续发动袭击。</span><br/><span class=\"section-news\">4. 据开源情报Falcon Intel：随着俄乌第一阶段临时停火已结束，一架俄军苏-34战机正从萨拉托夫州的恩格斯-2空军基地起飞。</span><br/><span class=\"section-news\">5. 据英国金融时报：基辅据悉遭受弹道导弹袭击，当地市长表示，乌克兰首都发生爆炸，他敦促居民寻求避难。</span><br/><b>和平谈判：</b><br/><span class=\"section-news\">1. 俄罗斯国防部：俄罗斯军队严格遵守停火协议。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 塞尔维亚总统候选人表示爆炸事件不应急于归咎俄罗斯。</span><br/><span class=\"section-news\">2. 俄罗斯称，克里米亚大桥今晨已按临时交通方案恢复汽车通行。</span><br/><span class=\"section-news\">3. 俄罗斯总统普京下令2027年征召28.6万名义务兵，同比增长10%。</span><br/><span class=\"section-news\">4. 美国总统特朗普：美国将帮助向乌克兰提供“爱国者”导弹系统；基辅需要这些系统。</span><br/><span class=\"section-news\">5. 芬兰外交部长：召见俄罗斯大使，并重申芬兰要求俄罗斯当局就12月23日发生的严重且异常的领空侵犯事件作出解释。</span>",
       "url": "https://flash.jin10.com/detail/20261226085610323800",
       "ts": 1798246570000,
@@ -1542,18 +1590,6 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【金十数据整理：中东局势跟踪（12月26日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 也门拉斯伊萨港一艘燃料运输船遭袭。</span><br/><span class=\"section-news\">2. 据报也门塔伊兹周边战事持续升级，胡塞武装部署狙击手袭击平民，激战致数十人死亡。</span><br/><span class=\"section-news\">3. 伊朗革命卫队警告：若对伊空袭重启，美国数千亿美元AI投资将化为灰烬。</span><br/><span class=\"section-news\">4. 据伊朗塔斯尼姆通讯社：据也门阿姆兰省当地消息人士报告称，沙特袭击了位于该省首府和哈梅尔县的三座私营发电站。</span><br/><span class=\"section-news\">5. 也门胡塞武装：沙特空军进行了135次空袭和导弹攻击，目标是首都萨那等地的民用设施。自从对我国的升级行动开始以来，沙特-美国联军的空袭和导弹攻击总计已达到9297次。</span><br/><b>海峡情况：</b><br/><span class=\"section-news\">1. 伊朗外长：霍尔木兹海峡的重新开放取决于美国。</span><br/><span class=\"section-news\">2. 伊朗革命卫队声称，两艘违规油轮在关闭导航系统的情况下于霍尔木兹海峡东部航行时，撞上海上水雷并起火。</span><br/><span class=\"section-news\">3. 英国海事贸易组织：收到沙特朱拜勒以北发生一起事件的报告。一艘油轮遭不明抛射物击中并起火，火势已被扑灭。全体船员安全，未报告环境影响。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 伊朗宣布将澳大利亚海军列为“恐怖组织”。</span><br/><span class=\"section-news\">2. 伊朗国家电视台公开多地无人机生产画面。</span><br/><span class=\"section-news\">3. 报道：以色列将4月15日定为哈马斯解除武装最后期限。</span><br/><span class=\"section-news\">4. 美国总统特朗普：伊朗战争没花多少钱。跟我们从委内瑞拉赚的钱比起来，根本不值一提。我们掌控伊朗的一切。如果伊朗人不老实，他们撑不了多久。</span><br/><span class=\"section-news\">5. 伊朗外长：我们无意干涉地区国家的内政。</span><br/><span class=\"section-news\">6. 伊朗外长：伊朗与乌兹别克斯坦将扩大联合过境运输路线。</span><br/><span class=\"section-news\">7. 据悉美国借助巴基斯坦与塔利班建立秘密沟通渠道。</span><br/><span class=\"section-news\">8. 伊朗外交部：伊朗外长阿拉格齐结束对乌兹别克斯坦为期两天的正式访问，离开塔什干返回德黑兰。</span><br/><span class=\"section-news\">9. 以色列国防部长利伯曼要求调查内塔尼亚胡卸任前下令袭击伊朗一事。</span><br/><span class=\"section-news\">10. 据以色列第12频道：一名32岁以色列男子因涉嫌威胁刺杀总理埃森科特，即将被正式起诉。</span><br/><span class=\"section-news\">11. 伊朗革命卫队发言人：伊朗经济对原油出口的依赖程度不足10%。通过加强其他产业和发展国内生产，旨在结束对原油出口的依赖。</span><br/><span class=\"section-news\">12. 伊朗议长卡利巴夫：美国已意识到无法单靠军事手段实现其目标。伊朗石油出口短期或受美国封锁影响，但预计不久后恢复正常。</span><br/><span class=\"section-news\">13. 以色列总理埃森科特称，将在接下来的几周深入研究所有战线，已与美国达成协议，将成立一个专注于战争目标和长期规划的战略论坛。</span>",
-      "url": "https://flash.jin10.com/detail/20261226083250522800",
-      "ts": 1798245170000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【航行警告 东海海域有火箭残骸掉落】金十数据12月26日讯，据中国海事局网站消息，舟山海事局发布航行警告，12月26日19时40分至20时17分，东海部分海域有火箭残骸掉落，禁止驶入。",
-      "url": "https://flash.jin10.com/detail/20261226082657928800",
-      "ts": 1798244817000,
-      "source": "金十快訊"
-    },
-    {
       "title": "OpenAI核心产品与平台负责人：第二次额度重置将于明日完成",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151255",
       "ts": 1798244796834,
@@ -1566,18 +1602,6 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "金十图示：2026年12月26日（周六）白银ETF持仓报告",
-      "url": "https://flash.jin10.com/detail/20261226082541411800",
-      "ts": 1798244741000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "全球最大的黄金ETF SPDR Gold Trust持仓量为1036.926吨，较前一个交易日维持不变。",
-      "url": "https://flash.jin10.com/detail/20261226082520668800",
-      "ts": 1798244720000,
-      "source": "金十快訊"
-    },
-    {
       "title": "某巨鲸23天前斥资1817万DAI买入11,992枚ETH，今日卖出获利70万美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151253",
       "ts": 1798244671809,
@@ -1588,12 +1612,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151252",
       "ts": 1798244324238,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "据英国金融时报：基辅据悉遭受弹道导弹袭击，当地市长表示，乌克兰首都发生爆炸，他敦促居民寻求避难。",
-      "url": "https://flash.jin10.com/detail/20261226081745032800",
-      "ts": 1798244265000,
-      "source": "金十快訊"
     },
     {
       "title": "BlockPinned：涉及2.89亿美元ETH的Lido验证者在安全事件披露前两天已停止运行",
@@ -1623,24 +1641,6 @@
       "title": "Arcane将于明年1月关闭Aleo DEX，现有流动性提供者须在此前提取资金",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151247",
       "ts": 1798243447394,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "马斯克：SpaceX AI训练效率仍有较大提升空间",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151246",
-      "ts": 1798243311028,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "ETH 突破 1,600 美元，24 小时涨幅 3.44%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151245",
-      "ts": 1798236201419,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Dan Ives：科技股牛市仍在延续",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151244",
-      "ts": 1798235960597,
       "source": "TechFlow 快訊"
     }
   ],
@@ -14352,21 +14352,21 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 1563007.98,
-      "total7d": 10089456.940000001,
-      "total30d": 50341986.099999994
+      "total24h": 1563009.8900000001,
+      "total7d": 10089458.850000001,
+      "total30d": 50341988.01
     },
     "revenue": {
-      "total24h": 125825,
-      "total7d": 958870,
-      "total30d": 6089360
+      "total24h": 125953,
+      "total7d": 958998,
+      "total30d": 6089488
     },
     "volume": {
-      "total24h": 1211493154,
-      "total7d": 8947497620.01,
-      "total30d": 51486316651.590004
+      "total24h": 1231382092,
+      "total7d": 8967386558.01,
+      "total30d": 51506205589.590004
     },
-    "tvlUsd": 2676564817
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -14517,7 +14517,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -14529,27 +14529,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-24"
     },
     "dominance": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798246832303,
-      "source": "公告多來源：Binance 公告／Cointelegraph／The Block／OKX 公告／Uniswap 治理／Solana 治理／SEC 監管",
+      "fetchedAt": 1798248639501,
+      "source": "公告多來源：Uniswap 治理／The Block／Binance 公告／Cointelegraph／Solana 治理／SEC 監管／OKX 公告",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -14561,10 +14561,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798246777010
+      "latestTs": 1798248584241
     },
     "cryptoNews": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -14573,11 +14573,11 @@
         "TechFlow 快訊": 15,
         "金十快訊・重要": 3
       },
-      "latestTs": 1798246570000,
+      "latestTs": 1798248198000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "經濟日曆多源合併",
       "count": 9,
       "stale": false,
@@ -14590,7 +14590,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -14601,19 +14601,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798246832303,
+      "fetchedAt": 1798248639501,
       "source": "Solana status",
       "count": 1,
       "stale": false
