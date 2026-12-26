@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798304421384,
+  "publishedAt": 1798306227402,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.32920008267881,
-    "ethPct": 10.747761339651378,
-    "totalMcapUsd": 1790346705055.4402,
-    "totalMcapChange24hPct": -4.564603158320532
+    "btcPct": 55.351425453639955,
+    "ethPct": 10.749700778971496,
+    "totalMcapUsd": 1793217780105.3774,
+    "totalMcapChange24hPct": -4.60937534973316
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798304381837,
+      "ts": 1798306185703,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,30 @@
   ],
   "cryptoNews": [
     {
+      "title": "以色列军方：我们在加沙地带针对一名哈马斯高级官员实施了打击。",
+      "url": "https://flash.jin10.com/detail/20261227012745101800",
+      "ts": 1798306065000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【特朗普权衡对古巴动武之际，美军加油机降落佛罗里达州】金十数据12月27日讯，据《迈阿密先驱报》（Miami Herald）援引开源航班追踪数据报道，周五和周六，十多架美国空军空中加油机飞往佛罗里达州。根据开源航班追踪数据，至少8架KC-135“同温层加油机”（Stratotanker）降落在位于坦帕的麦克迪尔空军基地（MacDill Air Force Base）。另有8架较新型的KC-46A“飞马”加油机（Pegasus）抵达杰克逊维尔的塞西尔机场（Cecil Airport）。此外，一架E-3“望楼”预警机（Sentry）也飞越了佛罗里达州南部。五角大楼尚未公开说明这些航班的具体任务。负责该地区军事行动的美国南方司令部宣布，美军将在加勒比地区开展军事演习，其中包括靠近美国关塔那摩湾海军基地的区域。该司令部没有披露参与演习的部队番号、规模或结束日期。据福克斯新闻周五报道，特朗普正在考虑对古巴采取新的军事和经济措施。《华尔街日报》报道称，美国官员拟定的初步方案包括杀死或抓捕古巴高级官员、摧毁该国部分武器装备，以及进一步加大制裁力度，切断古巴领导人的收入来源。",
+      "url": "https://flash.jin10.com/detail/20261227012335033800",
+      "ts": 1798305815000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【俄国防部：俄军打击切尔卡瑟智能弹药厂】金十数据12月27日讯，据俄罗斯卫星通讯社报道，俄罗斯国防部表示，俄罗斯武装力量打击了乌克兰切尔卡瑟的智能弹药军工企业。俄罗斯武装力量周六白天用无人机打击了乌克兰的军事工业设施、能源基础设施以及为乌克兰武装部队所用的海军舰艇。俄罗斯武装力量还打击了一艘在敖德萨东北部黑海地区的向乌克兰运送军需品的干货船以及沃伦州卢茨克的为乌克兰军工联合体设施供电的一座330千伏变电站。",
+      "url": "https://flash.jin10.com/detail/20261227010940774800",
+      "ts": 1798304980000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伊朗陆军指挥官：武装力量坚定捍卫国家的领土完整、独立和国家主权。",
+      "url": "https://flash.jin10.com/detail/20261227010250153800",
+      "ts": 1798304570000,
+      "source": "金十快訊"
+    },
+    {
       "title": "乌克兰总统泽连斯基：俄罗斯今日动用弹道导弹，对基辅境内的一座发电厂发起袭击。",
       "url": "https://flash.jin10.com/detail/20261227005434633800",
       "ts": 1798304074000,
@@ -1546,30 +1570,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151325",
       "ts": 1798297484833,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡】金十数据12月26日讯，记者26日从安徽省铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。安徽省铜陵市义安区应急管理局26日发布通报称，12月25日13时40分许，安徽省铜陵市义安经济开发区旋力特殊钢有限公司炼钢厂转炉发生喷爆，造成4人死亡。记者从铜陵市消防救援局等部门了解到，涉事企业是铜陵市一家大型工贸钢铁联合企业，12月25日上午8时起各分厂陆续停产、进行年度检修。检修过程中，在倾动炼钢转炉炉体进行倒渣作业时发生喷爆，最终造成4人死亡。事件发生后，安徽省派出专家工作组赶赴现场处置，并要求所有工贸企业深刻吸取事故教训，开展专题警示教育，严格安全生产全流程管控。",
-      "url": "https://flash.jin10.com/detail/20261226230108631800",
-      "ts": 1798297268000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【木头姐最新发声：AI革命才刚刚开始，芯片短缺还将持续相当长一段时间】金十数据12月26日讯，日前，华尔街“女股神”、方舟投资（ARK）创始人凯茜·伍德（木头姐）表示，AI革命才刚刚开始，芯片短缺还将持续相当长一段时间。伍德认为，当前AI热潮与20世纪90年代末电信泡沫的关键区别在于：如今是算力短缺，当年则是基础设施过剩。她在X平台上发文称：“电信泡沫以产能过剩告终。今天的AI周期面临不同制约：芯片短缺可能持续存在。”展望未来，伍德预计市场将在2027年开始分化，优胜者与落败者逐渐显现。她认为，这将帮助主动型基金经理（选择投资标的而非简单跟踪指数）在未来几年继续获得青睐。",
-      "url": "https://flash.jin10.com/detail/20261226224925905800",
-      "ts": 1798296565000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【机构：到2044年 英国经济有望超越陷入困境的德国】金十数据12月26日讯，据英国每日电讯报报道，英国经济正走在超越德国的轨道上；与此同时，作为老牌工业强国的德国，正深陷人口老龄化和工厂倒闭潮的困境之中。根据经济与商业研究中心（CEBR）的预测，到2044年，英国将成为欧洲最大的经济体。这将是英国一个多世纪以来首次位居欧洲经济榜首。CEBR的预测显示，2026年德国经济预计将增长1%，而英国经济预计将增长1.4%。然而，CEBR分析师丹·史密斯指出，英国之所以有望实现这一超越，更多是反映了德国所面临的困境，而非英国自身具备了什么特别的优势。他表示：“英国和德国在应对中东能源冲击所带来的影响时，都表现出了一定的韧性；预计两国2026年的实际GDP增速均将较2025年有所加快。”“但这种增长的动力来源各不相同。在德国，增长主要得益于通过举债筹措资金，大幅增加了在国防和基础设施方面的公共支出；而在英国，增长则主要由私营部门的服务业活动所支撑，尤其是对人工智能领域的投资。”CEBR还指出，印度将超越英国和德国，这个南亚国家有望在五年内成为全球第三大经济体。",
-      "url": "https://flash.jin10.com/detail/20261226224559805800",
-      "ts": 1798296359000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "沙特领导的联军：我们拦截了4艘船只，这些船只正经由拉斯伊萨港（Ras Issa）向胡塞武装走私重要物资。",
-      "url": "https://flash.jin10.com/detail/20261226224402585800",
-      "ts": 1798296242000,
-      "source": "金十快訊"
     },
     {
       "title": "财新：50余家第三方支付机构银企直连业务遭黑客攻击，企业账户损失数百万元",
@@ -14927,7 +14927,7 @@
       "total7d": 8967386558.01,
       "total30d": 51506205589.590004
     },
-    "tvlUsd": 2668731039
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15078,7 +15078,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15090,27 +15090,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798304421384,
-      "source": "公告多來源：The Block／Binance 公告／OKX 公告／Cointelegraph／SEC 監管／Solana 治理／Uniswap 治理",
+      "fetchedAt": 1798306227402,
+      "source": "公告多來源：Binance 公告／Cointelegraph／The Block／OKX 公告／Uniswap 治理／SEC 監管／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15122,23 +15122,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798304381837
+      "latestTs": 1798306185703
     },
     "cryptoNews": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "TechFlow 快訊": 15,
-        "金十快訊・重要": 1
+        "金十快訊": 13,
+        "金十快訊・重要": 2,
+        "TechFlow 快訊": 15
       },
-      "latestTs": 1798304074000,
+      "latestTs": 1798306065000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15151,7 +15151,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "經濟日曆累積合併",
       "count": 1145,
       "stale": false,
@@ -15162,19 +15162,19 @@
       "latestTs": 1800045000000
     },
     "uniBurn": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798304421384,
+      "fetchedAt": 1798306227402,
       "source": "Solana status",
       "count": 1,
       "stale": false
