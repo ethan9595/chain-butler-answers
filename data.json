@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798362063910,
+  "publishedAt": 1798363869766,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.41068745718395,
-    "ethPct": 10.826126440826144,
-    "totalMcapUsd": 1806944695101.498,
-    "totalMcapChange24hPct": -1.8111818566017814
+    "btcPct": 55.43500247813111,
+    "ethPct": 10.819090296020592,
+    "totalMcapUsd": 1808563272556.6902,
+    "totalMcapChange24hPct": -1.65265934578848
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798362041531,
+      "ts": 1798363820810,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,48 @@
   ],
   "cryptoNews": [
     {
+      "title": "【中信建投：2027年开年有望呈现“低量筑底后的结构性修复”】金十数据12月27日讯，中信建投研报指出，2027年开年有望呈现“低量筑底后的结构性修复”，但当前美债利率更高、外部约束更强，修复更可能体现为指数震荡与结构分化，而非全面暴涨；若年末继续缩量，则要预防年前弱、年后补跌的可能风险。当前市场轮动快、追高性价比低，行业配置宜采用“底仓+逢低+主题”的三层结构。整体上，用红利底仓降低组合波动，用消费和科技逢低增强收益，用跨年主题提供弹性。行业重点关注：银行、公用事业、交通运输、食品饮料、美容护理、国产算力、半导体设备材料，主题关注：稀土永磁、商业航天、脑机接口、具身智能、网络安全、量子密码等。",
+      "url": "https://flash.jin10.com/detail/20261227172717712800",
+      "ts": 1798363637000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "三个新地址9小时内从Coinbase提出27.34万枚VVV，价值约900万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151379",
+      "ts": 1798363596505,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【《中国国家资产负债表2026》新书发布】金十数据12月27日讯，12月26日，《中国国家资产负债表2026》新书发布暨存量经济理论研讨会在北京举行。本书研究发现，2012—2025年，我国社会总资产由751.9万亿元增加至2357.0万亿元，期末规模为期初的3.13倍，年均复合增长率为9.2%；社会净资产即国民财富由325.4万亿元增加至771.5万亿元，期末规模为期初的2.37倍，年均复合增长率为6.9%。尤其值得关注的是，我国政府部门净资产由134.7万亿元增加至264.0万亿元，占国民财富的比重达34.2%。",
+      "url": "https://flash.jin10.com/detail/20261227172519514800",
+      "ts": 1798363519000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【冀中能源：收到河北证监局行政处罚事先告知书】金十数据12月27日讯，冀中能源公告，12月27日，公司、公司股东峰峰集团及当事人收到河北证监局下发的《行政处罚事先告知书》。经查明，冀中能源未按规定及时披露关联方峰峰集团非经营性资金占用事项，导致其2025年半年度报告、2025年年度报告存在重大遗漏。河北证监局拟决定：对冀中能源责令改正，给予警告，并处以300万元罚款；对峰峰集团给予警告，并处以300万元罚款；对闫云胜、孟宪营、张文成给予警告，并处以相应罚款。",
+      "url": "https://flash.jin10.com/detail/20261227172011965800",
+      "ts": 1798363211000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "分析师：比特币熊市持续时间刷新历史纪录，但整体周期仍与往年相似",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151378",
+      "ts": 1798362779413,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "英韧科技股份有限公司上交所科创板IPO审核状态变更为已问询。",
+      "url": "https://flash.jin10.com/detail/20261227170528673800",
+      "ts": 1798362328000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "商务部：对美两起贸易壁垒调查已如期完成",
+      "url": "https://flash.jin10.com/detail/20261227170400616800",
+      "ts": 1798362240000,
+      "source": "金十快訊・重要"
+    },
+    {
       "title": "【环球时报：应该有更多公司站出来抵制Anthropic】金十数据12月27日讯，环球时报评论称，近日，多家中国公司接连出手，对美国人工智能企业Anthropic进行抵制，禁止后者使用相关成果。海外开发者也纷纷响应。为什么中国企业要抵制？因为Anthropic的所作所为，早已超出商业竞争的边界。它一边从全球搜罗大量图书、切脊扫描、销毁纸本，一边又发布迄今最严格的安全护栏，拦截外界借助Claude开展预训练研究，甚至对中国用户实施无差别访问限制。这实际上就是一边大肆攫取人类知识成果，一边把自己的模型变成封闭堡垒。这种自私、贪婪和双重标准的行为，毫无疑问会引发众怒。Anthropic这个怪胎之所以会在美国的土地上诞生，就是一些人默许放纵的结果。美国政客和一些媒体整日大谈“自由”“安全”，动辄对其他国家和企业无理干涉打压，然而像Anthropic这样公然系统性地掠夺和销毁人类知识的行为，他们连半个“不”字也说不出来。一些舆论早就指出，美国国会与Anthropic是穿一条裤子的，媒体精英与科技巨头为了垄断资本利益形成合谋，政客和媒体充当资本的打手，这样的猜测不是空穴来风。",
       "url": "https://flash.jin10.com/detail/20261227165930138800",
       "ts": 1798361970000,
@@ -1536,36 +1578,6 @@
       "source": "金十快訊"
     },
     {
-      "title": "黎巴嫩总统奥恩：以色列对黎巴嫩山区的袭击不可接受。",
-      "url": "https://flash.jin10.com/detail/20261227162201234800",
-      "ts": 1798359721000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【全国体育系统足球工作会议明确中国足球未来五大工作重点】金十数据12月27日讯，27日，2026年全国体育系统足球工作会议在重庆召开。对于中国足球的未来发展，会议提出以下工作重点：加快推进各级青训中心扩容提质，丰富青少年赛事供给；加强大国家队体系建设，凝聚为国争光合力；深化职业联赛改革，推动赛事产业融合；规范社会足球发展，厚植足球群众基础；持之以恒正风肃纪反腐，营造理性健康的足球舆论生态，持续夯实足球振兴发展的根基。",
-      "url": "https://flash.jin10.com/detail/20261227162129524800",
-      "ts": 1798359689000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "刚果民主共和国确诊埃博拉病例超过14000例。",
-      "url": "https://flash.jin10.com/detail/20261227162003234800",
-      "ts": 1798359603000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【宝钛与西工大共建先进钛合金联合研究中心】金十数据12月27日讯，据陕西日报消息，日前，先进钛合金联合研究中心在宝鸡市揭牌。该中心由宝鸡钛业股份有限公司（简称“宝钛股份”）下属企业西安宝钛新材料科技有限公司与西北工业大学凝固技术全国重点实验室携手共建。此次成立的先进钛合金联合研究中心，由西安宝钛新材料科技有限公司牵头，西北工业大学凝固技术全国重点实验室提供技术支撑，重点围绕先进钛合金的成分设计、组织调控和工程化应用联合攻关，推动前沿研究尽快走向生产线，服务重点型号研制。",
-      "url": "https://flash.jin10.com/detail/20261227161932749800",
-      "ts": 1798359572000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token】金十数据12月27日讯，12月22日，浙江嵊泗县和阿里公益、千问办公联合宣布，将在黄龙岛打造“Token自由岛”，面向数字游民和旅居游客提供免费AI服务。据了解，游客按规则预约登岛，即可免费申领千问办公一年会员。长期旅居的创业者还可申请专项AI权益支持，个人全年可免费申领约10亿千问办公Token。这是国内首个推出“Token Free”服务的海岛。",
-      "url": "https://flash.jin10.com/detail/20261227161727293800",
-      "ts": 1798359447000,
-      "source": "金十快訊"
-    },
-    {
       "title": "三星发生数据泄露，1600多份信息被外泄",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151375",
       "ts": 1798358861652,
@@ -1629,18 +1641,6 @@
       "title": "PlatON：目前已销毁27.48亿枚LAT，资产追回仍在进行",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151365",
       "ts": 1798351154860,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Vitalik谈超级智能风险：应加快开源防御技术建设，放慢前沿实验室研发速度",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151364",
-      "ts": 1798348701013,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SK海力士暗盘拉升，此前声明开始量产下一代八层HBM4E芯片",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151363",
-      "ts": 1798348409690,
       "source": "TechFlow 快訊"
     }
   ],
@@ -15290,7 +15290,7 @@
       "total7d": 8892526626.01,
       "total30d": 51372140857.590004
     },
-    "tvlUsd": 2665771748
+    "tvlUsd": 2665776839
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15441,7 +15441,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15453,27 +15453,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798362063910,
-      "source": "公告多來源：OKX 公告／The Block／Cointelegraph／Binance 公告／SEC 監管／Uniswap 治理／Solana 治理",
+      "fetchedAt": 1798363869766,
+      "source": "公告多來源：The Block／Binance 公告／Uniswap 治理／Cointelegraph／SEC 監管／OKX 公告／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15485,23 +15485,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798362041531
+      "latestTs": 1798363820810
     },
     "cryptoNews": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
+        "金十快訊": 13,
         "TechFlow 快訊": 15,
-        "金十快訊・重要": 1
+        "金十快訊・重要": 2
       },
-      "latestTs": 1798361970000,
+      "latestTs": 1798363637000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15515,7 +15515,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "經濟日曆累積合併",
       "count": 1178,
       "stale": false,
@@ -15526,19 +15526,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798362063910,
+      "fetchedAt": 1798363869766,
       "source": "Solana status",
       "count": 1,
       "stale": false
