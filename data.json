@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798371187472,
+  "publishedAt": 1798372968266,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.437755777269494,
-    "ethPct": 10.792495000099422,
-    "totalMcapUsd": 1803196582909.6455,
-    "totalMcapChange24hPct": -2.253234877189998
+    "btcPct": 55.54044066466318,
+    "ethPct": 10.784429992012267,
+    "totalMcapUsd": 1814933754390.9775,
+    "totalMcapChange24hPct": -1.798133010350753
   },
   "gov": [
     {
@@ -1092,65 +1092,407 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798371037223,
+      "ts": 1798372840823,
       "source": "Binance 公告"
+    },
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798308000000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798286400000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798235446000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "ts": 1798225262000,
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798221600000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798214698000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "ts": 1798210863000,
+      "source": "The Block"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798205618000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798191745000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798188247000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "6 of the biggest crypto security questions this year",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798163340000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "ts": 1798142462000,
+      "source": "The Block"
+    },
+    {
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "ts": 1798131662000,
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798129560000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "ts": 1798120862000,
+      "source": "The Block"
+    },
+    {
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "ts": 1798100711000,
+      "source": "The Block"
+    },
+    {
+      "title": "OKX to delist ZENT, DEGEN and SCR spot trading pairs",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
+      "ts": 1798081103726,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+      "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+      "ts": 1798068662000,
+      "source": "The Block"
+    },
+    {
+      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+      "ts": 1798060367000,
+      "source": "The Block"
+    },
+    {
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "ts": 1798054262000,
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin’s Attention Vacuum",
+      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+      "ts": 1798046820000,
+      "source": "The Block"
+    },
+    {
+      "title": "Benchmarking an O(1) Gas Uniswap v4 Hook for Cascade Drain Protection &amp; Anti-Sandwich MEV Capture",
+      "url": "https://gov.uniswap.org/t/benchmarking-an-o-1-gas-uniswap-v4-hook-for-cascade-drain-protection-anti-sandwich-mev-capture/26428",
+      "ts": 1797860931000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "Bringing Uniswap into Academic Literature: Seeking Contributors for Brief Interviews",
+      "url": "https://gov.uniswap.org/t/bringing-uniswap-into-academic-literature-seeking-contributors-for-brief-interviews/26422",
+      "ts": 1797768814000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "Proving a transaction succeeded: SIMD-0064 receipts in the bank hash",
+      "url": "https://forum.solana.com/t/proving-a-transaction-succeeded-simd-0064-receipts-in-the-bank-hash/5529",
+      "ts": 1797592352000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Solana DeFi token architecture: mint authority and metadata tips",
+      "url": "https://forum.solana.com/t/solana-defi-token-architecture-mint-authority-and-metadata-tips/5528",
+      "ts": 1797591239000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Post-quantum migration for an SVM layer-2: recovery-key commitments and a cut-off block. Feedback wanted",
+      "url": "https://forum.solana.com/t/post-quantum-migration-for-an-svm-layer-2-recovery-key-commitments-and-a-cut-off-block-feedback-wanted/5526",
+      "ts": 1797582669000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "OKX to support ZIL crypto migration",
+      "url": "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
+      "ts": 1797330956253,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "EURC/USDC is now available on OKX Brazil",
+      "url": "https://www.okx.com/en-us/help/nova-listagem-eurc-usdc",
+      "ts": 1797273225804,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "Feedback wanted: plain-language issuer-power checks for Solana tokens",
+      "url": "https://forum.solana.com/t/feedback-wanted-plain-language-issuer-power-checks-for-solana-tokens/5506",
+      "ts": 1797149364000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "QuHash: An efficient hash-based commitment for account states",
+      "url": "https://forum.solana.com/t/quhash-an-efficient-hash-based-commitment-for-account-states/5500",
+      "ts": 1797022611000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Solieum: a Solana-compatible L2 that settles to Solana (public devnet, looking for feedback)",
+      "url": "https://forum.solana.com/t/solieum-a-solana-compatible-l2-that-settles-to-solana-public-devnet-looking-for-feedback/5495",
+      "ts": 1796972585000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "OKX Announces ACE User Protection and Repurchase Plan",
+      "url": "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
+      "ts": 1796811611084,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX to delist ACE spot trading pairs",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-ace-spot-trading-pairs",
+      "ts": 1796809811163,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "Updates to US VIP Trading Volume Thresholds - December 2026",
+      "url": "https://www.okx.com/en-us/help/updates-to-us-vip-trading-volume-thresholds-december-2026",
+      "ts": 1796774231822,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "PerpGuard Markets — prediction markets with TWAP settlement that resists last-minute manipulation (devnet demo, feedback wanted)",
+      "url": "https://forum.solana.com/t/perpguard-markets-prediction-markets-with-twap-settlement-that-resists-last-minute-manipulation-devnet-demo-feedback-wanted/5483",
+      "ts": 1796759293000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Need help choosing between the Braun i·Expert Pro 7 IPL device and older versions?",
+      "url": "https://forum.solana.com/t/need-help-choosing-between-the-braun-i-expert-pro-7-ipl-device-and-older-versions/5477",
+      "ts": 1796744776000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "ts": 1796738793000,
+      "source": "SEC 監管"
+    },
+    {
+      "title": "[Research &amp; Mainnet Release] LiquidityShield Labs Releases 5-Part Quantitative Monograph Series (Papers I–V), 256-Bit Empirical Enclosures, and Non-Custodial Uniswap v4 Hook Ruleset Alignment",
+      "url": "https://gov.uniswap.org/t/research-mainnet-release-liquidityshield-labs-releases-5-part-quantitative-monograph-series-papers-i-v-256-bit-empirical-enclosures-and-non-custodial-uniswap-v4-hook-ruleset-alignment/26380",
+      "ts": 1796335380000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "Suggestion to register post-quantum public keys under existing Solana addresses in account state data",
+      "url": "https://forum.solana.com/t/suggestion-to-register-post-quantum-public-keys-under-existing-solana-addresses-in-account-state-data/5461",
+      "ts": 1796318359000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "Everyday UNI holders and delegation: what they don&#39;t realize, from the wallet-support side",
+      "url": "https://gov.uniswap.org/t/everyday-uni-holders-and-delegation-what-they-dont-realize-from-the-wallet-support-side/26377",
+      "ts": 1796299108000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "OKX to delist ZKJ, NAVX, SD and RVN spot trading pairs ",
+      "url": "https://www.okx.com/en-us/help/okx-to-delist-zkj-navx-sd-and-rvn-spot-trading-pairs",
+      "ts": 1796198422056,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "Why Solana blockchain keep tokens",
+      "url": "https://forum.solana.com/t/why-solana-blockchain-keep-tokens/5369",
+      "ts": 1795869490000,
+      "source": "Solana 治理"
+    },
+    {
+      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
+      "ts": 1795099142000,
+      "source": "SEC 監管"
+    },
+    {
+      "title": "SEC&#39;s 2026 Guidance: Does Reliance on a Single Development Team Undermine Decentralization",
+      "url": "https://gov.uniswap.org/t/secs-2026-guidance-does-reliance-on-a-single-development-team-undermine-decentralization/26351",
+      "ts": 1794997517000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "[Executed] Proposal 105: [Temp Check] Protocol Fee Expansion: v4 on Five More Chains",
+      "url": "https://gov.uniswap.org/t/executed-proposal-105-temp-check-protocol-fee-expansion-v4-on-five-more-chains/26349",
+      "ts": 1794852987000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "[Executed] Proposal 104: [Temp Check] Upgrade the v4 Protocol Fee System",
+      "url": "https://gov.uniswap.org/t/executed-proposal-104-temp-check-upgrade-the-v4-protocol-fee-system/26348",
+      "ts": 1794852768000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "About the Archive category",
+      "url": "https://gov.uniswap.org/t/about-the-archive-category/26347",
+      "ts": 1794599604000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "About the Uniswap Foundation category",
+      "url": "https://gov.uniswap.org/t/about-the-uniswap-foundation-category/26345",
+      "ts": 1794345066000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "About the Protocol Fees category",
+      "url": "https://gov.uniswap.org/t/about-the-protocol-fees-category/26344",
+      "ts": 1794340298000,
+      "source": "Uniswap 治理"
+    },
+    {
+      "title": "OKX to support VELODROME crypto migration",
+      "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
+      "ts": 1792751410619,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "2026 Year-End Gift Announcement",
+      "url": "https://www.okx.com/en-us/help/2026",
+      "ts": 1790942784190,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "OKX WebSocket Port 8443 Discontinuation Announcement",
+      "url": "https://www.okx.com/en-us/help/okx-websocket-port-8443-discontinuation-announcement",
+      "ts": 1790758418444,
+      "source": "OKX 公告"
     }
   ],
   "cryptoNews": [
+    {
+      "title": "BTC 突破 50,000 美元，24 小时涨幅 1.65%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151383",
+      "ts": 1798372446796,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【九号公司智能电动车国内累计出货量超1400万台，王野称不参与低水平价格竞争】金十数据12月27日讯，九号公司在2027经销商大会上披露，其智能电动车国内累计出货量已超1400万台。九号公司联合创始人兼CEO王野表示，下一阶段将不参与低水平价格竞争，加大电芯、电池包及扁线电机等核心技术的自研投入，加快九号和赛格威双品牌的海外市场拓展。九号公司同日发布N5系列、2027款N3等多款新品，首次展示第二代全栈自研平台，并推出覆盖锂电池、充电设备及补能网络的SegPower电立方能源体系。",
+      "url": "https://flash.jin10.com/detail/20261227195343247800",
+      "ts": 1798372423000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Vitalik谈本地AI经济性：硬件利用率不足才是主要成本压力",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151382",
+      "ts": 1798372398302,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【管涛：美国AI大行情已过狂热普涨的初期，2027年基准情形是震荡分化】金十数据12月27日讯，华福证券首席经济学家管涛文章称，站在2026年岁末回望，本轮美国AI大行情已过狂热普涨的“初期”。2027年将是决定这场技术革命走向“健康中场换挡”还是“剧烈泡沫出清”的试金石。随着前期投建的数据中心陆续投产，折旧与利息将成倍冲击利润表。综合应用收入、监管噪音与美联储利率三大变量，2027年大致存在三种剧本：基准情形是AI震荡分化，行情难有较大作为。存量巨额合同仍支撑2027年上半年设备交付，AI向企业核心工作流渗透也在推进，市场短期难以“证伪”AI，却也看不到覆盖万亿美元开支的爆发性利润。随着折旧与利息攀升、民主党国会频释监管噪音，加之AI基建拉动需求持续掣肘降息空间，板块将陷入“上有利率与估值压制、下有订单与趋势托底”的僵局。普涨终结，资金将在现金流护城河深厚的巨头与高杠杆算力股之间剧烈分化，整体宽幅震荡。乐观情形是生产率兑现与宏观缓和共振，行情向应用端扩散。悲观情形是资本开支断崖与信贷传染，重演“科网泡沫”式出清。",
+      "url": "https://flash.jin10.com/detail/20261227195019133800",
+      "ts": 1798372219000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【瑞典首都发生枪击事件致两人死亡】金十数据12月27日讯，瑞典警方27日发布通报说，该国首都斯德哥尔摩当天凌晨发生枪击事件，造成两人死亡。两名犯罪嫌疑人已被拘捕。",
+      "url": "https://flash.jin10.com/detail/20261227194141951800",
+      "ts": 1798371701000,
+      "source": "金十快訊"
+    },
     {
       "title": "【俄罗斯北极港口断电近一周，诺镍重要物流枢纽受影响】金十数据12月27日讯，俄罗斯北极港口城市杜金卡（Dudinka）发生大规模电力故障、导致基本公共服务中断近一周后，当局仍在努力全面恢复供暖和供水。在严寒天气下，当地居民的生活受到严重影响。杜金卡约有1.9万名居民，该地是矿业巨头诺里尔斯克镍业的重要航运枢纽。诺镍是全球主要的镍、钯和铜生产商之一。杜金卡港是泰梅尔半岛的主要货运门户，负责运输当地居民和企业所需的重要物资，服务范围包括诺里尔斯克市，同时也承担金属产品的外运任务。诺镍尚未报告其生产运营受到干扰，但该公司表示正在协助当地开展灾后恢复工作。",
       "url": "https://flash.jin10.com/detail/20261227192424973800",
@@ -1224,22 +1566,82 @@
       "source": "金十快訊"
     },
     {
-      "title": "据《日本经济新闻》27日报道，今年外资对日本企业的并购（M&A）总额达到8.1万亿日元，较上年增长34%，创下八年来的新高。",
-      "url": "https://flash.jin10.com/detail/20261227190215185800",
-      "ts": 1798369335000,
-      "source": "金十快訊"
+      "title": "Citrini分析师：Anthropic正瞄准高Token消耗业务，网络安全或成下一个增长方向",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151381",
+      "ts": 1798368625481,
+      "source": "TechFlow 快訊"
     },
     {
-      "title": "以色列统计局：10月工业产出经季调后环比+1.5%，9月为-1.6%。",
-      "url": "https://flash.jin10.com/detail/20261227190052622800",
-      "ts": 1798369252000,
-      "source": "金十快訊"
+      "title": "分析师Darkfost公开质疑Jupiter团队：DAO停滞与JUP低迷不应由社区背锅",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151380",
+      "ts": 1798366753401,
+      "source": "TechFlow 快訊"
     },
     {
-      "title": "【上纬新材与地中海度假集团签署战略合作】金十数据12月27日讯，据启元机器人官方公众号，近日，上纬新材料科技股份有限公司与地中海度假集团签署战略合作，双方就度假场景的机器人应用达成合作。上纬新材旗下消费级具身智能品牌启元机器人，将作为个人机器人产品的提供方，与地中海度假集团旗下超级度假村、超级度假区及超级文旅目的地展开合作，面向亲子客群打造机器人陪伴互动体验。",
-      "url": "https://flash.jin10.com/detail/20261227185818540800",
-      "ts": 1798369098000,
-      "source": "金十快訊"
+      "title": "三个新地址9小时内从Coinbase提出27.34万枚VVV，价值约900万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151379",
+      "ts": 1798363596505,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "分析师：比特币熊市持续时间刷新历史纪录，但整体周期仍与往年相似",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151378",
+      "ts": 1798362779413,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "某鲸鱼BTC多头连续3次亏损756万美元，转战美股后已浮盈146万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151377",
+      "ts": 1798361169801,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "ETH 突破 1,600 美元，24 小时涨幅 2.18%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151376",
+      "ts": 1798359904364,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "三星发生数据泄露，1600多份信息被外泄",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151375",
+      "ts": 1798358861652,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "FSL披露安全事件进展：MOOAR遭遇网络攻击，用户私钥及钱包暂无受损证据，损失将全额赔付",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151374",
+      "ts": 1798357946746,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "英国卫报展望2027年全球经济：AI投资放缓、能源价格波动、极端天气与网络攻击带来多重风险",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151373",
+      "ts": 1798357835340,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "OKX Star：AI 已取代 OKX 99% 手工编程，目标 2027 年打造 AI Native 公司",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151372",
+      "ts": 1798357419632,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "分析师：比特币MVRV指标回升至0.99，仍处于市场整体成本线下方",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151371",
+      "ts": 1798357371793,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "何一回应币安永久封号原因：通常涉及高风险地址或高风险行为，包括买卖KYC、使用他人账号等",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151370",
+      "ts": 1798357162585,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "韩国首尔大学教授宣布停用Claude，疑似因未公开科研构想被Anthropic窃取",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151369",
+      "ts": 1798353206896,
+      "source": "TechFlow 快訊"
     }
   ],
   "econ": [
@@ -14877,10 +15279,10 @@
   "uniBurn": {
     "deadBalance": 116375734.57028441,
     "netSupply": 883624265.4297156,
-    "burnPrevDay": null,
-    "burn7d": null,
-    "burn30d": null,
-    "annualPct": null,
+    "burnPrevDay": 26000,
+    "burn7d": 322153.3564814925,
+    "burn30d": 1704153.3564814925,
+    "annualPct": 2.3464572724367634,
     "circulating": null
   },
   "uniProto": {
@@ -14895,11 +15297,11 @@
       "total30d": 6042704
     },
     "volume": {
-      "total24h": 775099267,
+      "total24h": 743467011,
       "total7d": 8892526626.01,
       "total30d": 51372140857.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2671268213
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15050,7 +15452,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15062,47 +15464,54 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798369451992,
+      "fetchedAt": 1798372968266,
       "source": "Coin Metrics",
       "count": 2,
-      "stale": true,
+      "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798371187472,
-      "source": "公告多來源：Binance 公告",
-      "count": 10,
+      "fetchedAt": 1798372968266,
+      "source": "公告多來源：Binance 公告／Solana 治理／Uniswap 治理／OKX 公告／Cointelegraph／The Block／SEC 監管",
+      "count": 62,
       "stale": false,
       "sourceCounts": {
-        "Binance 公告": 10
+        "Binance 公告": 10,
+        "Cointelegraph": 10,
+        "The Block": 10,
+        "OKX 公告": 10,
+        "Uniswap 治理": 10,
+        "Solana 治理": 10,
+        "SEC 監管": 2
       },
-      "latestTs": 1798371037223
+      "latestTs": 1798372840823
     },
     "cryptoNews": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "TechFlow／金十快訊",
-      "count": 15,
+      "count": 30,
       "stale": false,
       "sourceCounts": {
+        "TechFlow 快訊": 15,
         "金十快訊": 15
       },
-      "latestTs": 1798370664000,
+      "latestTs": 1798372446796,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15116,7 +15525,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "經濟日曆累積合併",
       "count": 1179,
       "stale": false,
@@ -15127,19 +15536,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798371187472,
+      "fetchedAt": 1798372968266,
       "source": "Solana status",
       "count": 1,
       "stale": false
