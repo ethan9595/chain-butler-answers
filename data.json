@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798338616079,
+  "publishedAt": 1798340400695,
   "etf": [
     {
       "asset": "BTC",
@@ -105,11 +105,11 @@
   "mvrv": [
     {
       "asset": "BTC",
-      "mvrv": 1.0090929776800275,
-      "nupl": 0.00901104048997825,
-      "priceUsd": 49891.2868672297,
-      "realizedPrice": 49441.71446117197,
-      "date": "2026-12-25"
+      "mvrv": 0.9966066307793009,
+      "nupl": -0.0034049233829054337,
+      "priceUsd": 49267.2603144535,
+      "realizedPrice": 49435.01156110987,
+      "date": "2026-12-26"
     },
     {
       "asset": "ETH",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.3049119976633,
-    "ethPct": 10.778603475883262,
-    "totalMcapUsd": 1787582761713.6748,
-    "totalMcapChange24hPct": -5.61054656770273
+    "btcPct": 55.31855016780629,
+    "ethPct": 10.77316314139213,
+    "totalMcapUsd": 1786223919605.5605,
+    "totalMcapChange24hPct": -5.6229195821483975
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798338589039,
+      "ts": 1798340372237,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,42 @@
   ],
   "cryptoNews": [
     {
+      "title": "分析：苹果、伯克希尔已成为AI交易对冲标的",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151358",
+      "ts": 1798340267361,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【菲律宾西达沃省附近海域发生5.5级地震】金十数据12月27日讯，据菲律宾火山地震研究所消息，12月27日10时30分，菲律宾棉兰老岛西达沃省东南97公里海域发生5.5级地震，震源深度10公里。",
+      "url": "https://flash.jin10.com/detail/20261227105611208800",
+      "ts": 1798340171000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【玻利维亚总统：极端高温天气已致13人死亡】金十数据12月27日讯，玻利维亚总统帕斯26日说，该国南部塔里哈省近日遭遇的极端高温天气已致13人死亡。该国气象部门的数据显示，比亚蒙特斯近日最高气温持续超过40摄氏度，最高达44.2摄氏度。另据玻利维亚媒体报道，该国拉巴斯省北部近日遭遇强降雨并引发洪灾，造成9人死亡、近2000户家庭受灾。拉巴斯省政府26日宣布全省进入灾害状态。玻利维亚国家气象和水文局25日发布橙色和黄色预警，警告全国9个省均面临河流水位上涨及泛滥风险，预警将持续至2027年1月4日。",
+      "url": "https://flash.jin10.com/detail/20261227104759673800",
+      "ts": 1798339679000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "特斯拉-SpaceX合并谈判有望重启，分析师预期新年前后或有消息",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151357",
+      "ts": 1798339515336,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【喀麦隆发生踩踏事件 至少9人死亡】金十数据12月27日讯，据喀麦隆媒体报道，26日晚，喀麦隆一演唱会举办地发生踩踏事件，造成至少9人死亡。",
+      "url": "https://flash.jin10.com/detail/20261227103810311800",
+      "ts": 1798339090000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【就冒用单位名义、伪造赛事公文一事 湖北省足协已报案】金十数据12月27日讯，湖北省足球协会12月26日发布严正声明：近日，湖北省足球协会发现网传一份标注为《第四届中国青少年足球联赛男子甲组（湖北赛区）预赛暨湖北省足球协会青少年男子足球联赛男子甲组比赛补充通知》的文件。该文件称上述赛事将于2027年1月24日至31日在宜昌市体育中心举行，并载明报到安排、食宿费用、接站标准及赛前联席会等事项，落款处加盖有仿冒湖北省足球协会及湖北省体育局足球运动管理中心印章。为维护正常足球赛事秩序，保护广大运动员、教练员、家长及各参赛单位合法权益，湖北省足球协会已就冒用单位名义、伪造赛事公文一事向公安机关报案，相关情况正在依法调查处理中。",
+      "url": "https://flash.jin10.com/detail/20261227103611289800",
+      "ts": 1798338971000,
+      "source": "金十快訊"
+    },
+    {
       "title": "某钱包在Arthur Hayes增持VVV期间从Bybit提取25.1万枚VVV并质押24.1万枚",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151356",
       "ts": 1798338528709,
@@ -1590,30 +1626,6 @@
       "source": "金十快訊"
     },
     {
-      "title": "【国家统计局：算力芯片等多环节需求持续释放，带动电子行业利润保持高速增长】金十数据12月27日讯，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。1—11月份，全国工业生产平稳，新动能加快成长壮大，规模以上工业企业利润同比增长14.8%。电子行业对利润增长带动作用明显。人工智能快速发展，算力芯片、智能终端、自动化制造以及基础材料等多个环节需求持续释放，带动电子行业利润保持高速增长。1—11月份，电子行业利润同比增长1.0倍，拉动全部规模以上工业企业利润增长10.0个百分点，是规模以上工业企业利润保持较快增长的主要支撑。从细分领域看，计算机制造中，计算机整机制造、计算机外围设备制造行业利润分别增长2.8倍、1.6倍；电子元件及电子专用材料制造中，电子专用材料制造、电子电路制造行业利润分别增长1.9倍、97.2%；电子器件制造中，光电子器件制造、半导体分立器件制造行业利润分别增长74.5%、44.2%。",
-      "url": "https://flash.jin10.com/detail/20261227093819593800",
-      "ts": 1798335499000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【国家统计局：1—11月计算机、通信和其他电子设备制造业利润同比增长1.0倍】金十数据12月27日讯，国家统计局数据显示，1—11月份，主要行业利润情况如下：计算机、通信和其他电子设备制造业利润同比增长1.0倍，有色金属冶炼和压延加工业增长62.4%，煤炭开采和洗选业增长61.0%，化学原料和化学制品制造业增长47.2%，石油和天然气开采业增长24.3%，纺织业增长3.8%，通用设备制造业增长3.3%，石油、煤炭及其他燃料加工业由亏转盈，专用设备制造业下降3.1%，电气机械和器材制造业下降7.9%，农副食品加工业下降19.0%，电力、热力生产和供应业下降21.7%，黑色金属冶炼和压延加工业下降25.4%，汽车制造业下降28.5%，非金属矿物制品业下降44.5%。",
-      "url": "https://flash.jin10.com/detail/20261227093447043800",
-      "ts": 1798335287000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【国家统计局：1—11月采矿业实现利润总额10981.2亿元，同比增长38.3%】金十数据12月27日讯，国家统计局数据显示，1—11月份，采矿业实现利润总额10981.2亿元，同比增长38.3%；制造业实现利润总额56885.4亿元，增长16.4%；电力、热力、燃气及水生产和供应业实现利润总额6682.0亿元，下降17.6%。",
-      "url": "https://flash.jin10.com/detail/20261227093357646800",
-      "ts": 1798335237000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【国家统计局：1—11月规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%】金十数据12月27日讯，国家统计局数据显示，1—11月份，规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%；股份制企业实现利润总额57958.6亿元，增长19.6%；外商及港澳台投资企业实现利润总额16289.6亿元，增长0.6%；私营企业实现利润总额19825.7亿元，增长8.8%。",
-      "url": "https://flash.jin10.com/detail/20261227093322533800",
-      "ts": 1798335202000,
-      "source": "金十快訊"
-    },
-    {
       "title": "2026全球股市盘点：半导体板块崛起，但赛道风口不再稳赚",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151345",
       "ts": 1798335082330,
@@ -1629,18 +1641,6 @@
       "title": "某巨鲸过去两个月持续将BTC换仓ETH，累计买入22万枚ETH",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151343",
       "ts": 1798334744750,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "分析师：SK海力士HBME4量产并非大批量出货，更像提供商用样品",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151342",
-      "ts": 1798334670630,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "分析：美国M2规模升至23.62万亿美元新高，黄金与美债表现差距持续收窄",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151341",
-      "ts": 1798334570791,
       "source": "TechFlow 快訊"
     }
   ],
@@ -15111,7 +15111,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15123,27 +15123,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798338616079,
-      "source": "公告多來源：Cointelegraph／The Block／SEC 監管／Uniswap 治理／OKX 公告／Binance 公告／Solana 治理",
+      "fetchedAt": 1798340400695,
+      "source": "公告多來源：Binance 公告／Cointelegraph／SEC 監管／The Block／Uniswap 治理／OKX 公告／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15155,10 +15155,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798338589039
+      "latestTs": 1798340372237
     },
     "cryptoNews": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -15166,11 +15166,11 @@
         "TechFlow 快訊": 15,
         "金十快訊": 15
       },
-      "latestTs": 1798338528709,
+      "latestTs": 1798340267361,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15183,7 +15183,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "經濟日曆累積合併",
       "count": 1148,
       "stale": false,
@@ -15194,19 +15194,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798338616079,
+      "fetchedAt": 1798340400695,
       "source": "Solana status",
       "count": 1,
       "stale": false
