@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798399848250,
+  "publishedAt": 1798401611576,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.54550543084993,
-    "ethPct": 10.820990194208678,
-    "totalMcapUsd": 1820983474556.5823,
-    "totalMcapChange24hPct": -1.7854612218817265
+    "btcPct": 55.534880969890146,
+    "ethPct": 10.81454561953081,
+    "totalMcapUsd": 1816504660360.3538,
+    "totalMcapChange24hPct": -1.8578034630040055
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798399793843,
+      "ts": 1798401582004,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,30 @@
   ],
   "cryptoNews": [
     {
+      "title": "一名伊朗高级官员表示，美国本月早些时候向伊朗发出信息，要求进行直接会谈。德黑兰尚未作出回应。",
+      "url": "https://flash.jin10.com/detail/20261228035747705800",
+      "ts": 1798401467000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "苏丹外交部长：苏丹召回驻埃塞俄比亚大使进行磋商。",
+      "url": "https://flash.jin10.com/detail/20261228034520626800",
+      "ts": 1798400720000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Google 为 Gemini 推出密码学安全防护措施",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151398",
+      "ts": 1798400130901,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【胡塞武装称一天内对沙特发动四次军事行动】金十数据12月28日讯，当地时间27日，也门胡塞武装方面称，其武装力量当天实施了四次军事行动。第一轮行动再次对沙特首都利雅得的发电站发动袭击。第二轮行动针对沙特吉达港内四个目标实施打击，目标包括一座发电站、一处仓储设施、一座油罐，以及码头和集装箱码头内的其他目标。第三轮行动针对沙特吉赞省第18旅部队驻地实施打击。第四轮行动针对沙特首都利雅得的一处重要目标实施打击。",
+      "url": "https://flash.jin10.com/detail/20261228033409738800",
+      "ts": 1798400049000,
+      "source": "金十快訊"
+    },
+    {
       "title": "苏丹国防部长：我们已完全控制东部边界，驱逐了敌人，并在埃塞俄比亚境内监视他们。",
       "url": "https://flash.jin10.com/detail/20261228032828821800",
       "ts": 1798399708000,
@@ -1560,24 +1584,6 @@
       "source": "金十快訊"
     },
     {
-      "title": "美国总统特朗普：已指示本届政府禁止从美国向索马里汇款，即所谓的“侨汇”。",
-      "url": "https://flash.jin10.com/detail/20261228010450684800",
-      "ts": 1798391090000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【纽约时报：美国空军秘密报告揭露对伊朗战争初期准备不足】金十数据12月28日讯，据纽约时报报道，一项由美国空军委托开展的秘密研究发现，在对伊朗战争初期，美国军方在作战规划、目标选择和通信协调等方面出现了一系列严重失误。据了解报告内容的人士透露，报告发现，军事指挥官严重低估了美国总统特朗普下令对伊朗发动大规模轰炸行动所需的弹药数量。该报告评估了冲突爆发后的前40天情况。报告发现，美国空军在迅速识别和打击目标方面面临困难，同时缺乏足够的备用作战方案，无法有效应对轰炸行动初期混乱局面中接连出现的意外问题。这份报告名为《史诗狂怒行动的经验教训》于6月底完成，全长约80页，其存在及其调查结论均未对外披露。据了解报告内容的人士透露，该文件进一步披露了美国在战争中的作战行动所暴露出的种种不足，并对这些问题可能给未来军事冲突带来的影响发出了明确警告。报告的调查结论与特朗普及国防部长赫格塞斯试图将这场战争描述为一场毫无瑕疵的军事行动形成了鲜明对比。兰德公司在谈及对伊朗的空中作战行动时写道：“目前的战争作战流程表明，我们尚不具备执行大规模作战行动的能力。”",
-      "url": "https://flash.jin10.com/detail/20261228010307347800",
-      "ts": 1798390987000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "以色列总理办公室：总理已决定任命预备役准将丹尼尔·哈加里为以色列国国家发言人兼公共外交机构负责人。",
-      "url": "https://flash.jin10.com/detail/20261228005942508800",
-      "ts": 1798390782000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Solana：持有代币化股票的钱包数增至 240 万个",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151393",
       "ts": 1798387872546,
@@ -1635,12 +1641,6 @@
       "title": "10x Research：此前转为看跌的模型释放改善信号，比特币或迎来买入机会",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151384",
       "ts": 1798376519230,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "BTC 突破 50,000 美元，24 小时涨幅 1.65%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151383",
-      "ts": 1798372446796,
       "source": "TechFlow 快訊"
     }
   ],
@@ -15301,7 +15301,7 @@
       "total7d": 8892526626.01,
       "total30d": 51372140857.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2694822086
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15452,7 +15452,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15464,27 +15464,27 @@
       "lagDays": 4
     },
     "mvrv": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798399848250,
-      "source": "公告多來源：Binance 公告／Solana 治理／SEC 監管／Cointelegraph／The Block／Uniswap 治理／OKX 公告",
+      "fetchedAt": 1798401611576,
+      "source": "公告多來源：Binance 公告／The Block／SEC 監管／Cointelegraph／OKX 公告／Uniswap 治理／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15496,23 +15496,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798399793843
+      "latestTs": 1798401582004
     },
     "cryptoNews": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "TechFlow 快訊": 15,
-        "金十快訊・重要": 1
+        "金十快訊・重要": 2,
+        "金十快訊": 13,
+        "TechFlow 快訊": 15
       },
-      "latestTs": 1798399708000,
+      "latestTs": 1798401467000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15526,7 +15526,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "經濟日曆累積合併",
       "count": 1179,
       "stale": false,
@@ -15537,19 +15537,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798399848250,
+      "fetchedAt": 1798401611576,
       "source": "Solana status",
       "count": 1,
       "stale": false
