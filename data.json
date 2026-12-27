@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798403460493,
+  "publishedAt": 1798405206316,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.55388710866802,
-    "ethPct": 10.81379014260707,
-    "totalMcapUsd": 1815911203288.7864,
-    "totalMcapChange24hPct": -1.7857345167793865
+    "btcPct": 55.46757800771576,
+    "ethPct": 10.782145389368281,
+    "totalMcapUsd": 1798318972626.8743,
+    "totalMcapChange24hPct": -2.5032486711775928
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798403395962,
+      "ts": 1798405181960,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,36 @@
   ],
   "cryptoNews": [
     {
+      "title": "美国总统特朗普表示，他要求以色列总理埃森科特推动与叙利亚关系的正常化。",
+      "url": "https://flash.jin10.com/detail/20261228044547980800",
+      "ts": 1798404347000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普表示，他批准了以色列国防军对黎巴嫩真主党武装参谋长的打击，并赞扬了以色列对该组织的夜间空袭。",
+      "url": "https://flash.jin10.com/detail/20261228044309448800",
+      "ts": 1798404189000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据福克斯新闻：美国总统特朗普表示，伊朗正走在非常危险的道路上，他们最好小心点，因为他们已经把事情搞得过火了。特朗普说，他注意到最近几周伊朗在海湾地区的军事活动有所增加。",
+      "url": "https://flash.jin10.com/detail/20261228044152507800",
+      "ts": 1798404112000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普：我认为有机会“解放”古巴。古巴政府在全国范围内部署了武器。",
+      "url": "https://flash.jin10.com/detail/20261228043538529800",
+      "ts": 1798403738000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普：古巴正在制造导弹和无人机，我对此感到不满。",
+      "url": "https://flash.jin10.com/detail/20261228043537851800",
+      "ts": 1798403737000,
+      "source": "金十快訊"
+    },
+    {
       "title": "据伊通社（IRNA）：伊朗军队在霍尔木兹海峡格什姆岛南部控制了一架属于美国军方的MQM-170无人机，该无人机随后被击落，坠入波斯湾。",
       "url": "https://flash.jin10.com/detail/20261228041846280800",
       "ts": 1798402726000,
@@ -1536,18 +1566,6 @@
       "source": "金十快訊"
     },
     {
-      "title": "【黎军方否认遭以军袭击建筑内有军事设施】金十数据12月28日讯，当地时间12月27日，黎巴嫩军方发表声明称，以军对黎巴嫩巴勒贝克地区纳比希特镇的民宅发动空袭，遭袭房屋为黎军一名现役军人及其已退役兄弟的住所。黎军方驳斥了以方关于这些房屋内设有军事设施的说法，强调遭袭建筑均无任何军事用途。黎军方表示，此次空袭是以色列持续袭击黎巴嫩、侵犯黎国家主权的又一例证，公然违反有关停火安排及国际法。黎军方同时谴责以色列持续占领黎巴嫩部分领土，并屡次侵犯黎巴嫩陆地边界。",
-      "url": "https://flash.jin10.com/detail/20261228021905558800",
-      "ts": 1798395545000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【美媒：万斯和贝森特曾致信伊朗提议举行直接谈判以“避免局势升级”】金十数据12月28日讯，据AXIOS报道，本月早些时候，美国副总统万斯和美国财长贝森特向伊朗发送了一份书面信息，提议双方在“数日内”举行直接谈判，以“避免局势升级”。这封此前从未被媒体披露过的信函，似乎是特朗普政府为打破与伊朗之间的外交僵局、避免战争重新爆发而采取的最后努力。美国总统特朗普表示，他计划在新的一年决定战争下一步行动。但他上周也表示，目前并不急于采取军事行动。这封信是在万斯和贝森特于12月3日在白宫举行两场会议后起草的。万斯和贝森特于12月5日签署了这封信函，通知伊朗，特朗普已授权两人代表“美国政府的统一立场”。两人在信中表示，美国已经制定了与伊朗推进关系的方案，并准备直接向伊朗谈判代表提交，不再通过任何中间人进行沟通。万斯和贝森特写道：“美国将不再通过中间人进行沟通。如果双方希望避免局势升级，并摆脱当前非和非战的僵持状态，就必须在数日内建立直接联系。”两人还指出，伊朗不会立即获得任何有关制裁或海上封锁的“预先豁免”，但补充称，直接谈判将使两国能够“清晰地表达各自的立场和意图”。他们在信中写道：“我们将通过多个渠道发送这份信息，但我们要求贵方在回复中明确说明，伊朗政府中究竟由谁代表伊朗伊斯兰共和国的统一立场。”一名消息人士表示，信件大约于12月10日送达伊朗。伊朗方面是否作出回应也尚不明确。",
-      "url": "https://flash.jin10.com/detail/20261228021352451800",
-      "ts": 1798395232000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "Ansem：看好多头敞口 ANT、SPCX、HYPE 和 PUMP",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151396",
       "ts": 1798394996829,
@@ -1564,24 +1582,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151394",
       "ts": 1798393859804,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【贝森特：祝贺伊斯兰革命卫队，伊朗里亚尔成为2026年全球表现最差的货币】金十数据12月28日讯，美国财长贝森特表示，祝贺伊朗伊斯兰革命卫队（IRGC）——伊朗里亚尔以巨大差距成为2026年全球表现最差的货币。五年前，时任经济副总统的穆赫辛·雷扎伊同志曾向伊朗人民承诺，伊朗里亚尔将成为全球最强劲的货币之一，与美元和欧元并驾齐驱。然而，自那以来，伊朗里亚尔兑美元已贬值超过92%。如今，他已担任伊朗最高国家安全委员会秘书。他在军事方面发表的言论同样脱离现实。2027年将成为这个陷入绝境的政权失去资助恐怖主义代理势力、支付军人薪酬能力的一年。一个财政枯竭且支离破碎的伊斯兰革命卫队将不再是全球头号恐怖主义国家支持者。",
-      "url": "https://flash.jin10.com/detail/20261228015056741800",
-      "ts": 1798393856000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "欧盟：埃塞俄比亚应履行承诺，不得对苏丹发动攻击。必须终止一切形式的跨境军事支持。",
-      "url": "https://flash.jin10.com/detail/20261228013750604800",
-      "ts": 1798393070000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【英国电信公司沃达丰12月22日遇网络攻击】金十数据12月28日讯，英国电信运营商沃达丰周日表示，该公司于12月22日遭遇网络攻击。沃达丰在一份通过电子邮件发送的声明中表示：“我们发现，公司数字环境中的部分系统遭到未经授权的访问，并立即将受影响的系统下线，以限制未经授权的访问。”该公司证实，一名未经授权的第三方获取了部分客户的有限信息。沃达丰补充称：“我们已直接通知受影响的客户，告知他们此次事件的情况、可能遭到访问的信息、公司的应对措施，以及他们可以采取哪些步骤来保护自身。此次事件并未影响通信服务，自最初发生网络攻击以来，也没有发现进一步的可疑活动。”",
-      "url": "https://flash.jin10.com/detail/20261228013642667800",
-      "ts": 1798393002000,
-      "source": "金十快訊"
     },
     {
       "title": "Solana：持有代币化股票的钱包数增至 240 万个",
@@ -15297,11 +15297,11 @@
       "total30d": 6042704
     },
     "volume": {
-      "total24h": 732425073,
+      "total24h": 732251664,
       "total7d": 8892526626.01,
       "total30d": 51372140857.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2698007130
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15452,7 +15452,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15464,27 +15464,27 @@
       "lagDays": 4
     },
     "mvrv": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798403460493,
-      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／OKX 公告／SEC 監管／Solana 治理／Uniswap 治理",
+      "fetchedAt": 1798405206316,
+      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／Uniswap 治理／OKX 公告／SEC 監管／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15496,23 +15496,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798403395962
+      "latestTs": 1798405181960
     },
     "cryptoNews": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 13,
-        "金十快訊・重要": 2,
+        "金十快訊": 14,
+        "金十快訊・重要": 1,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798402726000,
+      "latestTs": 1798404347000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15526,7 +15526,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "經濟日曆累積合併",
       "count": 1179,
       "stale": false,
@@ -15537,19 +15537,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798403460493,
+      "fetchedAt": 1798405206316,
       "source": "Solana status",
       "count": 1,
       "stale": false
