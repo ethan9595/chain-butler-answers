@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798336833109,
+  "publishedAt": 1798338616079,
   "etf": [
     {
       "asset": "BTC",
@@ -113,18 +113,18 @@
     },
     {
       "asset": "ETH",
-      "mvrv": 0.8363743798077962,
-      "nupl": -0.1956368154531538,
-      "priceUsd": 1588.83312142607,
-      "realizedPrice": 1899.6673735883603,
-      "date": "2026-12-25"
+      "mvrv": 0.8302927983106179,
+      "nupl": -0.20439440403997522,
+      "priceUsd": 1576.7396361017,
+      "realizedPrice": 1899.0163943489144,
+      "date": "2026-12-26"
     }
   ],
   "dominance": {
-    "btcPct": 55.29924396833656,
-    "ethPct": 10.782642666557347,
-    "totalMcapUsd": 1789820688683.5588,
-    "totalMcapChange24hPct": -5.352988096666472
+    "btcPct": 55.3049119976633,
+    "ethPct": 10.778603475883262,
+    "totalMcapUsd": 1787582761713.6748,
+    "totalMcapChange24hPct": -5.61054656770273
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798336776677,
+      "ts": 1798338589039,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,72 @@
   ],
   "cryptoNews": [
     {
+      "title": "某钱包在Arthur Hayes增持VVV期间从Bybit提取25.1万枚VVV并质押24.1万枚",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151356",
+      "ts": 1798338528709,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "中国地震台网自动测定：12月27日10时26分在云南玉溪市峨山县附近（北纬24.18度，东经102.39度）发生3.5级左右地震，最终结果以正式速报为准。",
+      "url": "https://flash.jin10.com/detail/20261227102750378800",
+      "ts": 1798338470000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "马斯克：SpaceX将为上周首次划转后完成账户申领的美国儿童各转入2股股票",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151355",
+      "ts": 1798338184022,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【最高法发布商标注册与保护专题指导性案例】金十数据12月27日讯，今日（12月27日），最高人民法院发布第50批指导性案例，本批指导性案例以商标注册与保护为主题，旨在解决涉商标案件审判实践中的争议问题，明确类案裁判规则，统一法律适用，促进提升相关案件办理质效，进一步引导形成良好的商标注册、使用秩序，倡导诚实信用、公平竞争理念，有力服务保障品牌强国建设。",
+      "url": "https://flash.jin10.com/detail/20261227102027947800",
+      "ts": 1798338027000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【全国工业和信息化人才工作会议在京召开】金十数据12月27日讯，12月26日，全国工业和信息化人才工作会议在京召开。会议强调，工业和信息化领域是科技创新和产业创新深度融合的主阵地，人才队伍建设事关现代化产业体系建设全局。工业和信息化系统要学深悟透习近平总书记关于做好新时代人才工作的重要思想，牢固树立“抓产业必须抓人才”理念，加快构建工业和信息化人才高质量发展新格局。要一体推进教育科技人才发展，强化产业布局与人才布局、任务攻关与人才培养、平台载体与人才要素、产业需求与人才供给协同。要建强战略人才力量，壮大战略科学家、一流科技领军人才、基础研究人才、卓越工程师、大国工匠和高技能人才、青年科技人才等战略人才队伍。要深化体制机制改革，优化人才评价机制，畅通人才流动渠道，扩大人才高水平对外开放。要强化人才保护与管理，完善人才安全保护手段，树立和践行正确政绩观，守牢学风底线和廉洁底线。要加强部属高校人才培养，推进部属高校新一轮“双一流”建设，构建“国防底色、工信特色”的大思政育人体系，加快培养急需紧缺和拔尖创新人才。",
+      "url": "https://flash.jin10.com/detail/20261227101952414800",
+      "ts": 1798337992000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<b>马斯克：SpaceX(SPCX.O)将尽快向美国每一位在上周首次划转之后才完成账户申领（认领）的儿童转入2股股票。</b>",
+      "url": "https://flash.jin10.com/detail/20261227101715543800",
+      "ts": 1798337835000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Arthur Hayes约1小时前再次买入价值50万美元的VVV，共计15,600枚",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151354",
+      "ts": 1798337315505,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "比亚迪李云飞：比亚迪第3000座闪充高速站落成，12纵12横高速主干线闪充网络成型。截至12月25日，已建成31894个闪充枪，覆盖356座城市，294条高速公路。闪充总用户量超过419万人​​​。",
+      "url": "https://flash.jin10.com/detail/20261227100803961800",
+      "ts": 1798337283000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "华尔街机构展望黄金2027年走势：高盛预计4650美元，瑞银等看涨至5000美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151352",
+      "ts": 1798337159708,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【以色列特拉维夫反政府示威骚乱已致123人受伤】金十数据12月27日讯，以色列中部城市特拉维夫26日晚举行大规模反政府示威，随后引发骚乱。以色列急救组织27日凌晨通报称，现场已有包括示威者和警察在内的至少123人受伤。",
+      "url": "https://flash.jin10.com/detail/20261227100234473800",
+      "ts": 1798336954000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "分析：美联储面临接受高通胀或加息压制需求的抉择，美国通胀或从2%中枢升至3%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151351",
+      "ts": 1798336888994,
+      "source": "TechFlow 快訊"
+    },
+    {
       "title": "慢雾余弦：某多链批量盗币事件或涉及钱包安全问题，建议排查iPhone用户共性",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151350",
       "ts": 1798336752987,
@@ -1554,46 +1620,16 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "中国11月规模以上工业企业利润年率 4.9%，前值20.10%。",
-      "url": "https://flash.jin10.com/detail/20261227093111561800",
-      "ts": 1798335071000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "国家统计局： 1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。",
-      "url": "https://flash.jin10.com/detail/20261227093037296800",
-      "ts": 1798335037000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "中国11月今年迄今规模以上工业企业利润年率 14.8%，前值16.00%。",
-      "url": "https://flash.jin10.com/detail/20261227093024790800",
-      "ts": 1798335024000,
-      "source": "金十快訊"
-    },
-    {
       "title": "OpenAI Codex产品负责人：Plus额度重置已完成，明天还将进行一次节日特别重置",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151344",
       "ts": 1798334831174,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【长三角铁路元旦假期预计发送旅客超1650万人次】金十数据12月27日讯，元旦假期临近，铁路出行持续升温。从国铁上海局了解到，长三角铁路2027年元旦假期运输期限自2026年12月31日起至2027年1月4日止，共5天。这期间长三角铁路预计发送旅客超1650万人次，日均发送旅客超330万人次。",
-      "url": "https://flash.jin10.com/detail/20261227092709963800",
-      "ts": 1798334829000,
-      "source": "金十快訊"
-    },
-    {
       "title": "某巨鲸过去两个月持续将BTC换仓ETH，累计买入22万枚ETH",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151343",
       "ts": 1798334744750,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "OpenAICodex产品负责人：Plus的重置有点卡住了，不过现在已经完成了。明天还有一次，是为庆祝节日准备的。",
-      "url": "https://flash.jin10.com/detail/20261227092452359800",
-      "ts": 1798334692000,
-      "source": "金十快訊"
     },
     {
       "title": "分析师：SK海力士HBME4量产并非大批量出货，更像提供商用样品",
@@ -1605,42 +1641,6 @@
       "title": "分析：美国M2规模升至23.62万亿美元新高，黄金与美债表现差距持续收窄",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151341",
       "ts": 1798334570791,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【我国成功发射吉利星座07组卫星】金十数据12月27日讯，北京时间2026年12月27日8时51分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。此次任务是捷龙三号运载火箭的第13次飞行。",
-      "url": "https://flash.jin10.com/detail/20261227091711268800",
-      "ts": 1798334231000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151340",
-      "ts": 1798333960653,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Dragonfly合伙人复盘2026年加密预测：可判定项目准确率约75%，BTC和黑客损失预测失准",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151339",
-      "ts": 1798333912101,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Manta Network：Manta Pacific区块生产和RPC服务均已恢复",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151338",
-      "ts": 1798333808915,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Kyle Samani继续向交易平台转入SOL，自11月28日已累计转出191万枚",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151337",
-      "ts": 1798333626485,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "韩股2026年盘点：涨跌反转上演“过山车”，下半年暴跌几乎抹平年内涨幅",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151336",
-      "ts": 1798331885341,
       "source": "TechFlow 快訊"
     }
   ],
@@ -14960,7 +14960,7 @@
       "total7d": 8892526626.01,
       "total30d": 51372140857.590004
     },
-    "tvlUsd": null
+    "tvlUsd": 2674913408
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15111,7 +15111,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15123,27 +15123,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
-      "latestDate": "2026-12-25"
+      "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798336833109,
-      "source": "公告多來源：The Block／Cointelegraph／SEC 監管／Binance 公告／OKX 公告／Solana 治理／Uniswap 治理",
+      "fetchedAt": 1798338616079,
+      "source": "公告多來源：Cointelegraph／The Block／SEC 監管／Uniswap 治理／OKX 公告／Binance 公告／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15155,23 +15155,22 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798336776677
+      "latestTs": 1798338589039
     },
     "cryptoNews": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
         "TechFlow 快訊": 15,
-        "金十快訊": 14,
-        "金十快訊・重要": 1
+        "金十快訊": 15
       },
-      "latestTs": 1798336752987,
+      "latestTs": 1798338528709,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15184,7 +15183,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "經濟日曆累積合併",
       "count": 1148,
       "stale": false,
@@ -15195,19 +15194,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798336833109,
+      "fetchedAt": 1798338616079,
       "source": "Solana status",
       "count": 1,
       "stale": false
