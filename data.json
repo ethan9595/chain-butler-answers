@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798347609102,
+  "publishedAt": 1798349476638,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.27352680569412,
-    "ethPct": 10.772383217916177,
-    "totalMcapUsd": 1787200254454.087,
-    "totalMcapChange24hPct": -4.158667129733764
+    "btcPct": 55.27921961525456,
+    "ethPct": 10.773073224093025,
+    "totalMcapUsd": 1788566265007.0369,
+    "totalMcapChange24hPct": -2.538589213796431
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798347572561,
+      "ts": 1798349396348,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,60 @@
   ],
   "cryptoNews": [
     {
+      "title": "【中东液化天然气运输量回升至危机前水平的50%】金十数据12月27日讯，据日经新闻报道，随着霍尔木兹海峡的原油和液化天然气运输逐步恢复，全球能源供应正从中东危机引发的瓶颈中逐步恢复。中东石油供应量已恢复至美国对伊朗开战前的水平，液化天然气运输量则达到危机前水平的50%。欧洲研究公司Kpler的报告显示，11月共有44艘液化天然气运输船通过霍尔木兹海峡，这是自伊朗战争导致几乎所有航运交通中断以来的最高纪录。自9月以来，通过该海峡的船只数量持续增加。这一趋势延续至本月，截至12月20日，已有36艘运输船通过该海峡。Kpler首席分析师Go Katayama预计，明年全球LNG供应量将增长约10%，达到4.644亿吨。随着卡塔尔出口恢复以及美国新建LNG设施陆续投产，他表示：“到2027年第四季度，供应增长将超过需求增长。”",
+      "url": "https://flash.jin10.com/detail/20261227132914421800",
+      "ts": 1798349354000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Vitalik谈超级智能风险：应加快开源防御技术建设，放慢前沿实验室研发速度",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151364",
+      "ts": 1798348701013,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【银川至巴彦浩特铁路明日建成通车】金十数据12月27日讯，从国铁兰州局获悉，银川至巴彦浩特铁路（以下简称“银巴铁路”）将于12月28日建成通车，阿拉善盟盟府巴彦浩特接入全国快速铁路网，为边疆地区高质量发展注入新动能。",
+      "url": "https://flash.jin10.com/detail/20261227131531141800",
+      "ts": 1798348531000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "SK海力士暗盘拉升，此前声明开始量产下一代八层HBM4E芯片",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151363",
+      "ts": 1798348409690,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "黄金投资者周报上新！",
+      "url": "https://flash.jin10.com/detail/20261227131202237800",
+      "ts": 1798348322000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【央行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%】金十数据12月27日讯，11月末，长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%。其中，人民币存款余额90.03万亿元，同比增长8%；外币存款余额4580亿美元，同比增长12.2%。11月末，长三角地区本外币各项贷款余额81.37万亿元，同比增长6.7%。其中，人民币贷款余额80.32万亿元，同比增长6.6%；外币贷款余额1575亿美元，同比增长27.9%。",
+      "url": "https://flash.jin10.com/detail/20261227131111034800",
+      "ts": 1798348271000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "马斯克：Grok4.8在多项基准测试中已经优于Neon",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151362",
+      "ts": 1798348198376,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【全球最大盐穴压缩空气储能项目首台机组启动成功】金十数据12月27日讯，据中国电建消息，日前，中国电建投资建设的肥城2×300兆瓦盐穴压缩空气储能电站项目首台机组整组启动一次成功，标志着中国电建在高参数盐穴压缩空气储能技术路线上取得关键突破，为我国盐穴压缩空气储能规模化、商业化发展提供了可复制、可推广的工程示范。肥城2×300兆瓦（一期）盐穴压缩空气储能电站项目是目前全球储能规模最大、运行压力最高、全水介质储热温度最高的盐穴压缩空气储能电站项目。",
+      "url": "https://flash.jin10.com/detail/20261227125951563800",
+      "ts": 1798347591000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "马斯克：SpaceX和特斯拉的高性能软件全部使用C/C++编写，另有少量Rust。",
+      "url": "https://flash.jin10.com/detail/20261227125859224800",
+      "ts": 1798347539000,
+      "source": "金十快訊"
+    },
+    {
       "title": "【海关总署、海南省召开署省会商会议推动海南自贸港高水平开放高质量发展】金十数据12月27日讯，12月24日，海关总署、海南省召开第十次署省会商会议，深入学习贯彻习近平总书记关于海南自由贸易港建设的重要讲话、重要指示精神，总结海南自由贸易港封关运作一周年工作成效，梳理盘点第九次署省会商会议议定事项落实情况，结合海关职责任务，研究谋划高标准建设海南自由贸易港的工作举措。海关总署署长孙梅君、海南省省长刘小明出席会议并讲话，海关总署副署长张宝峰，海南省副省长谢京、杨国强参加。",
       "url": "https://flash.jin10.com/detail/20261227123850702800",
       "ts": 1798346330000,
@@ -1536,42 +1590,6 @@
       "source": "金十快訊"
     },
     {
-      "title": "【黎真主党确认参谋长在以色列袭击中丧生】黎巴嫩真主党：参谋长阿布·伊萨在以色列针对黎巴嫩山的袭击中丧生。",
-      "url": "https://flash.jin10.com/detail/20261227120500861800",
-      "ts": 1798344300000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "85折·解锁VIP黄金冰山预警！",
-      "url": "https://flash.jin10.com/detail/20261227120131335800",
-      "ts": 1798344091000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【法国雷诺因起火风险要求逾千辆电动汽车停驶】金十数据12月27日讯，据法国商业调频电视台26日报道，法国汽车制造商雷诺集团因车辆零部件存在缺陷、可能引发电机起火，已要求1152辆阿尔派A390电动汽车停止行驶。据介绍，该车型后部驱动电机逆变器存在缺陷，可能导致电机过热。由于无法排除起火风险，雷诺集团要求相关车主停止使用车辆，目前正努力为受影响车主寻求解决方案。相关车主已于24日和25日收到停驶通知。",
-      "url": "https://flash.jin10.com/detail/20261227114835945800",
-      "ts": 1798343315000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "一周展望：美联储纪要聚焦加息分歧，俄乌停火窗口迎考验！跨年周暗藏大波动？",
-      "url": "https://flash.jin10.com/detail/20261227114722885800",
-      "ts": 1798343242000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【韩国央行公布明年政策路线图 首次提及“AI网络攻击”风险】金十数据12月27日讯，韩国央行27日发布《2027年货币信用政策运行方向》报告，报告中央行首次从金融稳定角度，将近期逐渐显现的AI网络攻击风险列为需要关注的问题。报告提出：“为应对利用AI实施的网络攻击日益智能化和多样化，将对包括韩国央行金融网络在内的核心支付结算网络IT基础设施采取多重防护措施，增强系统韧性。”自2021年以来，韩国央行每年都会在年度报告中提及AI，但此前主要将其作为研究课题或分析工具加以讨论。近期，针对计算机网络的AI攻击持续发生，金融领域也已出现实际损失。此外，随着AI技术不断进步，市场也开始担忧，AI可能冲击构成现有金融体系基础的密码加密系统。与此同时，此前从2023年起连续纳入年度报告、直至去年仍有提及的稳定币，在这份报告中不再出现。取而代之的是，报告提出要为商业化“存款代币”和机构数字货币奠定基础。存款代币是指将银行存款转换为数字代币的形式。",
-      "url": "https://flash.jin10.com/detail/20261227114640021800",
-      "ts": 1798343200000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【韩国央行释放缓和货币紧缩立场信号 5月来首次不再提及“加息”】金十数据12月27日讯，韩国央行27日发布《2027年货币信用政策运行方向》报告，在谈及明年基准利率政策时报告中表示：“将综合考虑物价和经济增长走势、金融稳定状况，以及国内外风险因素，决定基准利率，以确保通胀率在中期内稳定回归目标水平。”与韩国央行9月发布的半年期《货币信用政策报告》，以及11月宣布加息后公布的《货币政策方向决议声明》相比，这一表述有所缓和。9月报告和11月决议声明在谈及基准利率走向时均表示：“将密切关注物价和经济走势、金融稳定状况及其他因素，并决定进一步加息的时机和步伐。”自5月发布暗示基准利率可能上调的《货币政策方向决议声明》以来，这是韩国央行货币政策委员会首次在货币政策决议文件中省略“加息”一词。",
-      "url": "https://flash.jin10.com/detail/20261227114329321800",
-      "ts": 1798343009000,
-      "source": "金十快訊"
-    },
-    {
       "title": "分析：苹果、伯克希尔已成为AI交易对冲标的",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151358",
       "ts": 1798340267361,
@@ -1623,24 +1641,6 @@
       "title": "天桥资本创始人：矿工投降不是比特币“死亡螺旋”，而是市场出清与底部重建过程",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151349",
       "ts": 1798336662702,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "分析：BTC连续50天低于比特币彩虹图最低“比特币已死”区间",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151348",
-      "ts": 1798336041344,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "a16z Frontier申请赎回的510,227枚HYPE已到账，暂未转移或卖出",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151347",
-      "ts": 1798335943181,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "ethrex发布v35.0.0：以太坊完整主网节点仅需170 GiB",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151346",
-      "ts": 1798335722945,
       "source": "TechFlow 快訊"
     }
   ],
@@ -14960,7 +14960,7 @@
       "total7d": 8892526626.01,
       "total30d": 51372140857.590004
     },
-    "tvlUsd": 2678194542
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15111,7 +15111,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15123,27 +15123,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798347609102,
-      "source": "公告多來源：Cointelegraph／Binance 公告／The Block／OKX 公告／Uniswap 治理／SEC 監管／Solana 治理",
+      "fetchedAt": 1798349476638,
+      "source": "公告多來源：Binance 公告／The Block／OKX 公告／Cointelegraph／Solana 治理／Uniswap 治理／SEC 監管",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15155,23 +15155,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798347572561
+      "latestTs": 1798349396348
     },
     "cryptoNews": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 13,
+        "金十快訊": 14,
         "TechFlow 快訊": 15,
-        "金十快訊・重要": 2
+        "金十快訊・重要": 1
       },
-      "latestTs": 1798346330000,
+      "latestTs": 1798349354000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15184,7 +15184,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "經濟日曆累積合併",
       "count": 1148,
       "stale": false,
@@ -15195,19 +15195,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798347609102,
+      "fetchedAt": 1798349476638,
       "source": "Solana status",
       "count": 1,
       "stale": false
