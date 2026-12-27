@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798365823439,
+  "publishedAt": 1798367602628,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.39291128687288,
-    "ethPct": 10.806595219417423,
-    "totalMcapUsd": 1801433696162.7297,
-    "totalMcapChange24hPct": -1.9520600899721223
+    "btcPct": 55.446072408566714,
+    "ethPct": 10.790463223630617,
+    "totalMcapUsd": 1804755290534.438,
+    "totalMcapChange24hPct": -1.4138720970599858
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798365639759,
+      "ts": 1798367400296,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,54 @@
   ],
   "cryptoNews": [
     {
+      "title": "【马斯克发出警告：数字超级智能将在明年超越几乎所有人类】金十数据12月27日讯，美国特斯拉首席执行官马斯克近日在社交平台上发文称，到2027年，数字超级智能将在所有方面超越几乎所有人类。这一表态是他在回应麻省理工学院物理学家泰格马克的相关言论时作出的。泰格马克表示，随着人工智能在数学和编程领域持续进步，系统或可加速自我改进，形成迭代速度不断加快的循环。他接触的多家人工智能公司内部人士认为，人类最早可能在2027年失去对人工智能的控制。马斯克今年1月在瑞士达沃斯世界经济论坛上曾表示，人工智能可能在2026年底或最迟2027年变得比任何单个个体都更聪明，并预计到2030年或2031年，人工智能将超越人类整体智能的总和。不过，也有业内人士对这一观点持保留态度。OpenAI联合创始人安德烈·卡帕西认为，真正成熟的智能体“像员工一样工作”仍需约十年；谷歌DeepMind首席执行官哈萨比斯则预计，具备人类全部认知能力的系统可能要到2030年前后才有望出现。",
+      "url": "https://flash.jin10.com/detail/20261227182324544800",
+      "ts": 1798367004000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "分析师Darkfost公开质疑Jupiter团队：DAO停滞与JUP低迷不应由社区背锅",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151380",
+      "ts": 1798366753401,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "市场消息：德国希望其下一代“金牛座Neo”巡航导弹能够摆脱对美国发动机的依赖。",
+      "url": "https://flash.jin10.com/detail/20261227181853042800",
+      "ts": 1798366733000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【开拓药业：自研KX-826酊1.0%治疗中国成年男性雄激素脱发新药上市申请获CDE受理】金十数据12月27日讯，开拓药业发布公告称，其自主研发、潜同类首创的KX-826酊1.0%治疗中国成年男性雄激素脱发的新药上市申请（「NDA」），已于2026年12月24日获中国国家药品监督管理局（「NMPA」）药品审评中心（「CDE」）受理。此次新药上市申请主要基于一项关键性III期临床试验，以及其他必要条件，包括长达一年的长期安全性的临床试验以及B类药品生产许可证。",
+      "url": "https://flash.jin10.com/detail/20261227181807421800",
+      "ts": 1798366687000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【韩国超六成录取生放弃半导体专业】金十数据12月27日讯，据韩国《中央日报》报道，韩国钟路学园27日称，在2027学年延世大学和高丽大学半导体合作专业的103名首批合格者中，有62人(60.2%)未进行注册。放弃注册率较2026学年的59.2%上升了1.0个百分点，创下2024学年以来的近4年来的最高水平。三星电子合作专业延世大学系统半导体工程专业在首批75名录取生中，有41人(54.7%)放弃了入学。SK海力士合作专业高丽大学半导体工程系，在首批28名录取者中，有21人(75.0%)未完成注册。相当于4名录取者中有3人放弃了注册。不仅是半导体，其他大型企业合作专业的退学现象也十分突出。韩国招生界分析指出，与毕业后与大型企业就业挂钩的合作专业相比，选择医学类或首尔大学的考生依然很多。钟路学园代表林成浩表示：“半导体合同专业的退学原因推测为医学类专业及首尔大学重复录取，看来对医学院的偏好现象依然持续，而非大企业合作专业。”",
+      "url": "https://flash.jin10.com/detail/20261227181209921800",
+      "ts": 1798366329000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "乌克兰武装力量总参谋部：乌克兰国防军在一周内摧毁了6495架敌方攻击无人机。",
+      "url": "https://flash.jin10.com/detail/20261227180615222800",
+      "ts": 1798365975000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "以色列防长利伯曼：仅在过去一周内，我们就已在加沙地带消灭了约30名武装分子，其中包括哈马斯在约旦河西岸行动的负责人、黎巴嫩真主党的参谋长，以及在叙利亚的另一名武装分子。",
+      "url": "https://flash.jin10.com/detail/20261227180146289800",
+      "ts": 1798365706000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "以色列防长利伯曼：以色列将继续以铁腕手段毫不留情地打击敌人；坐等敌人先发制人的时代已经结束。",
+      "url": "https://flash.jin10.com/detail/20261227180052642800",
+      "ts": 1798365652000,
+      "source": "金十快訊"
+    },
+    {
       "title": "以色列防长利伯曼：我们将在各条战线采取行动，防止我们的敌人恢复元气、积聚力量，并卷土重来威胁以色列。",
       "url": "https://flash.jin10.com/detail/20261227180021223800",
       "ts": 1798365621000,
@@ -1512,58 +1560,16 @@
       "source": "金十快訊"
     },
     {
-      "title": "【中信建投：2027年开年有望呈现“低量筑底后的结构性修复”】金十数据12月27日讯，中信建投研报指出，2027年开年有望呈现“低量筑底后的结构性修复”，但当前美债利率更高、外部约束更强，修复更可能体现为指数震荡与结构分化，而非全面暴涨；若年末继续缩量，则要预防年前弱、年后补跌的可能风险。当前市场轮动快、追高性价比低，行业配置宜采用“底仓+逢低+主题”的三层结构。整体上，用红利底仓降低组合波动，用消费和科技逢低增强收益，用跨年主题提供弹性。行业重点关注：银行、公用事业、交通运输、食品饮料、美容护理、国产算力、半导体设备材料，主题关注：稀土永磁、商业航天、脑机接口、具身智能、网络安全、量子密码等。",
-      "url": "https://flash.jin10.com/detail/20261227172717712800",
-      "ts": 1798363637000,
-      "source": "金十快訊"
-    },
-    {
       "title": "三个新地址9小时内从Coinbase提出27.34万枚VVV，价值约900万美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151379",
       "ts": 1798363596505,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【《中国国家资产负债表2026》新书发布】金十数据12月27日讯，12月26日，《中国国家资产负债表2026》新书发布暨存量经济理论研讨会在北京举行。本书研究发现，2012—2025年，我国社会总资产由751.9万亿元增加至2357.0万亿元，期末规模为期初的3.13倍，年均复合增长率为9.2%；社会净资产即国民财富由325.4万亿元增加至771.5万亿元，期末规模为期初的2.37倍，年均复合增长率为6.9%。尤其值得关注的是，我国政府部门净资产由134.7万亿元增加至264.0万亿元，占国民财富的比重达34.2%。",
-      "url": "https://flash.jin10.com/detail/20261227172519514800",
-      "ts": 1798363519000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【冀中能源：收到河北证监局行政处罚事先告知书】金十数据12月27日讯，冀中能源公告，12月27日，公司、公司股东峰峰集团及当事人收到河北证监局下发的《行政处罚事先告知书》。经查明，冀中能源未按规定及时披露关联方峰峰集团非经营性资金占用事项，导致其2025年半年度报告、2025年年度报告存在重大遗漏。河北证监局拟决定：对冀中能源责令改正，给予警告，并处以300万元罚款；对峰峰集团给予警告，并处以300万元罚款；对闫云胜、孟宪营、张文成给予警告，并处以相应罚款。",
-      "url": "https://flash.jin10.com/detail/20261227172011965800",
-      "ts": 1798363211000,
-      "source": "金十快訊"
-    },
-    {
       "title": "分析师：比特币熊市持续时间刷新历史纪录，但整体周期仍与往年相似",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151378",
       "ts": 1798362779413,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "英韧科技股份有限公司上交所科创板IPO审核状态变更为已问询。",
-      "url": "https://flash.jin10.com/detail/20261227170528673800",
-      "ts": 1798362328000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "商务部：对美两起贸易壁垒调查已如期完成",
-      "url": "https://flash.jin10.com/detail/20261227170400616800",
-      "ts": 1798362240000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【环球时报：应该有更多公司站出来抵制Anthropic】金十数据12月27日讯，环球时报评论称，近日，多家中国公司接连出手，对美国人工智能企业Anthropic进行抵制，禁止后者使用相关成果。海外开发者也纷纷响应。为什么中国企业要抵制？因为Anthropic的所作所为，早已超出商业竞争的边界。它一边从全球搜罗大量图书、切脊扫描、销毁纸本，一边又发布迄今最严格的安全护栏，拦截外界借助Claude开展预训练研究，甚至对中国用户实施无差别访问限制。这实际上就是一边大肆攫取人类知识成果，一边把自己的模型变成封闭堡垒。这种自私、贪婪和双重标准的行为，毫无疑问会引发众怒。Anthropic这个怪胎之所以会在美国的土地上诞生，就是一些人默许放纵的结果。美国政客和一些媒体整日大谈“自由”“安全”，动辄对其他国家和企业无理干涉打压，然而像Anthropic这样公然系统性地掠夺和销毁人类知识的行为，他们连半个“不”字也说不出来。一些舆论早就指出，美国国会与Anthropic是穿一条裤子的，媒体精英与科技巨头为了垄断资本利益形成合谋，政客和媒体充当资本的打手，这样的猜测不是空穴来风。",
-      "url": "https://flash.jin10.com/detail/20261227165930138800",
-      "ts": 1798361970000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【益方生物：签订诺美昔替尼商业化合作协议 获2.5亿元首付款及最高12.45亿元里程碑款项】金十数据12月27日讯，益方生物公告称，公司近日与江苏先声药业签订《D-2570商业权益合作协议》，授予其在中国大陆地区商业化诺美昔替尼(D-2570)的独家权益，公司将获得2.50亿元首付款，以及合计不超过12.45亿元的研发里程碑、技术转移里程碑及销售里程碑款项。同时，公司与先声药业签订《独家许可和合作协议》，独家许可其在香港、澳门及台湾地区开发、制造、商业化诺美昔替尼(D-2570)，公司将获得5,000万元首付款及阶梯式特许权使用费。诺美昔替尼(D-2570)为公司自主研发的靶向TYK2口服选择性抑制剂，用于治疗银屑病等自身免疫性疾病，目前正在进行注册性三期临床研究。本次交易不构成关联交易及重大资产重组。",
-      "url": "https://flash.jin10.com/detail/20261227165234745800",
-      "ts": 1798361554000,
-      "source": "金十快訊"
     },
     {
       "title": "某鲸鱼BTC多头连续3次亏损756万美元，转战美股后已浮盈146万美元",
@@ -1636,92 +1642,9 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151366",
       "ts": 1798351855547,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "PlatON：目前已销毁27.48亿枚LAT，资产追回仍在进行",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151365",
-      "ts": 1798351154860,
-      "source": "TechFlow 快訊"
     }
   ],
   "econ": [
-    {
-      "title": "日本 Large Retailer Sales",
-      "country": "日本",
-      "ts": 1798415400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "2%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "日本 Retail Trade 年率",
-      "country": "日本",
-      "ts": 1798415400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "2.7%",
-      "previous": "3.6%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "日本 Retail Trade s.a 月率",
-      "country": "日本",
-      "ts": 1798415400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "1.8%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 Housing Price Index 月率",
-      "country": "美國",
-      "ts": 1798552800000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "-0.1%",
-      "previous": "0%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國消費者信心指數",
-      "country": "美國",
-      "ts": 1798556400000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "—",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "瑞士 ZEW Survey – Expectations",
-      "country": "瑞士",
-      "ts": 1798621200000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "—",
-      "previous": "2.3",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 Chicago PMI",
-      "country": "美國",
-      "ts": 1798641900000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "56.6",
-      "previous": "57.4",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
     {
       "title": "美國 FOMC Meeting Minutes",
       "country": "美國",
@@ -1732,28 +1655,6 @@
       "previous": "—",
       "actual": "—",
       "source": "公開週曆（金十口徑整理）"
-    },
-    {
-      "title": "中國製造業PMI",
-      "country": "中國",
-      "ts": 1798680600000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "49.4",
-      "previous": "49.4",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國當周初請失業金人數",
-      "country": "美國",
-      "ts": 1798723800000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "185",
-      "previous": "181",
-      "actual": "—",
-      "source": "FXStreet 日曆"
     },
     {
       "title": "中國製造業PMI",
@@ -2302,6 +2203,105 @@
       "star": 5,
       "forecast": "—",
       "previous": "23.9",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "加拿大失業率",
+      "country": "加拿大",
+      "ts": 1799415000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "6.4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Average Hourly Earnings 月率",
+      "country": "美國",
+      "ts": 1799415000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "0.2%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Average Hourly Earnings 年率",
+      "country": "美國",
+      "ts": 1799415000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "3%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Labor Force Participation Rate",
+      "country": "美國",
+      "ts": 1799415000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "61.8%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國非農就業人數變化",
+      "country": "美國",
+      "ts": 1799415000000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "-6",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 U6 Underemployment Rate",
+      "country": "美國",
+      "ts": 1799415000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "7.5%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國失業率",
+      "country": "美國",
+      "ts": 1799415000000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "4%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Michigan Consumer Expectations Index",
+      "country": "美國",
+      "ts": 1799420400000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "—",
+      "previous": "58.7",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 Michigan Consumer Sentiment Index",
+      "country": "美國",
+      "ts": 1799420400000,
+      "impact": "高",
+      "star": 5,
+      "forecast": "—",
+      "previous": "56.4",
       "actual": "—",
       "source": "FXStreet 日曆"
     }
@@ -11646,6 +11646,39 @@
       "source": "公開週曆（金十口徑整理）"
     },
     {
+      "title": "日本 BOJ Summary of Opinions",
+      "country": "日本",
+      "ts": 1798415400000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "日本 Prelim Industrial Production m/m",
+      "country": "日本",
+      "ts": 1798415400000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "1.3%",
+      "previous": "-1.6%",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "日本零售銷售",
+      "country": "日本",
+      "ts": 1798415400000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "2.7%",
+      "previous": "3.6%",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
       "title": "日本 BoJ Summary of Opinions",
       "country": "日本",
       "ts": 1798415400000,
@@ -11712,28 +11745,6 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "日本 Prelim Industrial Production m/m",
-      "country": "日本",
-      "ts": 1798415400000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "1.3%",
-      "previous": "-1.6%",
-      "actual": "—",
-      "source": "公開週曆（金十口徑整理）"
-    },
-    {
-      "title": "日本零售銷售",
-      "country": "日本",
-      "ts": 1798415400000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "2.7%",
-      "previous": "3.6%",
-      "actual": "—",
-      "source": "公開週曆（金十口徑整理）"
-    },
-    {
       "title": "英國 Bank Holiday",
       "country": "英國",
       "ts": 1798444800000,
@@ -11772,21 +11783,10 @@
       "ts": 1798464600000,
       "impact": "低",
       "star": 2,
-      "forecast": "—",
-      "previous": "-150.3$",
+      "forecast": "-145.7B",
+      "previous": "-149.5B",
       "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 Wholesale Inventories",
-      "country": "美國",
-      "ts": 1798464600000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "0.5%",
-      "previous": "1%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
+      "source": "公開週曆（金十口徑整理）"
     },
     {
       "title": "美國 Prelim Wholesale Inventories m/m",
@@ -11798,6 +11798,17 @@
       "previous": "0.9%",
       "actual": "—",
       "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "美國 Wholesale Inventories",
+      "country": "美國",
+      "ts": 1798464600000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "0.5%",
+      "previous": "1%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
     },
     {
       "title": "美國 Dallas Fed Manufacturing Business Index",
@@ -11943,28 +11954,6 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "美國 Housing Price Index 月率",
-      "country": "美國",
-      "ts": 1798552800000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "-0.1%",
-      "previous": "0%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國 S&P/Case-Shiller Home Price Indices 年率",
-      "country": "美國",
-      "ts": 1798552800000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "2.4%",
-      "previous": "2.6%",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
       "title": "美國 HPI m/m",
       "country": "美國",
       "ts": 1798552800000,
@@ -11985,6 +11974,28 @@
       "previous": "2.6%",
       "actual": "—",
       "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "美國 Housing Price Index 月率",
+      "country": "美國",
+      "ts": 1798552800000,
+      "impact": "中",
+      "star": 3,
+      "forecast": "-0.1%",
+      "previous": "0%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "美國 S&P/Case-Shiller Home Price Indices 年率",
+      "country": "美國",
+      "ts": 1798552800000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "2.4%",
+      "previous": "2.6%",
+      "actual": "—",
+      "source": "FXStreet 日曆"
     },
     {
       "title": "美國消費者信心指數",
@@ -12009,6 +12020,17 @@
       "source": "FXStreet 日曆"
     },
     {
+      "title": "美國 API Weekly Statistical Bulletin",
+      "country": "美國",
+      "ts": 1798579800000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
       "title": "美國 API Weekly Crude Oil Stock",
       "country": "美國",
       "ts": 1798579800000,
@@ -12020,13 +12042,13 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "美國 API Weekly Statistical Bulletin",
-      "country": "美國",
-      "ts": 1798579800000,
+      "title": "英國 Nationwide HPI m/m",
+      "country": "英國",
+      "ts": 1798614000000,
       "impact": "低",
       "star": 2,
       "forecast": "—",
-      "previous": "—",
+      "previous": "-0.2%",
       "actual": "—",
       "source": "公開週曆（金十口徑整理）"
     },
@@ -12053,28 +12075,6 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "英國 Nationwide HPI m/m",
-      "country": "英國",
-      "ts": 1798614000000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "—",
-      "previous": "-0.2%",
-      "actual": "—",
-      "source": "公開週曆（金十口徑整理）"
-    },
-    {
-      "title": "瑞士 KOF Leading Indicator",
-      "country": "瑞士",
-      "ts": 1798617600000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "105.6",
-      "previous": "106.1",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
       "title": "瑞士 KOF Economic Barometer",
       "country": "瑞士",
       "ts": 1798617600000,
@@ -12093,6 +12093,39 @@
       "star": 2,
       "forecast": "3.7%",
       "previous": "4.1%",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "瑞士 KOF Leading Indicator",
+      "country": "瑞士",
+      "ts": 1798617600000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "105.6",
+      "previous": "106.1",
+      "actual": "—",
+      "source": "FXStreet 日曆"
+    },
+    {
+      "title": "歐元區 M3 Money Supply y/y",
+      "country": "歐元區",
+      "ts": 1798621200000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "3.5%",
+      "previous": "3.6%",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "歐元區 Private Loans y/y",
+      "country": "歐元區",
+      "ts": 1798621200000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "3.1%",
+      "previous": "3.1%",
       "actual": "—",
       "source": "公開週曆（金十口徑整理）"
     },
@@ -12141,28 +12174,6 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "歐元區 M3 Money Supply y/y",
-      "country": "歐元區",
-      "ts": 1798621200000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "3.5%",
-      "previous": "3.6%",
-      "actual": "—",
-      "source": "公開週曆（金十口徑整理）"
-    },
-    {
-      "title": "歐元區 Private Loans y/y",
-      "country": "歐元區",
-      "ts": 1798621200000,
-      "impact": "低",
-      "star": 2,
-      "forecast": "3.1%",
-      "previous": "3.1%",
-      "actual": "—",
-      "source": "公開週曆（金十口徑整理）"
-    },
-    {
       "title": "美國 MBA Mortgage Applications",
       "country": "美國",
       "ts": 1798632000000,
@@ -12188,12 +12199,12 @@
       "title": "美國 Chicago PMI",
       "country": "美國",
       "ts": 1798641900000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "56.6",
+      "impact": "低",
+      "star": 2,
+      "forecast": "56.1",
       "previous": "57.4",
       "actual": "—",
-      "source": "FXStreet 日曆"
+      "source": "公開週曆（金十口徑整理）"
     },
     {
       "title": "美國原油庫存",
@@ -12202,9 +12213,9 @@
       "impact": "低",
       "star": 2,
       "forecast": "—",
-      "previous": "0.828",
+      "previous": "0.8M",
       "actual": "—",
-      "source": "FXStreet 日曆"
+      "source": "公開週曆（金十口徑整理）"
     },
     {
       "title": "美國 EIA Distillate Stocks Change",
@@ -12276,12 +12287,12 @@
       "title": "中國製造業PMI",
       "country": "中國",
       "ts": 1798680600000,
-      "impact": "高",
-      "star": 5,
-      "forecast": "49.4",
+      "impact": "低",
+      "star": 2,
+      "forecast": "49.3",
       "previous": "49.4",
       "actual": "—",
-      "source": "FXStreet 日曆"
+      "source": "公開週曆（金十口徑整理）"
     },
     {
       "title": "中國 Non-Manufacturing PMI",
@@ -12317,6 +12328,17 @@
       "source": "FXStreet 日曆"
     },
     {
+      "title": "美國當周初請失業金人數",
+      "country": "美國",
+      "ts": 1798723800000,
+      "impact": "低",
+      "star": 2,
+      "forecast": "189K",
+      "previous": "181K",
+      "actual": "—",
+      "source": "公開週曆（金十口徑整理）"
+    },
+    {
       "title": "美國 Continuing Jobless Claims",
       "country": "美國",
       "ts": 1798723800000,
@@ -12324,17 +12346,6 @@
       "star": 2,
       "forecast": "—",
       "previous": "1.652",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
-      "title": "美國當周初請失業金人數",
-      "country": "美國",
-      "ts": 1798723800000,
-      "impact": "中",
-      "star": 3,
-      "forecast": "185",
-      "previous": "181",
       "actual": "—",
       "source": "FXStreet 日曆"
     },
@@ -12367,9 +12378,9 @@
       "impact": "低",
       "star": 2,
       "forecast": "—",
-      "previous": "-101",
+      "previous": "-101B",
       "actual": "—",
-      "source": "FXStreet 日曆"
+      "source": "公開週曆（金十口徑整理）"
     },
     {
       "title": "中國 New Year's Day",
@@ -12427,17 +12438,6 @@
       "source": "FXStreet 日曆"
     },
     {
-      "title": "英國 New Year's Day",
-      "country": "英國",
-      "ts": 1798761600000,
-      "impact": "低",
-      "star": 1,
-      "forecast": "—",
-      "previous": "—",
-      "actual": "—",
-      "source": "FXStreet 日曆"
-    },
-    {
       "title": "日本 Bank Holiday",
       "country": "日本",
       "ts": 1798761600000,
@@ -12447,6 +12447,17 @@
       "previous": "—",
       "actual": "—",
       "source": "公開週曆（金十口徑整理）"
+    },
+    {
+      "title": "英國 New Year's Day",
+      "country": "英國",
+      "ts": 1798761600000,
+      "impact": "低",
+      "star": 1,
+      "forecast": "—",
+      "previous": "—",
+      "actual": "—",
+      "source": "FXStreet 日曆"
     },
     {
       "title": "中國 Bank Holiday",
@@ -15285,12 +15296,8 @@
       "total7d": 863378,
       "total30d": 6042704
     },
-    "volume": {
-      "total24h": 817330198,
-      "total7d": 8892526626.01,
-      "total30d": 51372140857.590004
-    },
-    "tvlUsd": 2665776839
+    "volume": null,
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15441,10 +15448,10 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798363869766,
+      "fetchedAt": 1798367602628,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
-      "stale": true,
+      "stale": false,
       "latestDate": "2026-12-24",
       "btcLatestDate": "2026-12-24",
       "btcLagDays": 3,
@@ -15453,27 +15460,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798365823439,
-      "source": "公告多來源：Uniswap 治理／Binance 公告／Solana 治理／OKX 公告／The Block／Cointelegraph／SEC 監管",
+      "fetchedAt": 1798367602628,
+      "source": "公告多來源：Solana 治理／Binance 公告／Uniswap 治理／SEC 監管／OKX 公告／The Block／Cointelegraph",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15485,60 +15492,60 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798365639759
+      "latestTs": 1798367400296
     },
     "cryptoNews": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 2,
-        "金十快訊": 13,
-        "TechFlow 快訊": 15
+        "金十快訊": 14,
+        "TechFlow 快訊": 15,
+        "金十快訊・重要": 1
       },
-      "latestTs": 1798365621000,
+      "latestTs": 1798367004000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 59,
-        "公開週曆（金十口徑整理）": 1
+        "公開週曆（金十口徑整理）": 1,
+        "FXStreet 日曆": 59
       },
-      "latestTs": 1799415000000,
+      "latestTs": 1799420400000,
       "jin10Count": 0,
       "jin10Fetched": 0,
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "經濟日曆累積合併",
-      "count": 1178,
+      "count": 1179,
       "stale": false,
       "sourceCounts": {
-        "FXStreet 日曆": 1098,
-        "公開週曆（金十口徑整理）": 80
+        "FXStreet 日曆": 1092,
+        "公開週曆（金十口徑整理）": 87
       },
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798365823439,
+      "fetchedAt": 1798367602628,
       "source": "Solana status",
       "count": 1,
       "stale": false
