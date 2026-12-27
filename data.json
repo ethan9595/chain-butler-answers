@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798412427261,
+  "publishedAt": 1798414207301,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.42063545695154,
-    "ethPct": 10.786364464632427,
-    "totalMcapUsd": 1796602495631.527,
-    "totalMcapChange24hPct": -2.4111443507671018
+    "btcPct": 55.33966075720323,
+    "ethPct": 10.774408913683315,
+    "totalMcapUsd": 1785205662104.844,
+    "totalMcapChange24hPct": -3.065494127600817
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798412382570,
+      "ts": 1798414179567,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,72 @@
   ],
   "cryptoNews": [
     {
+      "title": "印度阿克西斯银行（Axis Bank）在提交给交易所的文件中表示，该行发现了一起网络安全事件，事件未对该行的运营或业务连续性造成影响。",
+      "url": "https://flash.jin10.com/detail/20261228072805700800",
+      "ts": 1798414085000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "BTC 跌破 49,000 美元，24 小时跌幅 0.57%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151401",
+      "ts": 1798413981909,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【特朗普发文称不会签署芯片管制法案，因为它“没有必要”且会严重损害美中关系】金十数据12月28日讯，美国总统特朗普当地时间27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。特朗普称，该法案“仅仅是为了虚张声势”，而美国已经拥有了法律使得能够采取措施保护美国制造的产品。特朗普强调：“请记住，几乎所有的芯片都是在中国台湾制造的。”特朗普最后表示，他本人不会签署该法案，因为它对美国和美国的国家安全“极其有害”。",
+      "url": "https://flash.jin10.com/detail/20261228072404891800",
+      "ts": 1798413844000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【金十数据整理：每日科技要闻速递（12月28日）】<br/><b>网络安全：</b><br/><span class=\"section-news\">1. 英国电信公司沃达丰12月22日遇网络攻击。</span><br/><span class=\"section-news\">2. Mistral在11月曾遭网络攻击，影响“沙盒”。</span><br/><span class=\"section-news\">3. 韩国海关厅：估计有86万人的数据因使用AI的黑客攻击而泄露。</span><br/><span class=\"section-news\">4. 日本政府门户网站遭黑客攻击，约30万人个人信息或外泄。</span><br/><span class=\"section-news\">5. 报道称国内多家支付机构银企直连端口被入侵，有企业出现百万级资金损失。</span><br/><b>其他：</b><br/><span class=\"section-news\">1. 谷歌Gemini限制开展密码学研究。</span><br/><span class=\"section-news\">2. SK海力士量产HBM4E芯片，以应对客户需求。</span><br/><span class=\"section-news\">3. 我国成功发射吉利星座07组卫星。</span><br/><span class=\"section-news\">4. 环球时报：应该有更多公司站出来抵制Anthropic。</span><br/><span class=\"section-news\">5. 软银5000亿美元数据中心项目融资承压，据悉旗下SB Energy暂停IPO计划。</span><br/><span class=\"section-news\">6. 亚马逊首次允许第三方AI智能体接入平台，正考虑与Meta和OpenAI洽谈合作。</span><br/><span class=\"section-news\">7. 地平线机器人：与比亚迪订立战略合作框架协议。</span><br/><span class=\"section-news\">8. 消息称台积电先进制程产能利用率飙至97%，计划2027年提价5%-10%。</span>",
+      "url": "https://flash.jin10.com/detail/20261228072143207800",
+      "ts": 1798413703000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十数据全球财经早餐 | 2026年12月28日",
+      "url": "https://flash.jin10.com/detail/20261228071604641800",
+      "ts": 1798413364000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "现货黄金向下触及3630美元/盎司，日内跌0.19%。",
+      "url": "https://flash.jin10.com/detail/20261228071550357800",
+      "ts": 1798413350000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "特朗普突然变卦！芯片出口管制法案不签也不否决",
+      "url": "https://flash.jin10.com/detail/20261228070304938800",
+      "ts": 1798412584000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "现货黄金周一开盘几无变动，现报3636.31美元/盎司。",
+      "url": "https://flash.jin10.com/detail/20261228070135230800",
+      "ts": 1798412495000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "WTI原油周一小幅高开0.17%。",
+      "url": "https://flash.jin10.com/detail/20261228070132401800",
+      "ts": 1798412492000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "纳指期货周一低开0.25%。",
+      "url": "https://flash.jin10.com/detail/20261228070044403800",
+      "ts": 1798412444000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月28日（周一）各大货币对表现",
+      "url": "https://flash.jin10.com/detail/20261228070019046800",
+      "ts": 1798412419000,
+      "source": "金十快訊"
+    },
+    {
       "title": "金十图示：2026年12月28日（周一）黄金ETF持仓报告",
       "url": "https://flash.jin10.com/detail/20261228065356441800",
       "ts": 1798412036000,
@@ -1494,70 +1560,10 @@
       "source": "金十快訊"
     },
     {
-      "title": "中国地震台网正式测定：12月28日06时11分在阿富汗发生5.1级地震，震源深度230千米。",
-      "url": "https://flash.jin10.com/detail/20261228063607463800",
-      "ts": 1798410967000,
-      "source": "金十快訊"
-    },
-    {
       "title": "SOL 突破 60 美元，24 小时涨幅 0.39%",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151400",
       "ts": 1798410789056,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "金十数据整理：昨日今晨重要新闻汇总（2026-12-28）",
-      "url": "https://flash.jin10.com/detail/20261228063149783800",
-      "ts": 1798410709000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "市场消息：美国北卡罗来纳州的西摩·约翰逊空军基地原定于周一早晨结束周末关闭状态，但该基地于周六深夜提前结束关闭，目前显示将全天开放至12月30日。该基地是F-15E战斗机的驻地。基地未说明提前开放的原因。",
-      "url": "https://flash.jin10.com/detail/20261228062321560800",
-      "ts": 1798410201000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【塞尔维亚总统候选人萨伊契奇发表胜选讲话】金十数据12月28日讯，当地时间12月27日晚，塞尔维亚“学生再次获胜”公民团体宣布，该团体推举的总统候选人拉多米尔·萨伊契奇在当天举行的总统选举中获胜。根据该团体公布的抽样计票结果，萨伊契奇获得86.6%的选票。在外交政策方面，萨伊契奇表示，塞尔维亚愿同世界主要国家开展开放对话与合作，将根据本国民众利益独立自主作出决定，恪守已经作出的承诺，并期待各方遵守达成的协议。他呼吁各国在经济、科技、教育及文化等领域加强合作。塞尔维亚前总统、前进党主席武契奇向萨伊契奇表示祝贺。",
-      "url": "https://flash.jin10.com/detail/20261228061911554800",
-      "ts": 1798409951000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争】金十数据12月28日讯，公开飞行数据显示，26日有超过20架美国空军飞机从美国多座军事基地抵达佛罗里达州，该州与古巴的最近距离约150公里。这一部署正值多方披露美国正酝酿针对古巴的行动预案之时，外界关于美国或对古巴采取军事行动的猜测持续升温。面对美国的军事威胁，古巴国家主席迪亚斯-卡内尔27日表示，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。同时，加勒比共同体（加共体）27日表示，愿作为美国和古巴之间的沟通方。美国国内则有议员和前政府官员对军事行动提出质疑，警告不要对古巴发动打击。",
-      "url": "https://flash.jin10.com/detail/20261228061731806800",
-      "ts": 1798409851000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【特朗普表示有机会“解放”古巴 称伊朗“过度高估筹码”】金十数据12月28日讯，据福克斯新闻，美国总统特朗普当地时间周日表示，美国有机会“解放古巴”，并警告称，古巴正在研制导弹和无人机。特朗普说：“他们拥有无人机，也拥有导弹，而且正在制造导弹和无人机。他们在全国各地部署了这些装备。我对此并不满意。”特朗普拒绝详细说明美国可能对古巴采取何种军事行动，也没有透露可能在何时展开行动。特朗普还谈及伊朗局势以及以色列相关事务。谈及伊朗时，特朗普警告称，伊朗正在“踏入极其危险的境地”。他说：“他们最好小心点。他们正在玩火，过度高估自己的筹码。”他表示，美国与伊朗的间接谈判仍在继续，但伊朗方面“不可靠”。谈及以色列时，特朗普表示，他支持以色列周六深夜发动的袭击。此次袭击造成黎巴嫩真主党参谋长身亡。特朗普说：“我对此没有意见。我支持这次行动。”特朗普还透露，他曾要求以色列总理埃森科特推动与叙利亚实现关系正常化。",
-      "url": "https://flash.jin10.com/detail/20261228061321231800",
-      "ts": 1798409601000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【仅需4小时08分 今起京沪高铁可“一站直达”】金十数据12月28日讯，12月28日零时起，全国铁路实行2027年一季度列车运行图，同步实施第二批列车车次变更，启用新的动车组列车车次编码体系。京沪高铁也将首次开行北京南至上海虹桥间一站直达列车4列，列车运行时间进一步压缩。",
-      "url": "https://flash.jin10.com/detail/20261228061200441800",
-      "ts": 1798409520000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十数据整理：俄乌冲突最新24小时局势跟踪（12月28日）",
-      "url": "https://flash.jin10.com/detail/20261228060236238800",
-      "ts": 1798408956000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "汇市盘初，美元指数DXY微涨0.03%，报106.16；澳元兑美元AUD/USD跌0.3%，报0.65。",
-      "url": "https://flash.jin10.com/detail/20261228060153730800",
-      "ts": 1798408913000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【美联储明年1月加息25个基点的概率为85%】金十数据12月28日讯，据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.5%，累计加息50个基点的概率为62.5%。",
-      "url": "https://flash.jin10.com/detail/20261228060114734800",
-      "ts": 1798408874000,
-      "source": "金十快訊"
     },
     {
       "title": "比特币挖矿难度下调 5.94% 至 126.67 T",
@@ -1635,12 +1641,6 @@
       "title": "SOL 突破 60 美元，24 小时跌幅 0.31%",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151387",
       "ts": 1798378407329,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Arthur Hayes：除非SHA-256被攻破，否则不会因量子计算威胁抛售比特币",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151386",
-      "ts": 1798378100444,
       "source": "TechFlow 快訊"
     }
   ],
@@ -15297,11 +15297,11 @@
       "total30d": 6042704
     },
     "volume": {
-      "total24h": 772779256,
+      "total24h": 736236401,
       "total7d": 8892526626.01,
       "total30d": 51372140857.590004
     },
-    "tvlUsd": 2697971138
+    "tvlUsd": 2697971313
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15452,7 +15452,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15464,27 +15464,27 @@
       "lagDays": 4
     },
     "mvrv": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798412427261,
-      "source": "公告多來源：Binance 公告／Solana 治理／The Block／Uniswap 治理／Cointelegraph／OKX 公告／SEC 監管",
+      "fetchedAt": 1798414207301,
+      "source": "公告多來源：Cointelegraph／Binance 公告／The Block／Uniswap 治理／Solana 治理／SEC 監管／OKX 公告",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15496,23 +15496,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798412382570
+      "latestTs": 1798414179567
     },
     "cryptoNews": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 13,
-        "金十快訊・重要": 2,
-        "TechFlow 快訊": 15
+        "金十快訊": 11,
+        "TechFlow 快訊": 15,
+        "金十快訊・重要": 4
       },
-      "latestTs": 1798412036000,
+      "latestTs": 1798414085000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15526,7 +15526,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "經濟日曆累積合併",
       "count": 1179,
       "stale": false,
@@ -15537,19 +15537,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798412427261,
+      "fetchedAt": 1798414207301,
       "source": "Solana status",
       "count": 1,
       "stale": false
