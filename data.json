@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798329665199,
+  "publishedAt": 1798331424212,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.303602519662334,
-    "ethPct": 10.752782707768755,
-    "totalMcapUsd": 1788518719539.2253,
-    "totalMcapChange24hPct": -5.374489056607752
+    "btcPct": 55.337741973762746,
+    "ethPct": 10.767988313650283,
+    "totalMcapUsd": 1794210652855.1262,
+    "totalMcapChange24hPct": -5.130795905532848
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798329632422,
+      "ts": 1798331383368,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,90 @@
   ],
   "cryptoNews": [
     {
+      "title": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月27日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 乌克兰武装力量总参谋部：在48小时停火期间，俄罗斯共违反停火协议7383次。</span><br/><span class=\"section-news\">2. 第一阶段节日停火结束，俄称对乌实施集群打击。</span><br/><span class=\"section-news\">3. 乌克兰称基辅遭袭，全市实施紧急停电。</span><br/><span class=\"section-news\">4. 乌克兰总统泽连斯基：从昨天到今天上午，俄方动用了11枚弹道导弹和数十架喷气式无人机。</span><br/><span class=\"section-news\">5. 乌克兰总统泽连斯基：俄罗斯今日动用弹道导弹，对基辅境内的一座发电厂发起袭击。</span><br/><span class=\"section-news\">6. 乌克兰总统泽连斯基：乌克兰国防情报官员已获得明确信息，俄罗斯正在准备发动新的打击。</span><br/><span class=\"section-news\">7. 俄国防部：俄军打击切尔卡瑟智能弹药厂。</span><br/><span class=\"section-news\">8. 波兰军方称俄罗斯无人机侵入波兰领空。</span><br/><span class=\"section-news\">9. 以军称打死黎真主党武装总参谋长。</span><br/><span class=\"section-news\">10. 胡塞武装称击落沙特一架“扫描鹰”侦察无人机，累计已击落10架。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 普京说确保经济稳定是俄政府今年最主要成绩。</span><br/><span class=\"section-news\">2. 俄罗斯LNG船赶在欧盟进口禁令生效前加紧运抵欧洲。</span><br/><span class=\"section-news\">3. 俄驻荷大使：荷兰因Destinus公司一事正接近成为乌冲突参与方。</span><br/><span class=\"section-news\">4. 过去一年，俄罗斯干扰英国2000多架次航班GPS信号。</span>",
+      "url": "https://flash.jin10.com/detail/20261227082807121800",
+      "ts": 1798331287000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【南苏丹一军用直升机坠毁致15人死亡】金十数据12月27日讯，南苏丹人民国防军26日证实，一架军用直升机25日在该国北部瓦拉普州坠毁，机上15人全部遇难。南苏丹人民国防军发言人卢勒·鲁瓦伊·库昂表示，军方指挥部将成立一个调查委员会，以查明坠机原因。初步调查结果显示，飞行员曾报告直升机出现技术故障，后在东通季县紧急降落处理故障。随后，直升机再次起飞，不久后在空中发生爆炸。据报道，这架飞机当时正在撤离北通季县阿拉贝克村社区冲突中的伤员。",
+      "url": "https://flash.jin10.com/detail/20261227082626035800",
+      "ts": 1798331186000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【金十数据整理：中东局势跟踪（12月27日）】<br/><b>冲突情况：</b><br/><span class=\"section-news\">1. 胡塞武装指责沙特主导多国联军空袭货船。</span><br/><span class=\"section-news\">2. 多名成员被捕后，伊拉克“真主旅”预警：远离美国使馆。</span><br/><span class=\"section-news\">3. 美国大使馆受威胁，伊拉克加强首都安保。</span><br/><span class=\"section-news\">4. 两名医疗消息人士表示，也门塔伊兹一所学校遭空袭，造成七人死亡。</span><br/><span class=\"section-news\">5. 胡塞武装打击沙特电站和雷达设施。</span><br/><span class=\"section-news\">6. 沙特民防部门：利雅得地区拦截巡航导弹的碎片坠落，造成两名女性死亡、24人受伤。</span><br/><span class=\"section-news\">7. 伊朗Press TV：沙特空袭在也门各地造成2名平民死亡、14人受伤。</span><br/><span class=\"section-news\">8. 以色列军方：我们在加沙地带针对一名哈马斯高级官员实施了打击。</span><br/><span class=\"section-news\">9. 以军袭击加沙多地，造成10人死亡。</span><br/><span class=\"section-news\">10. 以军就打击黎真主党武装参谋长修改声明，未言明其生死。</span><br/><span class=\"section-news\">11. 沙特领导的联军：我们拦截了4艘船只，这些船只正经由拉斯伊萨港（Ras Issa）向胡塞武装走私重要物资。</span><br/><b>其他情况：</b><br/><span class=\"section-news\">1. 以色列总理否认计划从叙利亚缓冲区撤军。</span><br/><span class=\"section-news\">2. 卡利巴夫：目前形势确实十分艰难，但前景十分光明。</span><br/><span class=\"section-news\">3. 黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班。</span><br/><span class=\"section-news\">4. 当地时间周日，以色列总理埃森科特将召集一次由国家安全委员会牵头的“特别会议”，讨论暴力和煽动仇恨问题。</span><br/><span class=\"section-news\">5. 伊朗外交部长在接受乌兹别克斯坦通讯社采访时表示，我们关于禁止大规模杀伤性武器和核武器的政策没有改变，仍然奉行此前的政策。</span><br/><span class=\"section-news\">6. 伊朗外长阿拉格齐表示，尽管伊朗是《核不扩散条约》的坚定签署国，但其核设施在最近的战争中遭到攻击，而没有一个西方国家认为有必要谴责这一袭击。</span>",
+      "url": "https://flash.jin10.com/detail/20261227082450749800",
+      "ts": 1798331090000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "观点：参考斐波那契回撤位及历史周期，比特币或于2027年反弹至8万美元上方",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151335",
+      "ts": 1798331018442,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【以军就打击黎真主党武装参谋长修改声明 未言明其生死】金十数据12月27日讯，以色列国防军26日晚修改其稍早前声明称，以军当天打击黎巴嫩的黎巴嫩山省一处地点，目标是黎真主党武装参谋长比拉尔·阿布·伊萨。声明未言明其生死。以军26日早些时候在社交媒体发布声明称，比拉尔·阿布·伊萨已被打死。修改后的声明称，以军当天在情报部门指引下，对比拉尔·阿布·伊萨的“藏身点”实施了打击。比拉尔·阿布·伊萨于约一年前出任黎真主党武装参谋长一职，接替了在2025年11月被以军打死的前任。声明称，比拉尔·阿布·伊萨多年来担任过黎真主党多个高级职务，他“致力于重建”黎真主党军事能力。以军“绝不允许”黎真主党重建其军事能力，并将继续采取行动以“消除威胁”。26日晚，多家以媒和国际媒体援引以军方消息人士的话说，军方“相信阿布·伊萨已被打死”。",
+      "url": "https://flash.jin10.com/detail/20261227081906491800",
+      "ts": 1798330746000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【俄称打击乌多地设施 乌称发生74次战斗】金十数据12月27日讯，俄罗斯国防部26日通报说，首轮持续48小时的节日停火结束后，俄军继续使用陆基高精度武器和无人机对乌克兰实施打击，目标包括热电厂、变电站、军工企业，以及一艘正在海上航行、向敖德萨港运送军用物资的干货船。俄军还拦截了172架乌克兰固定翼无人机。同一天，乌克兰武装部队总参谋部通报称，过去一天前线地区发生74次战斗。乌克兰总理科列茨基26日通过社交媒体平台发文称，俄罗斯在首轮节日停火结束后使用弹道导弹和无人机袭击了乌克兰的供暖、供电和供水设施。乌克兰共有10个州报告设施受损或被毁。",
+      "url": "https://flash.jin10.com/detail/20261227081806523800",
+      "ts": 1798330686000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【以军袭击加沙多地 造成10人死亡】金十数据12月27日讯，据巴勒斯坦方面26日消息，以军当天袭击了加沙北部萨夫塔维地区和加沙城西部的沙提难民营、加沙地带中部的努赛赖特难民营以及加沙北部的拜特拉希亚难民营和杰巴利耶难民营，造成多人死伤。当晚，以军无人机袭击加沙城市中心附近一个路口，又造成1人死亡。消息称，当天凌晨以来，以军在加沙地带的袭击已累计造成10人死亡，其中包括一名儿童。以色列方面尚未对此作出回应。",
+      "url": "https://flash.jin10.com/detail/20261227081739520800",
+      "ts": 1798330659000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "分析：比特币“圣诞行情”名不副实，过去11年仅6次上涨，涨幅中位数仅0.2%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151334",
+      "ts": 1798330507643,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【SK海力士量产HBM4E芯片 以应对客户需求】金十数据12月27日讯，韩国SK海力士(SKHY.O)周日表示，已开始量产其新一代8层HBM4E芯片。作为英伟达的供应商，该公司正寻求抵御竞争对手三星电子在为人工智能数据中心供应关键组件方面日益加剧的竞争。新一代高带宽内存（HBM）芯片在性能和能效方面均有所提升，使AI处理器能够更快、更高效地处理复杂工作负载。SK海力士总裁兼首席营销官Justin Kim表示，“通过尽早启动量产，我们可以向多家全球客户提供用于认证的量产级芯片。”但他并未具体说明公司何时开始向主要客户供应这些芯片。",
+      "url": "https://flash.jin10.com/detail/20261227081331864800",
+      "ts": 1798330411000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "<b>伊拉克“真主旅”发布声明，要求旗下武装人员在接到新指令前，不要采取任何行动。</b>",
+      "url": "https://flash.jin10.com/detail/20261227081134328800",
+      "ts": 1798330294000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "SK海力士(SKHY.O)：已开始量产新一代8层HBM4E芯片，以主动应对客户需求的变化。",
+      "url": "https://flash.jin10.com/detail/20261227081048661800",
+      "ts": 1798330248000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "SK海力士官宣完成HBM4E研发并启动量产",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151333",
+      "ts": 1798330227238,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Lido：正协助Launchnodes退出验证者，涉及259,596枚ETH，预计影响约421枚ETH奖励",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151332",
+      "ts": 1798329936745,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "中本聪3份原始白皮书隐藏数字指纹被破解，但仍未发现任何真实姓名线索",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151331",
+      "ts": 1798329670178,
+      "source": "TechFlow 快訊"
+    },
+    {
       "title": "【智利法院延长洛斯布隆塞斯铜矿停产期限至1月15日】金十数据12月27日讯，智利环境法院下令，将英美资源集团（Anglo American）旗下洛斯布隆塞斯（Los Bronces）铜矿的停产期限延长至1月15日。",
       "url": "https://flash.jin10.com/detail/20261227055622486800",
       "ts": 1798322182000,
@@ -1503,60 +1587,6 @@
       "title": "【丹麦国防部：将组建新巡逻部队加强格陵兰岛防务】金十数据12月27日讯，丹麦国防部26日说，丹麦与其自治领地格陵兰岛达成协议，将组建一支新的巡逻部队，以加强格陵兰岛的防务和应急保障能力。",
       "url": "https://flash.jin10.com/detail/20261227045938534800",
       "ts": 1798318778000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【以军称打死黎真主党武装总参谋长】金十数据12月27日讯，以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
-      "url": "https://flash.jin10.com/detail/20261227044843977800",
-      "ts": 1798318123000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "黎巴嫩中东航空公司表示，受抗议活动影响，已取消原定于周日执飞的30多个航班。",
-      "url": "https://flash.jin10.com/detail/20261227044750269800",
-      "ts": 1798318070000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【过去一年，俄罗斯干扰英国2000多架次航班GPS信号】金十数据12月27日讯，据《每日电讯报》披露，过去一年，俄罗斯涉嫌实施黑客攻击，向数千架次商业航班发送虚假的GPS定位信息。航空情报公司SkAIDataServices的数据显示，英国六大航空公司英国航空、易捷航空、捷特二航空、维珍航空、威兹航空和瑞安航空英国公司在过去一年累计记录到2355起GPS“欺骗”事件。其中一起事件中，一架英国航空航班显示的位置与实际位置相差约500英里；另一架维珍航空航班当时飞越保加利亚上空，但其GPS信号却错误地显示飞机位于克里米亚上空。过去12个月记录的2355起GPS欺骗事件中，约1500起发生在东欧地区，且靠近俄罗斯边境。中东和东南亚地区也记录到其他GPS干扰事件。",
-      "url": "https://flash.jin10.com/detail/20261227043818344800",
-      "ts": 1798317498000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【真主党参谋长遭击毙，以色列民防指引暂未调整】金十数据12月27日讯，据以色列第12频道称，真主党参谋长阿布·伊萨已被击毙，这是本轮冲突爆发以来第三名遭清除的该职位负责人。截至目前，以色列国土防卫司令部的民防指引暂无变化。",
-      "url": "https://flash.jin10.com/detail/20261227041233695800",
-      "ts": 1798315953000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【以军空袭真主党参谋长阿布·伊萨，称其可能已身亡】金十数据12月27日讯，以色列国防军称，真主党参谋长比拉尔·阿布·伊萨（Bilal Abu Issa）是以军周六在黎巴嫩山地区发动空袭的目标。以军认为他可能已在袭击中身亡，但仍待最终确认。阿布·伊萨于2025年11月接任真主党参谋长，是本轮战争以来第三名遭以军锁定的真主党军事领导人。以军表示，此次行动是在出现“作战机会”后实施的。以军认为，真主党正试图重建军事力量，而阿布·伊萨正在策划袭击，因此将其列为打击目标。",
-      "url": "https://flash.jin10.com/detail/20261227040209458800",
-      "ts": 1798315329000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【以军称打击黎真主党一名高级指挥官】金十数据12月27日讯，当地时间12月26日晚，以色列国防军表示，稍早前对黎巴嫩山地区的一名真主党高级指挥官实施了打击。以军称，此次打击旨在“消除迫在眉睫的威胁”，更多细节将随后公布。",
-      "url": "https://flash.jin10.com/detail/20261227035904449800",
-      "ts": 1798315144000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "以色列军方：在黎巴嫩山区打击了黎巴嫩真主党军事部门的一名高级成员。",
-      "url": "https://flash.jin10.com/detail/20261227034859955800",
-      "ts": 1798314539000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【哈马斯证实一名领导层成员在以军袭击中死亡】金十数据12月27日讯，巴勒斯坦伊斯兰抵抗运动（哈马斯）当地时间12月26日晚发表声明，证实该组织在约旦河西岸的领导层成员沙基卜·巴希尔·阿维维在以军对加沙城里马勒社区的空袭中死亡。声明称，阿维维来自约旦河西岸希伯伦，曾被以色列监禁，获释后被驱逐至加沙地带，此后承担多项领导和组织工作。哈马斯谴责此次袭击，称针对其领导人的打击不会削弱巴勒斯坦人的意志，该组织将继续开展抵抗。",
-      "url": "https://flash.jin10.com/detail/20261227034851186800",
-      "ts": 1798314531000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【美国民主党人批特朗普借对古巴动武转移焦点】金十数据12月27日讯，就权衡对古巴动武一事，美国密歇根州民主党当选参议员阿卜杜勒·埃尔-赛义德表示，特朗普正在进行“军阀式冒险主义”，借此转移公众对美国国内“生活成本危机”的注意力。而生活成本问题正是帮助民主党结束共和党对参众两院控制权的因素之一。埃尔-赛义德表示：“军事行动既没有必要，也缺乏正当理由，而且将是非法的。”",
-      "url": "https://flash.jin10.com/detail/20261227034818586800",
-      "ts": 1798314498000,
       "source": "金十快訊"
     },
     {
@@ -1611,36 +1641,6 @@
       "title": "Adam Back建议为比特币增加签名切换机制，兼顾抗量子安全与交易效率",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151321",
       "ts": 1798293880669,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "彭博分析师：比特币兑黄金比率2027年或跌破10倍，黄金表现可能继续优于BTC",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151320",
-      "ts": 1798293260170,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "XRP 未平仓合约价值单日增加 8040 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151319",
-      "ts": 1798292606486,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SOL 突破 60 美元，24 小时跌幅 3.5%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151318",
-      "ts": 1798289990698,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "币安调整多个TradFi杠杆ETF永续合约资金费率结算频率",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151317",
-      "ts": 1798289602970,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "比特币犯罪识别AI模型遭数据泄漏质疑，重新测试后F1分数从0.846降至0.291",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151316",
-      "ts": 1798288856455,
       "source": "TechFlow 快訊"
     }
   ],
@@ -14946,9 +14946,9 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 1562308.0699999998,
-      "total7d": 10088757.030000001,
-      "total30d": 50341286.19
+      "total24h": 1194613.77,
+      "total7d": 10134739.799999999,
+      "total30d": 50530571.25000001
     },
     "revenue": {
       "total24h": 125953,
@@ -14957,10 +14957,10 @@
     },
     "volume": {
       "total24h": 1110980664,
-      "total7d": 8967386558.01,
-      "total30d": 51506205589.590004
+      "total7d": 8892526626.01,
+      "total30d": 51372140857.590004
     },
-    "tvlUsd": 2675089654
+    "tvlUsd": null
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15111,7 +15111,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15123,27 +15123,27 @@
       "lagDays": 3
     },
     "mvrv": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-25"
     },
     "dominance": {
-      "fetchedAt": 1798327852755,
+      "fetchedAt": 1798331424212,
       "source": "CoinGecko global",
       "count": 1,
-      "stale": true
+      "stale": false
     },
     "gov": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798329665199,
-      "source": "公告多來源：Binance 公告／Cointelegraph／The Block／SEC 監管／OKX 公告／Solana 治理／Uniswap 治理",
+      "fetchedAt": 1798331424212,
+      "source": "公告多來源：Binance 公告／OKX 公告／The Block／Cointelegraph／SEC 監管／Solana 治理／Uniswap 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15155,23 +15155,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798329632422
+      "latestTs": 1798331383368
     },
     "cryptoNews": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 1,
-        "金十快訊": 14,
+        "金十快訊": 11,
+        "金十快訊・重要": 4,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798322182000,
+      "latestTs": 1798331287000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15184,7 +15184,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "經濟日曆累積合併",
       "count": 1148,
       "stale": false,
@@ -15195,19 +15195,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798329665199,
+      "fetchedAt": 1798331424212,
       "source": "Solana status",
       "count": 1,
       "stale": false
