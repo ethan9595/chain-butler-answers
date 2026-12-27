@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798389001104,
+  "publishedAt": 1798390815745,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.498584254032835,
-    "ethPct": 10.794301744797433,
-    "totalMcapUsd": 1805665031698.8455,
-    "totalMcapChange24hPct": -2.0295513191931525
+    "btcPct": 55.5120229841506,
+    "ethPct": 10.785687429284028,
+    "totalMcapUsd": 1808529540630.9182,
+    "totalMcapChange24hPct": -2.005601671868672
   },
   "gov": [
     {
@@ -1092,61 +1092,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798388974662,
+      "ts": 1798390779082,
       "source": "Binance 公告"
     },
     {
@@ -1464,6 +1464,78 @@
   ],
   "cryptoNews": [
     {
+      "title": "【多国就苏丹东部边境近期局势发表联合声明】金十数据12月28日讯，巴基斯坦外交部发布当地时间12月27日通告称，埃及、科威特、巴基斯坦、卡塔尔、沙特阿拉伯和土耳其对苏丹东部边境近期事态发展，特别是隶属于苏丹快速支援部队的武装人员自埃塞俄比亚境内进入苏丹一事表示深切关切。六国对军事冲突可能升级及其可能给苏丹和地区安全稳定带来的严重后果表示担忧。六国重申此前发表的声明，表示完全、坚定支持苏丹的主权、统一、独立和领土完整，坚决反对任何破坏苏丹国家机构或损害其安全与稳定的企图。",
+      "url": "https://flash.jin10.com/detail/20261228005037539800",
+      "ts": 1798390237000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "苏丹国防部长：我们将采取一切必要措施，维护自身利益、主权和领土完整。我们呼吁安理会、非洲联盟和国际组织就埃塞俄比亚的侵略行为承担起各自责任。",
+      "url": "https://flash.jin10.com/detail/20261228004752286800",
+      "ts": 1798390072000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【智利将重新审查英美资源集团与Codelco的铜矿合作协议】金十数据12月28日讯，智利政府将重新审查英美资源集团与智利国有铜业公司Codelco达成的铜矿整合协议。此前，一场环境危机导致流入首都圣地亚哥供水系统的水道受到污染。智利矿业部长丹尼尔·马斯周日向记者表示，在当前紧急事态得到处理后，政府将把注意力转向这项合作协议。该协议旨在联合开发英美资源集团旗下的洛斯布隆塞斯铜矿，以及位于其附近的Codelco安第纳铜矿。上述表态进一步增加了智利一项重大铜矿增产计划的不确定性。",
+      "url": "https://flash.jin10.com/detail/20261228004736685800",
+      "ts": 1798390056000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "市场信息：黎巴嫩真主党支持者封锁了通往黎巴嫩首都贝鲁特市中心的萨利姆·萨拉姆路。",
+      "url": "https://flash.jin10.com/detail/20261228004525584800",
+      "ts": 1798389925000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【普京：希望乌克兰实现和平 俄方愿恢复与欧洲全面关系】金十数据12月28日讯，当地时间12月27日，俄罗斯总统普京在当日播出的一档电视节目中表示，希望乌克兰实现和平，越快越好。他说，俄方愿恢复与欧洲的全面关系，恢复程度和时机取决于欧洲方面的意愿。",
+      "url": "https://flash.jin10.com/detail/20261228004419554800",
+      "ts": 1798389859000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "消息人士：一架携带爆炸物的无人机袭击了伊拉克埃尔比勒西北部一处属于伊朗库尔德反对派组织的营地。",
+      "url": "https://flash.jin10.com/detail/20261228003919649800",
+      "ts": 1798389559000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "以色列首相埃森科特周日在耶路撒冷举行的内阁会议上赞扬安全部队。",
+      "url": "https://flash.jin10.com/detail/20261228003657940800",
+      "ts": 1798389417000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "沙特、卡塔尔、埃及、科威特、巴基斯坦、土耳其联合声明：武装人员从埃塞俄比亚穿越至苏丹的快速支援行动将产生严重后果。",
+      "url": "https://flash.jin10.com/detail/20261228003626631800",
+      "ts": 1798389386000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "沙特、卡塔尔、埃及、科威特、巴基斯坦、土耳其联合声明：我们全力支持苏丹的主权和领土完整。",
+      "url": "https://flash.jin10.com/detail/20261228003609335800",
+      "ts": 1798389369000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "沙特、卡塔尔、埃及、科威特、巴基斯坦、土耳其联合声明：我们拒绝任何旨在削弱苏丹机构或危害其安全的企图。",
+      "url": "https://flash.jin10.com/detail/20261228003558742800",
+      "ts": 1798389358000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "沙特、卡塔尔、埃及、科威特、巴基斯坦、土耳其联合声明：呼吁避免采取任何可能导致地区进一步紧张的措施。",
+      "url": "https://flash.jin10.com/detail/20261228003544032800",
+      "ts": 1798389344000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【苏丹安全与国防委员会举行会议 讨论国内安全局势】金十数据12月28日讯，当地时间12月27日，苏丹安全与国防委员会在首都喀土穆举行会议，会议由苏丹主权委员会主席兼武装部队总司令布尔汉主持。会议讨论了苏丹国内安全局势，重点涉及12月25日苏丹快速支援部队从埃塞俄比亚境内对苏丹境内目标发动的袭击。会议宣布埃塞俄比亚为“侵略国”，并申明苏方已掌握充分证据支持这一认定。",
+      "url": "https://flash.jin10.com/detail/20261228003527419800",
+      "ts": 1798389327000,
+      "source": "金十快訊"
+    },
+    {
       "title": "斯洛伐克总理：乌克兰通往欧盟的道路将需要多年时间。",
       "url": "https://flash.jin10.com/detail/20261228002205642800",
       "ts": 1798388525000,
@@ -1494,82 +1566,10 @@
       "source": "金十快訊・重要"
     },
     {
-      "title": "【泽连斯基：乌首次使用本国弹道导弹打击俄境内目标】金十数据12月27日讯，乌克兰总统泽连斯基27日称，乌克兰当天首次使用本国的弹道导弹成功打击俄罗斯境内目标。泽连斯基在社交媒体发文称，乌军“首次完全依靠乌克兰本国的导弹和弹道能力，成功打击了俄罗斯境内的目标”。此次打击的目标为布良斯克州的一家工厂，该工厂为俄方生产“伊斯坎德尔”导弹和“匕首”导弹的关键部件。",
-      "url": "https://flash.jin10.com/detail/20261227235828215800",
-      "ts": 1798387108000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "中国地震台网正式测定：12月27日23时54分在四川攀枝花市盐边县发生3.1级地震，震源深度9千米。 ​​​",
-      "url": "https://flash.jin10.com/detail/20261227235806742800",
-      "ts": 1798387086000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "微软CEO纳德拉：应当将模型和智能体视为内部风险。人工智能应配备紧急制动装置，经批准的人员可以拉动该装置。呼吁限制人工智能代理的系统访问权限。",
-      "url": "https://flash.jin10.com/detail/20261227235149706800",
-      "ts": 1798386709000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "乌克兰总统泽连斯基27日称，乌克兰当天首次使用本国的弹道导弹成功打击俄罗斯境内目标。",
-      "url": "https://flash.jin10.com/detail/20261227235053793800",
-      "ts": 1798386653000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【今冬中国北方首船智利进口车厘子抵达天津港】金十数据12月27日讯，12月27日夜间，天津港迎来了2026-2027产季中国北方首船智利进口车厘子。这艘货轮历经20余天，从智利圣安东尼奥港来到天津港，共载有智利车厘子181个集装箱、共计约3200吨。这些智利车厘子在天津港完成接卸，并经天津海关监管后，将发往京津冀等北方地区，预计最快4至5小时就可以摆上京津冀地区的主要水果市场，30小时内可以覆盖东北、华中、西北等区域的市场。",
-      "url": "https://flash.jin10.com/detail/20261227234807929800",
-      "ts": 1798386487000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "克里姆林宫发言人佩斯科夫表示，伦敦正试图向俄罗斯冻结资产伸手，并在考虑多种行动方案。",
-      "url": "https://flash.jin10.com/detail/20261227234719374800",
-      "ts": 1798386439000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据福克斯新闻：美国航空的航班今天（27日）仍在飞往哈瓦那。",
-      "url": "https://flash.jin10.com/detail/20261227233709045800",
-      "ts": 1798385829000,
-      "source": "金十快訊"
-    },
-    {
       "title": "香港某AI公司创办人尖沙咀酒店坠楼身亡，据称曾因ETF投资亏损约1亿港元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151391",
       "ts": 1798385228900,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "也门武装部队表示，他们对胡塞武装进行了1023次打击，其中包括161次空袭。在最新的打击中，509名胡塞领导人和成员被消灭。",
-      "url": "https://flash.jin10.com/detail/20261227232445386800",
-      "ts": 1798385085000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【金十数据整理：周日重要消息汇总】<br/><b>国内新闻</b><br/><span class=\"section-news\">1. 我国成功发射吉利星座07组卫星。</span><br/><span class=\"section-news\">2. 中证协建议：完善央行工具配套，支持平准基金稳市能力。</span><br/><span class=\"section-news\">3. 陈茂波：香港前三季度经济增速近5年最快，香港今年经济表现胜于预期。</span><br/><span class=\"section-news\">4. 国家统计局： 1—11月全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。</span><br/><span class=\"section-news\">5. 商务部：对美两起贸易壁垒调查已如期完成，最终调查结论将适时公布。</span><br/><span class=\"section-news\">6. 环球时报：应该有更多公司站出来抵制Anthropic。</span><br/><b>国际新闻</b><br/><span class=\"section-news\">1. 马斯克：AI或将在2027年全方位超越人类。</span><br/><span class=\"section-news\">2. 古巴国家主席：古巴不会投降，也不会措手不及。</span><br/><span class=\"section-news\">3. SK海力士量产HBM4E芯片，以应对客户需求。</span><br/><span class=\"section-news\">4. 俄罗斯北极港口断电近一周，诺镍重要物流枢纽受影响。</span><br/><span class=\"section-news\">5. 韩国总统李在明：韩国央行此前发布的研究报告也曾承认，将公共机构迁出首尔是有必要的。希望韩国央行带头支持此次搬迁。</span><br/><span class=\"section-news\">6. 中东局势—</span><br/><span class=\"section-news\">①以色列防长利伯曼：我们将在各条战线采取行动，防止我们的敌人恢复元气、积聚力量，并卷土重来威胁以色列。</span><br/><span class=\"section-news\">②伊朗原子能组织主席发声：各项活动从未中断。</span><br/><span class=\"section-news\">③以色列央行行长阿米尔·亚隆已向总理提出辞职。</span><br/><span class=\"section-news\">④黎真主党确认参谋长在以色列袭击中丧生。</span><br/><span class=\"section-news\">⑤伊朗总统：已安排导弹和无人机全天候生产，新财年防务经费占公共预算12.9%。 </span>",
-      "url": "https://flash.jin10.com/detail/20261227232110280800",
-      "ts": 1798384870000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "伊拉克交通部：最高海上安全委员会召开紧急会议，讨论领海最新安全局势，海上安全委员会讨论了安全局势对船舶和油轮航行的影响。",
-      "url": "https://flash.jin10.com/detail/20261227231543455800",
-      "ts": 1798384543000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "由也门胡塞武装运营的“马西拉”电视台称，沙特对塔伊兹一处市场发动袭击，造成11人死亡、21人受伤；沙特方面暂无回应。",
-      "url": "https://flash.jin10.com/detail/20261227230259322800",
-      "ts": 1798383779000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【美国兵临古巴 未来两到三周很关键】金十数据12月27日讯，连日来，美国军舰和军机已在古巴附近区域现身，总统特朗普放话将评估是否对古巴采取军事行动。“美国其实已经在吸取伊朗的教训，正是中东战场的挫败使其将目标转向了‘家门口’的古巴，更希望在这里复制针对委内瑞拉的成功，挽回面对伊朗的战略失分。”上海社科院国际问题研究所助理研究员李敏表示，如果美军对古巴仅实施针对通信设施和部分军事设施的有限空袭，可能仍然难以瓦解古巴的基层组织和管制体系。对古巴来说，当前至关重要的是咬牙挺过未来两到三周美方在心理和军事层面的极限施压，在明年1月3日美国新国会宣誓就职后，美国内部对白宫的法律与财政掣肘就会生效，古巴有机会将短期危机继续转为长期消耗战。",
-      "url": "https://flash.jin10.com/detail/20261227230026051800",
-      "ts": 1798383626000,
-      "source": "金十快訊"
     },
     {
       "title": "Jupiter DAO提案获批将ASR计划延长至2027年，JUP季度奖励削减50%",
@@ -15301,7 +15301,7 @@
       "total7d": 8892526626.01,
       "total30d": 51372140857.590004
     },
-    "tvlUsd": 2687065379
+    "tvlUsd": 2687073933
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15452,7 +15452,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15464,27 +15464,27 @@
       "lagDays": 4
     },
     "mvrv": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-26"
     },
     "dominance": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798389001104,
-      "source": "公告多來源：The Block／Cointelegraph／Binance 公告／SEC 監管／OKX 公告／Solana 治理／Uniswap 治理",
+      "fetchedAt": 1798390815745,
+      "source": "公告多來源：The Block／OKX 公告／SEC 監管／Cointelegraph／Uniswap 治理／Binance 公告／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15496,23 +15496,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798388974662
+      "latestTs": 1798390779082
     },
     "cryptoNews": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 13,
+        "金十快訊": 14,
         "TechFlow 快訊": 15,
-        "金十快訊・重要": 2
+        "金十快訊・重要": 1
       },
-      "latestTs": 1798388525000,
+      "latestTs": 1798390237000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15526,7 +15526,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "經濟日曆累積合併",
       "count": 1179,
       "stale": false,
@@ -15537,19 +15537,19 @@
       "latestTs": 1800229800000
     },
     "uniBurn": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798389001104,
+      "fetchedAt": 1798390815745,
       "source": "Solana status",
       "count": 1,
       "stale": false
