@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798446632770,
+  "publishedAt": 1798448412279,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.13576056838549,
-    "ethPct": 10.692040883371524,
-    "totalMcapUsd": 1749779242538.276,
-    "totalMcapChange24hPct": -5.533877202752295
+    "btcPct": 55.18676629792757,
+    "ethPct": 10.68604953565716,
+    "totalMcapUsd": 1752622285046.454,
+    "totalMcapChange24hPct": -5.2696089616059405
   },
   "gov": [
     {
@@ -1092,62 +1092,68 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798446609269,
+      "ts": 1798448374288,
       "source": "Binance 公告"
+    },
+    {
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798446825000,
+      "source": "Cointelegraph"
     },
     {
       "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
@@ -1226,12 +1232,6 @@
       "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
       "ts": 1798225262000,
       "source": "The Block"
-    },
-    {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": 1798221600000,
-      "source": "Cointelegraph"
     },
     {
       "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
@@ -1464,76 +1464,124 @@
   ],
   "cryptoNews": [
     {
-      "title": "中国香港11月出口年率 43.3%，前值65.60%。",
-      "url": "https://flash.jin10.com/detail/20261228163011525800",
-      "ts": 1798446611000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "巨额美债拍卖提上日程，这会如何影响金价？",
-      "url": "https://flash.jin10.com/detail/20261228162914459800",
-      "ts": 1798446554000,
+      "title": "伊朗称核工业“比以往更强”，拒绝国际核查人员重返核设施",
+      "url": "https://flash.jin10.com/detail/20261228165841988800",
+      "ts": 1798448321000,
       "source": "金十快訊・重要"
     },
     {
-      "title": "据福克斯新闻：美国总统特朗普将于周一美国东部时间上午9时30分（北京时间22:30）就古巴问题举行新闻发布会。",
-      "url": "https://flash.jin10.com/detail/20261228162907514800",
-      "ts": 1798446547000,
+      "title": "美国总统特朗普：（谈及古巴未来局势时）有一些人，我们认为他们会做得很好。",
+      "url": "https://flash.jin10.com/detail/20261228165814531800",
+      "ts": 1798448294000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "中国《人工智能法（草案）》提请全国人大常委会初次审议",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151466",
+      "ts": 1798448283825,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【特朗普：预计不会进一步打击古巴，但若古方报复，美方立场或将改变】金十数据12月28日讯，据华尔街日报报道，美国总统特朗普表示，在美军打击哈瓦那的无人机和导弹设施后，预计不会对古巴发动进一步袭击。特朗普周一凌晨接受采访时，被问及美军是否即将发动新一轮打击，他回答说：“我们没有这样的打算。”不过，特朗普警告称，如果古巴试图采取报复行动，美方的立场可能会发生变化。特朗普说，“我们已经为应对任何反击做好了充分准备。我们拥有极其强大的火力。”",
+      "url": "https://flash.jin10.com/detail/20261228165632066800",
+      "ts": 1798448192000,
       "source": "金十快訊・重要"
     },
     {
-      "title": "【美官员：美军使用远程精确武器，未进入古巴领空】金十数据12月28日讯，据福克斯新闻报道，一名美国官员表示：“我们正在与古巴官员进行接触。”美方强调：“我们没有进入古巴领空”。此次行动打击目标是位于哈瓦那港的一处军事设施和海军造船厂。美国官员称，古巴方面一直在相关设施内建造、组装和测试攻击型无人机，包括两栖无人机和空中无人机。该官员表示，美方在“过去数月间”已掌握了有关这些无人机组装及储存活动的证据。这些无人机包括海面无人艇和空中无人机，其中“一部分是从国外获取的”，而“另一部分则经过了改装”。此次行动使用了远程打击武器，即由美国军用精准打击飞机（F-35战斗机）在古巴领空之外发射的武器。美方将此次行动称为一次“有限规模的打击”。",
-      "url": "https://flash.jin10.com/detail/20261228162753952800",
-      "ts": 1798446473000,
+      "title": "【影石创新：拟使用超募资金1.05亿元投建新一代影像硬件平台研发项目】金十数据12月28日讯，影石创新公告，公司拟使用超募资金1.05亿元投资新建\"新一代影像硬件平台研发项目\"，围绕可换镜头微单相机及新一代消费级手持云台相机两个方向开展研发，项目预计2028年7月达到预定可使用状态。该事项已经公司第三届董事会第七次会议审议通过，尚需提交股东会审议。",
+      "url": "https://flash.jin10.com/detail/20261228165506246800",
+      "ts": 1798448106000,
       "source": "金十快訊"
     },
     {
-      "title": "【美国为何此时对古巴发动打击？外媒分析：特朗普认为采取行动的政治机会窗口即将关闭】金十数据12月28日讯，外媒分析称，美国此次打击古巴旨在展示美国在西半球的影响力。卡塔尔半岛电视台称，特朗普政府对古巴发动袭击的时机耐人寻味。报道认为，美国国会的控制权将于2027年1月1日起发生变化。届时，民主党将很快掌控美国国会。显然，特朗普认为，采取行动的政治机会窗口即将关闭。",
-      "url": "https://flash.jin10.com/detail/20261228162445945800",
-      "ts": 1798446285000,
+      "title": "【美国禁止美客机进入古巴领空】金十数据12月28日讯，美国联邦航空管理局28日发布紧急通告，宣布“因持续的军事活动”，美国东部时间28日2时至14时，禁止美国客机进入古巴领空。",
+      "url": "https://flash.jin10.com/detail/20261228165443696800",
+      "ts": 1798448083000,
       "source": "金十快訊"
     },
     {
-      "title": "【印度继续对原产于或进口自中国的氢氟碳化物R-32征收反倾销税】金十数据12月28日讯，印度财政部税收局发布第37/2026-Customs(ADD)号通报称，接受印度商工部于2026年9月18日对原产于或进口自中国的HFC制冷剂产品氢氟碳化物R-32作出的第一次反倾销日落复审终裁建议，决定继续征收为期5年的反倾销税，税额为1171.78美元/吨-1519.70美元/吨。本案涉及印度海关编码29034200项下的产品。措施自本通报发布于官方公报之日起生效。",
-      "url": "https://flash.jin10.com/detail/20261228162423440800",
-      "ts": 1798446263000,
+      "title": "【特朗普：美军空袭哈瓦那前数小时已通知古巴领导层】金十数据12月28日讯，据华尔街日报报道，美国总统特朗普透露，在美军战斗机对哈瓦那的无人机和导弹设施发动袭击前数小时，美方已与古巴政权领导人取得联系。特朗普周一凌晨在佛罗里达州的度假村接受采访时表示：“我们今晚同他们通了话，并告诉他们，我们将摧毁他们囤积的所有武器。他们囤积了大量武器，而我们击中了每一栋计划打击的建筑。”特朗普说，“他们知道，如果不改弦更张，我们就会采取行动，但他们就是没有这么做。”谈及美方所称的古巴无人机和导弹设施，特朗普表示：“他们在那里部署了一些威力相当强大的武器，我们把它们全部摧毁了。他们对此心知肚明。我们已经告诉过他们，我们会采取行动。他们知道袭击即将到来。”",
+      "url": "https://flash.jin10.com/detail/20261228165433683800",
+      "ts": 1798448073000,
       "source": "金十快訊"
     },
     {
-      "title": "【“无人飞卡”HH-200完成500公里典型航程载物验证飞行】金十数据12月28日讯，今天，“无人飞卡”HH-200航空商用无人运输系统500公里典型航程载物验证飞行在内蒙古鄂托克旗机场和陕西榆林靖边机场间开展，实现了国内货运无人运输系统首次低空载物全流程实践和全要素直接运行成本验证，为低空无人载物运输全流程完善和产品优化积累了实践经验和真实数据。",
-      "url": "https://flash.jin10.com/detail/20261228162336020800",
-      "ts": 1798446216000,
+      "title": "【福莱特：拟约31.25亿元投建阿曼年产125万吨光伏玻璃生产基地】金十数据12月28日讯，福莱特公告，公司拟通过已在阿曼设立的间接子公司FLATSOLAR(FZC)作为投资主体，于阿曼杜库姆经济特区投资建设年产125万吨光伏玻璃生产基地建设项目，项目总投资额约为1.8亿阿曼里亚尔（按2026年12月28日汇率折算，约合31.25亿元），项目建设期约24个月。该事项已经第七届董事会第二十六次会议审议通过，无需提交股东会审议，不构成关联交易及重大资产重组。项目尚处于前期筹备阶段，资金来源为自有资金、银行贷款及自筹资金。",
+      "url": "https://flash.jin10.com/detail/20261228165319793800",
+      "ts": 1798447999000,
       "source": "金十快訊"
     },
     {
-      "title": "油市收官周突遇地缘冲击，警惕风险溢价重新升温｜原油头条",
-      "url": "https://flash.jin10.com/detail/20261228162259628800",
-      "ts": 1798446179000,
+      "title": "【特朗普：美军向古巴投下32枚精确制导炸弹，鲁比奥正与古方官员交涉】金十数据12月28日讯，据福克斯新闻报道，美国总统特朗普透露，周一哈瓦那遭袭后，美国国务卿鲁比奥正在与古巴官员进行沟通。特朗普表示，美军战斗机向古巴投下了32枚精确制导炸弹，古巴军方并未试图向美军飞机开火。谈及古巴军方的武器库时，特朗普说：“他们在那座岛上部署了威力强大的武器，如今这些武器已经从世界上消失了。他们拥有大量鱼雷，而且都是大型鱼雷。”特朗普补充道，“每一枚炸弹都命中了目标……我们的战机直接飞越了整座岛屿。”",
+      "url": "https://flash.jin10.com/detail/20261228165250541800",
+      "ts": 1798447970000,
       "source": "金十快訊・重要"
     },
     {
-      "title": "【聚乳酸企业再度提价 涨价约500-1000元/吨】金十数据12月28日讯，从产业链企业获悉，近日包括海正生材在内的多家聚乳酸生产企业上调出产价，涨价幅度约500-1000元/吨。数据显示，近一个月以来，聚乳酸企业已多次提价。目前，聚乳酸厂家出厂价格约2.2万元-2.35万元/吨，部分牌号产品近一个月涨幅超过2000元/吨。有业内人士表示，近期上游乳酸价格稳中有升，聚乳酸的成本有所抬高，同时，当前3D打印等新兴需求增长较快，对聚乳酸的需求形成支撑。",
-      "url": "https://flash.jin10.com/detail/20261228162208155800",
-      "ts": 1798446128000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据福克斯新闻：美国官员表示，我们正在与古巴官员进行沟通，并强调“我们没有进入古巴领空”。",
-      "url": "https://flash.jin10.com/detail/20261228162204481800",
-      "ts": 1798446124000,
+      "title": "据纽约时报：美国总统特朗普称，对古巴的打击不涉及地面部队。",
+      "url": "https://flash.jin10.com/detail/20261228164844337800",
+      "ts": 1798447724000,
       "source": "金十快訊・重要"
     },
     {
-      "title": "【美联邦航空局暂时禁止美航班进入古巴空域】金十数据12月28日讯，美国东部时间凌晨1时59分（北京时间12月28日14:59，即美国对古巴军事打击的前一分钟），美国联邦航空管理局（FAA）发布紧急指令，以“正在进行的军事活动”为由，禁止美国航空公司及大多数在美国注册的航空器进入古巴管辖的全部空域，禁令持续至美国东部时间下午2时（北京时间12月29日03:00）。",
-      "url": "https://flash.jin10.com/detail/20261228162042984800",
-      "ts": 1798446042000,
+      "title": "【香港11月进出口货值均录得按年升幅】金十数据12月28日讯，香港特区政府统计处今日（28日）发表的对外商品贸易统计数字显示，2026年11月份香港整体出口和进口货值均录得按年升幅，分别上升43.3%和36.9%。继2026年10月份录得65.6%的按年升幅后，2026年11月份商品整体出口货值为6721亿港元，较2025年同月上升43.3%。同时，继2026年10月份录得56.2%的按年升幅后，2026年11月份商品进口货值为7085亿港元，较2025年同月上升36.9%。2026年11月份录得有形贸易逆差364亿港元，相当于商品进口货值的5.1%。2026年前11个月的商品整体出口货值较2025年同期上升47.0%。同时，商品进口货值上升45.3%。2026年前11个月录得有形贸易逆差4750亿港元，相当于商品进口货值的6.4%。",
+      "url": "https://flash.jin10.com/detail/20261228164736767800",
+      "ts": 1798447656000,
       "source": "金十快訊"
     },
     {
-      "title": "金十数据整理：每日投行/机构观点梳理（2026-12-28）",
-      "url": "https://flash.jin10.com/detail/20261228161953687800",
-      "ts": 1798445993000,
+      "title": "据福克斯新闻：美国总统特朗普表示，美国在今晚对古巴的袭击中投下了32枚精确制导炸弹。",
+      "url": "https://flash.jin10.com/detail/20261228164643033800",
+      "ts": 1798447603000,
       "source": "金十快訊・重要"
+    },
+    {
+      "title": "【川发龙蟒：全资孙公司湖磷公司白竹磷矿全面复产】金十数据12月28日讯，川发龙蟒公告，公司全资孙公司湖北龙蟒磷化工有限公司旗下白竹磷矿此前因发生一起一般冒顶事故停产整改，其中白竹磷矿区I矿段北部块段磷矿北采区已复产，南采区部分复产。近日，湖磷公司按照非煤矿山复工复产工作要求，已完成未复产区域的整改，截至本公告披露日，湖磷公司白竹磷矿已全面复工复产。",
+      "url": "https://flash.jin10.com/detail/20261228164554529800",
+      "ts": 1798447554000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【华盛昌：旗下伽蓝特推出面向800G、1.6T光模块测试的多款高速光通信测试系列仪器】金十数据12月28日讯，华盛昌消息，公司旗下子公司深圳市伽蓝特科技有限公司已推出面向800G、1.6T光模块测试的多款高速光通信测试系列仪器，覆盖光采样示波器和光时钟恢复仪等品类，已形成从研发验证到产线测试的完整方案。",
+      "url": "https://flash.jin10.com/detail/20261228164546329800",
+      "ts": 1798447546000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据伊朗国家电视台：一名安全官员的话报道称，如果伊朗提出的七项条件得到满足，谈判将启动，霍尔木兹海峡也将重新开放。",
+      "url": "https://flash.jin10.com/detail/20261228164544464800",
+      "ts": 1798447544000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【华侨城A：控股股东拟增持1亿元至2亿元】金十数据12月28日讯，华侨城A公告，公司控股股东华侨城集团计划自公告披露之日起6个月内，通过集中竞价或大宗交易方式增持公司股份，增持金额不低于1亿元且不超过2亿元，增持资金来源为自有资金或自筹资金。华侨城集团承诺在增持期间及法定期限内不减持公司股份。",
+      "url": "https://flash.jin10.com/detail/20261228164506406800",
+      "ts": 1798447506000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "中国警告 AI 开发者遭挖矿木马攻击，Claude Code 等凭证面临泄露风险",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151465",
+      "ts": 1798447328166,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "特朗普将于美东时间周一上午 9 时 30 分就古巴问题举行新闻发布会",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151464",
+      "ts": 1798446873320,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "鲸鱼在 Avalanche 上持有 3.1 亿枚 USDe，占该链供应量 93.6%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151463",
+      "ts": 1798446872342,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Solana 稳定币借贷规模 30 天内创 218.7 亿美元新高",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151462",
+      "ts": 1798446691583,
+      "source": "TechFlow 快訊"
     },
     {
       "title": "币安将于 1 月 3 日停止支持 Arbitrum 网络 JOE 及以太坊网络 WAXP 充值提现",
@@ -1542,28 +1590,10 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "白宫幕僚长斯蒂芬·米勒：古巴领导人“严重误判”了特朗普政府阻止哈瓦那拥有其认为对国家安全构成威胁的武器的决心。",
-      "url": "https://flash.jin10.com/detail/20261228161926633800",
-      "ts": 1798445966000,
-      "source": "金十快訊"
-    },
-    {
       "title": "GMGN 2.0 已在 BSC 完全上线，预计两周内完成全链升级",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151460",
       "ts": 1798445888450,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【中证协召开固定收益与资信评级专业委员会主任委员会议及全体会议】金十数据12月28日讯，中国证券业协会固定收益与资信评级专业委员会主任委员会议及全体会议12月16日在北京召开。会议审议委员会2026年工作及2027年重点工作建议，并就证券公司债券执业质量评价工作开展交流研讨。会议通报了四项委员会年度重点研究情况，听取了参会委员对2027年重点工作的意见和建议，并围绕证券公司债券执业质量评价办法的修订事项进行了研讨和交流。会议强调，推动多层次债券市场高质量发展，需要监管和行业的共同努力，委员会作为监管部门与行业沟通的桥梁纽带，要积极参与债券市场的法制建设，强化声誉约束，压实中介机构履职责任，维护良性行业生态。同时，聚焦债券承销、受托管理及资信评级等业务发展中的新变化、新趋势、新问题，深入开展专题研究，加强研究成果转化运用，为监管决策、协会履职和行业实践提供专业支撑。下一步，委员会将充分发挥“办事、议事、交流”的平台功能，细化2027年重点工作安排，完善重点课题研究工作机制，发挥智库功能，积极建言献策，为健全多层次债券市场体系做出更大贡献。",
-      "url": "https://flash.jin10.com/detail/20261228161722328800",
-      "ts": 1798445842000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十图示：2026年12月28日（周一）全球股市指数-欧洲市场（盘初）",
-      "url": "https://flash.jin10.com/detail/20261228161639748800",
-      "ts": 1798445799000,
-      "source": "金十快訊"
     },
     {
       "title": "韩国加密网红 Etherfather 再因 Meme 币 KIMCHI 涉嫌操纵市场被起诉",
@@ -1612,36 +1642,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151452",
       "ts": 1798442006305,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "BTC 跌破 48,000 美元，24 小时跌幅 3.1%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151451",
-      "ts": 1798441847734,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Altman 纳帕庄园许可显示约 140 万美元离网太阳能，桑德斯质疑亿万富翁在为末日做准备",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151450",
-      "ts": 1798441347002,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Bithumb 将 ACH、A8 列为投资警示对象",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151449",
-      "ts": 1798441210838,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "港股大模型股持续下挫，智谱跌超 15%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151448",
-      "ts": 1798439852271,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "2026 年全球市场 12 笔标志性交易：AI 天才回撤、超 1000% 突袭押注与华尔街沉浮",
-      "url": "https://www.techflowpost.com/zh-CN/article/36438",
-      "ts": 1798438992024,
-      "source": "TechFlow"
     }
   ],
   "econ": [
@@ -15690,7 +15690,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15702,56 +15702,56 @@
       "lagDays": 4
     },
     "mvrv": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-27"
     },
     "dominance": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798446632770,
-      "source": "公告多來源：Binance 公告／OKX 公告／The Block／Solana 治理／Cointelegraph／SEC 監管／Uniswap 治理",
+      "fetchedAt": 1798448412279,
+      "source": "公告多來源：Binance 公告／Cointelegraph／SEC 監管／The Block／OKX 公告／Solana 治理／Uniswap 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
         "Binance 公告": 10,
-        "The Block": 10,
         "Cointelegraph": 10,
+        "The Block": 10,
         "OKX 公告": 10,
         "Uniswap 治理": 10,
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798446609269
+      "latestTs": 1798448374288
     },
     "cryptoNews": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 10,
-        "金十快訊・重要": 5,
-        "TechFlow 快訊": 13,
-        "TechFlow": 2
+        "金十快訊・重要": 6,
+        "金十快訊": 9,
+        "TechFlow 快訊": 14,
+        "TechFlow": 1
       },
-      "latestTs": 1798446611000,
+      "latestTs": 1798448321000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15765,7 +15765,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "經濟日曆累積合併",
       "count": 1199,
       "stale": false,
@@ -15776,19 +15776,19 @@
       "latestTs": 1800306000000
     },
     "uniBurn": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798446632770,
+      "fetchedAt": 1798448412279,
       "source": "Solana status",
       "count": 1,
       "stale": false
