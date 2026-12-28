@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798437604137,
+  "publishedAt": 1798439432225,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 55.10022953477333,
-    "ethPct": 10.775738548956152,
-    "totalMcapUsd": 1765611189820.388,
-    "totalMcapChange24hPct": -4.155148240650933
+    "btcPct": 55.12742349715701,
+    "ethPct": 10.771301129892729,
+    "totalMcapUsd": 1765514474092.0671,
+    "totalMcapChange24hPct": -4.182360682698872
   },
   "gov": [
     {
@@ -1092,62 +1092,68 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798437577898,
+      "ts": 1798439384051,
       "source": "Binance 公告"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798437600000,
+      "source": "Cointelegraph"
     },
     {
       "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
@@ -1219,12 +1225,6 @@
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
       "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": 1798221600000,
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": 1798214698000,
       "source": "Cointelegraph"
     },
     {
@@ -1464,6 +1464,90 @@
   ],
   "cryptoNews": [
     {
+      "title": "港股大模型股持续下挫，智谱(02513.HK)跌超15%，MINIMAX-W(00100.HK)跌超7%。",
+      "url": "https://flash.jin10.com/detail/20261228142359148800",
+      "ts": 1798439039000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "万亿美元资管巨头展望2027年：AI投资料放缓、原油转向过剩，长债承压",
+      "url": "https://flash.jin10.com/detail/20261228142354942800",
+      "ts": 1798439034000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十数据整理：每日全球大宗商品市场要闻速递（2026-12-28）",
+      "url": "https://flash.jin10.com/detail/20261228142345088800",
+      "ts": 1798439025000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【菲律宾央行考虑取消银行债券账面亏损监管豁免措施】金十数据12月28日讯，据知情人士透露，菲律宾央行计划终止一项监管措施，该措施此前允许银行在计算监管资本时排除部分暂时性债券市场亏损，以避免此类亏损侵蚀银行的监管资本。菲律宾央行于6月推出这项措施，以帮助银行缓冲中东冲突引发的市场波动冲击。该措施允许银行在计算监管资本时，不将部分以菲律宾比索计价的政府证券未实现亏损纳入考量，从而维持银行的放贷能力。知情人士表示，考虑到银行并未申请延长该措施，菲律宾央行将按照原定计划，允许该措施于12月底到期。",
+      "url": "https://flash.jin10.com/detail/20261228142332914800",
+      "ts": 1798439012000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "2026 年全球市场 12 笔标志性交易：AI 天才回撤、超 1000% 突袭押注与华尔街沉浮",
+      "url": "https://www.techflowpost.com/zh-CN/article/36438",
+      "ts": 1798438992024,
+      "source": "TechFlow"
+    },
+    {
+      "title": "2027年十大黑天鹅：市场都在防加息，真正的雷却藏在这10处",
+      "url": "https://flash.jin10.com/detail/20261228142036740800",
+      "ts": 1798438836000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "野村确定将瑞士加密子公司 Laser Digital 出售给英国 Marex，后者将收购其 100%股权",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151447",
+      "ts": 1798438728965,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【主力资金流向前十大个股】金十数据12月28日讯，截至2026年12月28日（周一）14:10，永鼎股份获主力资金净流入7.73亿元居首位，其次分别是神州信息（7.65亿元）、国光电器（4.24亿元）、中际旭创（3.99亿元）、通鼎互联（3.85亿元）、秦川机床（2.91亿元）、至纯科技（2.73亿元）、长飞光纤（2.69亿元）、天融信（2.55亿元）、中京电子（2.51亿元）；主力资金流出规模居首的个股是招商银行（-4.61亿元），其次是紫金矿业（-3.95亿元）、启明星辰（-3.42亿元）、东方海洋（-3.39亿元）、立讯精密（-2.84亿元）、东方财富（-2.74亿元）、长鑫科技（-2.69亿元）、二六三（-2.58亿元）、寒武纪（-2.38亿元）、工商银行（-2.28亿元）。",
+      "url": "https://flash.jin10.com/detail/20261228141019354800",
+      "ts": 1798438219000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【期货热点追踪】马来西亚棕榈油370万吨高库存压顶！估值已至高位。盈利预期与成本压力交织，种植板块能否打破僵局？",
+      "url": "https://flash.jin10.com/detail/20261228140901101800",
+      "ts": 1798438141000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "金十数据整理：每日全球外汇市场要闻速递（2026-12-28）",
+      "url": "https://flash.jin10.com/detail/20261228140633118800",
+      "ts": 1798437993000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美国天然气期货日内跌幅达6%，现报2.937美元/百万英热。",
+      "url": "https://flash.jin10.com/detail/20261228140520384800",
+      "ts": 1798437920000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "芬兰统计局：芬兰12月消费者信心指数为-8.4点。",
+      "url": "https://flash.jin10.com/detail/20261228140130466800",
+      "ts": 1798437690000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "芬兰工业联合会：芬兰12月工业信心指数上升2点。",
+      "url": "https://flash.jin10.com/detail/20261228140120263800",
+      "ts": 1798437680000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【金蝶内部人士：已有数家规模较大的客户被转走数百万元至数千万元资金】金十数据12月28日讯，12月28日早盘，网络安全、量子科技概念股再度走强。个股方面，天融信、麒麟信安、永信至诚、纬德信息涨幅居前。消息面上，国内50余家第三方支付机构的银企直连业务端口及相关结算账户遭到黑客借助AI工具发起的入侵。涉事企业多使用金蝶、用友等主流ERP系统，个别企业账户资金被盗划数百万元，部分攻击链条还涉及第四方接口。记者从金蝶内部人士了解到，上周已紧急通知客户关闭银企互联相关服务器，暂停通过ERP系统发起支付指令。“断电就用不了银企互联了，物理上就断了这个从ERP发起支付的指令。”该人士表示，据其了解，已有数家规模较大的客户被转走数百万元至数千万元资金。截至发稿，金蝶、用友尚未就此次事件作进一步回复，也未对上述金额予以确认。",
+      "url": "https://flash.jin10.com/detail/20261228140013560800",
+      "ts": 1798437613000,
+      "source": "金十快訊"
+    },
+    {
       "title": "研究人员诱导亚马逊 AI 健康助手识别自身代码漏洞",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151446",
       "ts": 1798437559738,
@@ -1494,72 +1578,6 @@
       "source": "金十快訊"
     },
     {
-      "title": "【2026跨年档预售票房超5000万】金十数据12月28日讯，据猫眼专业版数据，2026年跨年档预售票房超5000万。",
-      "url": "https://flash.jin10.com/detail/20261228135523348800",
-      "ts": 1798437323000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【李强出席澜沧江-湄公河合作第五次领导人会议】金十数据12月28日讯，12月28日，国务院总理李强在广西桂林出席澜沧江-湄公河合作第五次领导人会议。李强和泰国总理阿努廷共同主持会议，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴出席。李强表示，中方愿同各方一道，启动制定澜湄合作第三个五年行动计划，加快打造“澜湄合作2.0”。一是建设具有韧性的澜湄流域经济发展带。推动建设更加开放的区域大市场，打造稳定包容、高效便捷的营商环境，推动澜湄水陆空互联互通，助力地区国家发展。二是培育壮大新兴领域经济动能。建立澜湄数字经济合作对话机制，推动人工智能等技术创新和产业应用，深化新能源汽车、航空航天、海洋科技等领域合作，维护产供链稳定安全。三是持续提升生态治理水平。推进“绿色澜湄计划”，打造知识共享平台，实施更多清洁能源项目，提升区域防灾减灾救灾能力和流域水资源综合治理水平。四是增进地区民众交流往来。用好澜湄旅游城市合作联盟，加强文化、体育、旅游、教育、执法安全等领域合作，加大打击网赌电诈，推动司法合作机制化，共同营造良好安全环境。",
-      "url": "https://flash.jin10.com/detail/20261228135028732800",
-      "ts": 1798437028000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【国内金饰克价维持稳定】金十数据12月28日讯，今日国内黄金饰品价格对比显示，品牌足金饰品报价较上周保持稳定，变化不大，多家报价维持在1093-1095元/克。",
-      "url": "https://flash.jin10.com/detail/20261228134911340800",
-      "ts": 1798436951000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【期货热点追踪】印度禁令限制甘蔗制乙醇，但糖厂开工率竟现反常韧性。糖价飙升之下，蔗农回款与行业盈利将何去何从？",
-      "url": "https://flash.jin10.com/detail/20261228134812616800",
-      "ts": 1798436892000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "美元兑日元USD/JPY突破前高，刷新7月30日以来最高水平，现报162.39，日内涨0.36%。",
-      "url": "https://flash.jin10.com/detail/20261228134500674800",
-      "ts": 1798436700000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【今日重点关注的财经数据与事件：2026年12月28日 周一】\n① 23:30 美国12月达拉斯联储商业活动指数",
-      "url": "https://flash.jin10.com/detail/20261228134000001800",
-      "ts": 1798436400000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "恒生科技指数午后跌幅扩大至3%，恒生指数现跌1.14%。",
-      "url": "https://flash.jin10.com/detail/20261228133531451800",
-      "ts": 1798436131000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "台湾加权指数12月28日（周一）收盘下跌169.68点，跌幅0.45%，报37870.34点。",
-      "url": "https://flash.jin10.com/detail/20261228133529285800",
-      "ts": 1798436129000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【奇安信上线“AI攻击风险雷达” 已监测到超40个AI攻击框架】金十数据12月28日讯，近日，奇安信威胁情报中心正式上线“AI攻击风险雷达”，对外提供专项AI攻击情报，应对AI攻击从工具辅助向智能体自动化演进带来的安全挑战。奇安信监测数据显示，12月中旬以来，公开披露的AI攻击事件密集增加，近两个月收到的安全事件应急请求已远超今年上半年总和。目前，该雷达已收录超过40个活跃于真实网络环境的AI攻击框架，高频利用漏洞中，2026年新披露的漏洞占比超过50%。奇安信指出，AI正加速攻击全流程自动化，大幅降低网络攻击成本，留给企业修复漏洞的时间窗口正从“周”缩短至“天”。目前，相关AI攻击情报已全面接入奇安信天擎、天眼、防火墙、AISOC等产品，并对外开放情报体验数据包下载及全量数据订阅申请。",
-      "url": "https://flash.jin10.com/detail/20261228132916257800",
-      "ts": 1798435756000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【韩国延长650亿美元外汇互换协议至2027年底】金十数据12月28日讯，韩国外汇当局周一表示，已与韩国国民年金公团达成协议，将650亿美元规模的货币互换额度延长至2027年底。该机制旨在满足全球第三大公共养老基金的美元需求，同时避免对韩国境内即期外汇市场造成压力。自2022年以来，该项外汇互换协议每年都会续签并扩大规模。",
-      "url": "https://flash.jin10.com/detail/20261228132232003800",
-      "ts": 1798435352000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "智谱(02513.HK)午后跌幅扩大至10%。",
-      "url": "https://flash.jin10.com/detail/20261228132134333800",
-      "ts": 1798435294000,
-      "source": "金十快訊"
-    },
-    {
       "title": "Mt. Gox 过去一小时累计转移约 34358 枚 BTC",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151444",
       "ts": 1798435276410,
@@ -1570,12 +1588,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151443",
       "ts": 1798435223435,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "韩国外汇当局与韩国国民年金公团已同意，将规模650亿美元的外汇互换协议期限延长至2027年底。",
-      "url": "https://flash.jin10.com/detail/20261228132017595800",
-      "ts": 1798435217000,
-      "source": "金十快訊"
     },
     {
       "title": "拆解摩根士丹利 27 年投资展望：11 大投资主题，61 只股票的机会与风险",
@@ -1630,18 +1642,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151437",
       "ts": 1798431060771,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "开发者称 Claude Desktop 设备检测模块可查询系统信息",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151436",
-      "ts": 1798430558838,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "被黑客逼疯的华尔街，把打印机和磁带买成了“抗 AI 神股”",
-      "url": "https://www.techflowpost.com/zh-CN/article/36434",
-      "ts": 1798430050658,
-      "source": "TechFlow"
     }
   ],
   "econ": [
@@ -15506,11 +15506,11 @@
       "total30d": 5952346
     },
     "volume": {
-      "total24h": 818403425,
+      "total24h": 833365222,
       "total7d": 8394422302.01,
       "total30d": 50801720008.4
     },
-    "tvlUsd": 2676577324
+    "tvlUsd": 2676569000
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -15670,7 +15670,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）＋Farside 整理表 ETH",
       "count": 20,
       "stale": false,
@@ -15682,27 +15682,27 @@
       "lagDays": 4
     },
     "mvrv": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-27"
     },
     "dominance": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "Snapshot",
       "count": 80,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798437604137,
-      "source": "公告多來源：OKX 公告／The Block／Cointelegraph／Binance 公告／SEC 監管／Solana 治理／Uniswap 治理",
+      "fetchedAt": 1798439432225,
+      "source": "公告多來源：Solana 治理／Binance 公告／SEC 監管／The Block／Cointelegraph／Uniswap 治理／OKX 公告",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -15714,24 +15714,24 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798437577898
+      "latestTs": 1798439384051
     },
     "cryptoNews": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 11,
-        "金十快訊・重要": 7,
-        "金十快訊": 8,
-        "TechFlow": 4
+        "金十快訊・重要": 8,
+        "金十快訊": 7,
+        "TechFlow": 4,
+        "TechFlow 快訊": 11
       },
-      "latestTs": 1798437559738,
+      "latestTs": 1798439039000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -15745,7 +15745,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "經濟日曆累積合併",
       "count": 1198,
       "stale": false,
@@ -15756,19 +15756,19 @@
       "latestTs": 1800306000000
     },
     "uniBurn": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798437604137,
+      "fetchedAt": 1798439432225,
       "source": "Solana status",
       "count": 1,
       "stale": false
