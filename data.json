@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798657782969,
+  "publishedAt": 1798659279860,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.28188153403376,
-    "ethPct": 10.634420620344397,
-    "totalMcapUsd": 1801230501548.0425,
-    "totalMcapChange24hPct": -2.0910221533335775
+    "btcPct": 54.22285752676703,
+    "ethPct": 10.619104820283166,
+    "totalMcapUsd": 1788822010259.2517,
+    "totalMcapChange24hPct": -2.2772188882930458
   },
   "gov": [
     {
@@ -1056,62 +1056,68 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798657753846,
+      "ts": 1798659246874,
       "source": "Binance 公告"
+    },
+    {
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798657785000,
+      "source": "Cointelegraph"
     },
     {
       "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
@@ -1195,12 +1201,6 @@
       "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
       "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": 1798618175000,
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": 1798585360000,
       "source": "Cointelegraph"
     },
     {
@@ -1428,6 +1428,60 @@
   ],
   "cryptoNews": [
     {
+      "title": "【美联储会议纪要：市场隐含的近期政策利率预期路径有所上移】金十数据12月31日讯，美联储12月会议纪要显示，公开市场操作负责人指出，自10月会议以来，市场隐含的利率预期路径总体变化不大，大致对应从此次会议至2027年末累计加息三次，每次25个基点。工作人员指出，市场隐含的近期政策利率预期路径有所上移，市场认为12月和次年1月会议最有可能的结果均为加息25个基点，但对1月加息的判断存在更大不确定性。该部门的市场预期调查显示，受访者预测的利率路径略低于市场定价所隐含的路径。调查中出现频率最高的预期为，2026年12月和2027年3月各加息一次。受访者的预测中值显示，2028年和2029年期间将累计降息三次。",
+      "url": "https://flash.jin10.com/detail/20261231033158931800",
+      "ts": 1798659118000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "WTI原油期货结算价为每桶76.36美元，下跌2.57美元，跌幅3.26%。",
+      "url": "https://flash.jin10.com/detail/20261231033114425800",
+      "ts": 1798659074000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美联储会议纪要：金融条件有所收紧，但整体尚不具有限制性】金十数据12月31日讯，美联储12月会议纪要显示，与会者普遍认为，近几个月金融条件有所收紧，主要反映出私营部门借贷利率上升、金融市场波动加剧以及美元走强。投资者重新评估AI相关企业的风险，以及市场对更高政策利率路径的预期，也是推动金融条件收紧的重要因素。在就金融条件对经济活动影响发表评论的与会者中，没有人认为当前金融条件整体上已具有限制性。数名与会者认为，金融条件收紧有助于放缓需求增长并缓解通胀压力。两名与会者指出，高抵押贷款利率导致住房市场和非AI相关商业地产领域持续疲软。数名与会者还讨论了近期金融条件收紧将在多大程度上影响经济前景及适宜的货币政策立场。",
+      "url": "https://flash.jin10.com/detail/20261231032130589800",
+      "ts": 1798658490000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Hyperliquid 再获 1375 万枚 USDC 储备利息，累计约 5916 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151792",
+      "ts": 1798658323414,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "恒指期货夜盘收跌0.74%，报22599点，低水125点。",
+      "url": "https://flash.jin10.com/detail/20261231031710398800",
+      "ts": 1798658230000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美股三大指数延续此前跌势，均跌超1%，英伟达(NVDA.O)扩大跌幅至3%。",
+      "url": "https://flash.jin10.com/detail/20261231031708706800",
+      "ts": 1798658228000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "特朗普签署法案，禁止受监管预测市场提供战争及死亡合约",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151791",
+      "ts": 1798658135272,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美联储会议纪要提及网络安全风险",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151790",
+      "ts": 1798657962618,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "“美联储传声筒”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者讨论了如何最好地传达委员会从会议间期收到的数据中获得的认识，并指出在会后声明中提及相关动态有助于阐明采取政策行动的依据。”",
+      "url": "https://flash.jin10.com/detail/20261231030930781800",
+      "ts": 1798657770000,
+      "source": "金十快訊"
+    },
+    {
       "title": "【美联储会议纪要显示进一步加息的强烈倾向 对通胀的担忧加剧】金十数据12月31日讯，美联储12月会议纪要显示，绝大多数与会官员认为2027年有必要进一步加息。其理由在于：通胀仍处于高位，经济预计将持续增长，且当前的货币政策尚未紧缩到足以抑制需求的程度。会议纪要指出：“几乎所有与会者都认为，根据他们的基准预测，进一步提高联邦基金利率目标区间可能是合适的。”这反映出决策者之间正逐渐形成共识：通胀之所以持续，更多是源于经济的强劲表现，尤其是企业在人工智能技术领域的大规模投资，而非仅仅是此前油价波动或关税冲击等暂时性因素所致。纪要还提到，<b>有几位与会者表示，如果通胀未能显示出向2%目标迈进的令人信服的进展，他们准备支持以超过25个基点的幅度进行加息</b>。这份纪要进一步强化了投资者对美联储12月会议“相对鹰派”的解读。市场普遍预期，美联储将在1月会议上再次加息，并可能在3月或4月继续加息。",
       "url": "https://flash.jin10.com/detail/20261231030444031800",
       "ts": 1798657484000,
@@ -1479,42 +1533,6 @@
       "title": "美联储会议纪要：官员们表示劳动力市场接近充分就业。",
       "url": "https://flash.jin10.com/detail/20261231030200842800",
       "ts": 1798657320000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要：多位与会者指出，网络安全事件可能加剧下行风险。",
-      "url": "https://flash.jin10.com/detail/20261231030159435800",
-      "ts": 1798657319000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "美联储会议纪要：许多官员表示，紧缩的金融环境并未抑制需求。",
-      "url": "https://flash.jin10.com/detail/20261231030142527800",
-      "ts": 1798657302000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要：少数与会者指出，政策立场已足够具有限制性，可实现2%的通胀目标，但这可能与劳动力市场状况走软相关。",
-      "url": "https://flash.jin10.com/detail/20261231030139209800",
-      "ts": 1798657299000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "<b>美联储会议纪要：多数官员表示，降低通胀的进展已经停滞。</b>",
-      "url": "https://flash.jin10.com/detail/20261231030121671800",
-      "ts": 1798657281000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要：几乎所有官员都认为通胀风险偏向上行。",
-      "url": "https://flash.jin10.com/detail/20261231030111843800",
-      "ts": 1798657271000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "<b>美联储会议纪要：与会者指出，能源价格下跌以及人工智能投资放缓能在多大程度上有助于降低通胀，存在“相当大的不确定性”。</b>",
-      "url": "https://flash.jin10.com/detail/20261231030110329800",
-      "ts": 1798657270000,
       "source": "金十快訊"
     },
     {
@@ -1587,24 +1605,6 @@
       "title": "美国财政部 GENIUS 法案新规生效，稳定币州级监管门槛定为 100 亿美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151778",
       "ts": 1798643037062,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Bybit 联合香港理工大学研究成果入选 NDSS 2027，揭示比特币分叉链新型资产安全风险",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151777",
-      "ts": 1798642620949,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SOL Strategies 再售出 20408 枚 SOL，筹资约 117 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151776",
-      "ts": 1798642225257,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美国 12 月芝加哥 PMI 降至 53.9，低于预期",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151775",
-      "ts": 1798642220487,
       "source": "TechFlow 快訊"
     }
   ],
@@ -15988,21 +15988,21 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 2158062.9,
+      "total24h": 2155068.68,
       "total7d": 9284171.18,
       "total30d": 50741318.480000004
     },
     "revenue": {
-      "total24h": 231294,
+      "total24h": 186142,
       "total7d": 806881,
       "total30d": 6368176
     },
     "volume": {
-      "total24h": 1285396962,
+      "total24h": 1265973194,
       "total7d": 7355713709.01,
       "total30d": 49278277327.59
     },
-    "tvlUsd": 2665688165
+    "tvlUsd": 2654365184
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -16198,7 +16198,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -16210,55 +16210,55 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-29"
     },
     "dominance": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798659279860,
       "source": "CoinGecko global",
       "count": 1,
-      "stale": true
+      "stale": false
     },
     "gov": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "Snapshot",
       "count": 77,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798657782969,
-      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／Solana 治理／OKX 公告／Uniswap 治理／SEC 監管",
+      "fetchedAt": 1798659279860,
+      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／OKX 公告／Uniswap 治理／Solana 治理／SEC 監管",
       "count": 62,
       "stale": false,
       "sourceCounts": {
         "Binance 公告": 10,
-        "The Block": 10,
         "Cointelegraph": 10,
+        "The Block": 10,
         "OKX 公告": 10,
         "Uniswap 治理": 10,
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798657753846
+      "latestTs": 1798659246874
     },
     "cryptoNews": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 3,
-        "金十快訊": 12,
-        "TechFlow 快訊": 15
+        "金十快訊": 14,
+        "TechFlow 快訊": 15,
+        "金十快訊・重要": 1
       },
-      "latestTs": 1798657484000,
+      "latestTs": 1798659118000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "經濟日曆多源合併",
       "count": 31,
       "stale": false,
@@ -16272,7 +16272,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "經濟日曆累積合併",
       "count": 1275,
       "stale": false,
@@ -16283,19 +16283,19 @@
       "latestTs": 1800489000000
     },
     "uniBurn": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798657782969,
+      "fetchedAt": 1798659279860,
       "source": "Solana status",
       "count": 1,
       "stale": false
