@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798652076042,
+  "publishedAt": 1798657782969,
   "etf": [
     {
       "asset": "BTC",
@@ -1056,61 +1056,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798652040718,
+      "ts": 1798657753846,
       "source": "Binance 公告"
     },
     {
@@ -1428,100 +1428,124 @@
   ],
   "cryptoNews": [
     {
-      "title": "巴西央行：上周资金净流出21.79亿美元。",
-      "url": "https://flash.jin10.com/detail/20261231013318046800",
-      "ts": 1798651998000,
+      "title": "【美联储会议纪要显示进一步加息的强烈倾向 对通胀的担忧加剧】金十数据12月31日讯，美联储12月会议纪要显示，绝大多数与会官员认为2027年有必要进一步加息。其理由在于：通胀仍处于高位，经济预计将持续增长，且当前的货币政策尚未紧缩到足以抑制需求的程度。会议纪要指出：“几乎所有与会者都认为，根据他们的基准预测，进一步提高联邦基金利率目标区间可能是合适的。”这反映出决策者之间正逐渐形成共识：通胀之所以持续，更多是源于经济的强劲表现，尤其是企业在人工智能技术领域的大规模投资，而非仅仅是此前油价波动或关税冲击等暂时性因素所致。纪要还提到，<b>有几位与会者表示，如果通胀未能显示出向2%目标迈进的令人信服的进展，他们准备支持以超过25个基点的幅度进行加息</b>。这份纪要进一步强化了投资者对美联储12月会议“相对鹰派”的解读。市场普遍预期，美联储将在1月会议上再次加息，并可能在3月或4月继续加息。",
+      "url": "https://flash.jin10.com/detail/20261231030444031800",
+      "ts": 1798657484000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美联储会议纪要：官员们认为整体而言金融条件并不紧缩。",
+      "url": "https://flash.jin10.com/detail/20261231030348031800",
+      "ts": 1798657428000,
       "source": "金十快訊"
     },
     {
-      "title": "巴西央行：截至12月24日的当月累计资金净流出48.14亿美元。",
-      "url": "https://flash.jin10.com/detail/20261231013313055800",
-      "ts": 1798651993000,
+      "title": "美元指数维持此前涨幅，最新上涨0.13%，报106.93。",
+      "url": "https://flash.jin10.com/detail/20261231030325168800",
+      "ts": 1798657405000,
       "source": "金十快訊"
     },
     {
-      "title": "金十图示：2026年12月30日（周三）美股热门股票行情一览（美股盘中）",
-      "url": "https://flash.jin10.com/detail/20261231013116671800",
-      "ts": 1798651876000,
+      "title": "美联储会议纪要公布后，现货黄金变动不大，最新下跌0.46%，报每盎司3,526.86美元。",
+      "url": "https://flash.jin10.com/detail/20261231030304858800",
+      "ts": 1798657384000,
       "source": "金十快訊"
     },
     {
-      "title": "金十图示：2026年12月30日（周三）热门中概股行情一览（美股盘中）",
-      "url": "https://flash.jin10.com/detail/20261231013017871800",
-      "ts": 1798651817000,
+      "title": "美联储会议纪要：美联储工作人员的通胀预测高于为10月会议准备的预测；对2026年和2027年GDP增长的展望略强。",
+      "url": "https://flash.jin10.com/detail/20261231030230032800",
+      "ts": 1798657350000,
       "source": "金十快訊"
     },
     {
-      "title": "据半岛电视台：也门政府军表示，对马里布省南部战线的胡塞武装阵地和集结点进行了炮击。",
-      "url": "https://flash.jin10.com/detail/20261231012009859800",
-      "ts": 1798651209000,
+      "title": "美联储会议纪要：几位与会者指出，近期价格压力已在各行业变得更加普遍。",
+      "url": "https://flash.jin10.com/detail/20261231030213754800",
+      "ts": 1798657333000,
       "source": "金十快訊"
     },
     {
-      "title": "马斯克：特斯拉(TSLA.O)对比其他汽车，就像智能手机对比翻盖手机。",
-      "url": "https://flash.jin10.com/detail/20261231011939270800",
-      "ts": 1798651179000,
+      "title": "美联储会议纪要：许多官员担心高企的通胀可能变得根深蒂固。",
+      "url": "https://flash.jin10.com/detail/20261231030207411800",
+      "ts": 1798657327000,
       "source": "金十快訊"
     },
     {
-      "title": "【古巴常驻联合国代表否认古方与美国存在任何谈判】金十数据12月31日讯，当地时间12月30日，古巴常驻联合国代表索韦龙·古斯曼明确否认与美国存在任何谈判。索韦龙·古斯曼还表示，古巴不会在压力下谈判。有分析认为，索韦龙·古斯曼的表态直接回应了美国总统特朗普关于美国务卿鲁比奥“正在与古巴官员对话”的说法。",
-      "url": "https://flash.jin10.com/detail/20261231011149684800",
-      "ts": 1798650709000,
+      "title": "美联储会议纪要：与会者还指出，科技行业前景重新评估、金融市场波动以及地缘政治事态发展带来下行风险。",
+      "url": "https://flash.jin10.com/detail/20261231030205854800",
+      "ts": 1798657325000,
       "source": "金十快訊"
     },
     {
-      "title": "乌克兰总统泽连斯基：俄罗斯持续袭击乌克兰能源基础设施，导致北部、东部和中部地区再次大范围停电，普京真正意图是给乌克兰及其民众制造痛苦，若其行为得不到国际社会特别是美国的谴责，战争将持续更久。",
-      "url": "https://flash.jin10.com/detail/20261231011102713800",
-      "ts": 1798650662000,
+      "title": "美联储会议纪要：官员们表示劳动力市场接近充分就业。",
+      "url": "https://flash.jin10.com/detail/20261231030200842800",
+      "ts": 1798657320000,
       "source": "金十快訊"
     },
     {
-      "title": "【美情报机构评估：特朗普政府施压逾一年，古巴政权仍根基稳固】金十数据12月31日讯，据CNN援引知情人士报道，美国情报机构评估认为，尽管特朗普政府持续施加经济和军事压力逾一年，古巴政权依然根基稳固，尚无濒临垮台的迹象。古巴领导层相信能够撑过特朗普任期，美军本周对哈瓦那一处海军设施的打击也不太可能促成政权更迭。部分美国官员和专家认为，即使扩大军事干预，甚至抓捕古巴高层领导人，也难以复制委内瑞拉模式。古巴经过数十年的权力巩固，已形成庞大且意识形态一致的行政和军事领导队伍。美国国务卿鲁比奥也承认，古巴国内缺乏替代现政权的权力体系。美方仍试图通过古巴现有领导层推动政治变革，鲁比奥在空袭后曾与劳尔·卡斯特罗的孙子通话，但此前的接触尚未取得外交突破。部分美方官员担忧，有限军事打击可能适得其反，强化古巴领导层的对美强硬立场，并提升其国内支持度。",
-      "url": "https://flash.jin10.com/detail/20261231010954496800",
-      "ts": 1798650594000,
+      "title": "美联储会议纪要：多位与会者指出，网络安全事件可能加剧下行风险。",
+      "url": "https://flash.jin10.com/detail/20261231030159435800",
+      "ts": 1798657319000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美联储会议纪要：许多官员表示，紧缩的金融环境并未抑制需求。",
+      "url": "https://flash.jin10.com/detail/20261231030142527800",
+      "ts": 1798657302000,
       "source": "金十快訊"
     },
     {
-      "title": "据CNN：美国情报评估认为古巴政权依然根深蒂固。",
-      "url": "https://flash.jin10.com/detail/20261231010355291800",
-      "ts": 1798650235000,
+      "title": "美联储会议纪要：少数与会者指出，政策立场已足够具有限制性，可实现2%的通胀目标，但这可能与劳动力市场状况走软相关。",
+      "url": "https://flash.jin10.com/detail/20261231030139209800",
+      "ts": 1798657299000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "<b>美联储会议纪要：多数官员表示，降低通胀的进展已经停滞。</b>",
+      "url": "https://flash.jin10.com/detail/20261231030121671800",
+      "ts": 1798657281000,
       "source": "金十快訊"
+    },
+    {
+      "title": "美联储会议纪要：几乎所有官员都认为通胀风险偏向上行。",
+      "url": "https://flash.jin10.com/detail/20261231030111843800",
+      "ts": 1798657271000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<b>美联储会议纪要：与会者指出，能源价格下跌以及人工智能投资放缓能在多大程度上有助于降低通胀，存在“相当大的不确定性”。</b>",
+      "url": "https://flash.jin10.com/detail/20261231030110329800",
+      "ts": 1798657270000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Oura 从 IPO 申报文件中移除定价及发行规模",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151789",
+      "ts": 1798656310551,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "NMTD 加仓 BTC 多单，持仓价值升至 6573 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151788",
+      "ts": 1798654818949,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "贝莱德关联地址向 Coinbase Prime 转入约 1.63 万枚 ETH",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151787",
+      "ts": 1798653667338,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美股盘中：标普 500 与纳斯达克 100 由涨转跌，道指跌约 0.7%，Okta 涨约 7.5%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151786",
+      "ts": 1798652526991,
+      "source": "TechFlow 快訊"
     },
     {
       "title": "ZEC 持有者投票批准向 zkDragon 团队拨款 84 万美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151785",
       "ts": 1798649996353,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "波兰总统任命雅罗斯瓦夫·库亚夫斯基为央行货币政策委员会成员。",
-      "url": "https://flash.jin10.com/detail/20261231005706084800",
-      "ts": 1798649826000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "古巴驻联合国大使：古巴领导人中无人考虑流亡。",
-      "url": "https://flash.jin10.com/detail/20261231005653144800",
-      "ts": 1798649813000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "古巴驻联合国大使：遭美国袭击的仓库属于古巴军方。",
-      "url": "https://flash.jin10.com/detail/20261231005455961800",
-      "ts": 1798649695000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "古巴驻联合国大使：美方未提供任何古巴构成威胁的证据。",
-      "url": "https://flash.jin10.com/detail/20261231005412379800",
-      "ts": 1798649652000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "古巴驻联合国大使：古巴希望与美国建立建设性关系。",
-      "url": "https://flash.jin10.com/detail/20261231005354701800",
-      "ts": 1798649634000,
-      "source": "金十快訊"
     },
     {
       "title": "Vitalik：以太坊原生抗量子账户升级提案已大幅更新",
@@ -1581,30 +1605,6 @@
       "title": "美国 12 月芝加哥 PMI 降至 53.9，低于预期",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151775",
       "ts": 1798642220487,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "FT：FBI 介入调查谷歌 Gemini 模型代码失窃事件",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151774",
-      "ts": 1798642216595,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "灰度：2026 年约四分之一加密代币跑赢比特币，创五年多新高",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151773",
-      "ts": 1798641694059,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "以太坊基金会研究员 Sanso：AI 辅助算法在 P-521 上优于 Pollard's rho",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151772",
-      "ts": 1798641471932,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美股开盘三大股指集体高开，Strategy 涨 2.68%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151771",
-      "ts": 1798641356701,
       "source": "TechFlow 快訊"
     }
   ],
@@ -1747,7 +1747,7 @@
       "ts": 1799134200000,
       "impact": "高",
       "star": 5,
-      "forecast": "—",
+      "forecast": "1.3%",
       "previous": "1.4%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -1780,7 +1780,7 @@
       "ts": 1799161200000,
       "impact": "高",
       "star": 5,
-      "forecast": "—",
+      "forecast": "55.1",
       "previous": "55.4",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -1791,7 +1791,7 @@
       "ts": 1799161200000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "69.5",
       "previous": "70.2",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -1802,7 +1802,7 @@
       "ts": 1799161200000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "7.75",
       "previous": "7.739",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -11936,7 +11936,7 @@
       "star": 2,
       "forecast": "—",
       "previous": "477",
-      "actual": "—",
+      "actual": "477",
       "source": "FXStreet 日曆"
     },
     {
@@ -12341,7 +12341,7 @@
       "ts": 1799051400000,
       "impact": "低",
       "star": 2,
-      "forecast": "—",
+      "forecast": "56.6",
       "previous": "56.7",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -12561,7 +12561,7 @@
       "ts": 1799134200000,
       "impact": "高",
       "star": 5,
-      "forecast": "—",
+      "forecast": "1.3%",
       "previous": "1.4%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -12671,7 +12671,7 @@
       "ts": 1799161200000,
       "impact": "高",
       "star": 5,
-      "forecast": "—",
+      "forecast": "55.1",
       "previous": "55.4",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -12682,7 +12682,7 @@
       "ts": 1799161200000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "69.5",
       "previous": "70.2",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -12693,7 +12693,7 @@
       "ts": 1799161200000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "7.75",
       "previous": "7.739",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -15988,21 +15988,21 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 2160162.38,
+      "total24h": 2158062.9,
       "total7d": 9284171.18,
       "total30d": 50741318.480000004
     },
     "revenue": {
-      "total24h": 220893,
+      "total24h": 231294,
       "total7d": 806881,
       "total30d": 6368176
     },
     "volume": {
-      "total24h": 1291858208,
+      "total24h": 1285396962,
       "total7d": 7355713709.01,
       "total30d": 49278277327.59
     },
-    "tvlUsd": 2669199559
+    "tvlUsd": 2665688165
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -16050,6 +16050,15 @@
       "symbol": "全市場",
       "title": "未來事件：HYPE 解質押（12/31）",
       "ts": 1798675200000
+    },
+    {
+      "ts": 1798657200000,
+      "symbol": "BTC",
+      "title": "FOMC 12月紀要偏鷹：幾乎所有官員支持2027再升息，少數不排除一次升超過1碼",
+      "body": "台北12/31 03:00公布的12/8–9 FOMC會議紀要顯示：幾乎所有與會者認為依基準預測進一步升息可能適當，多數認為通膨降向2%的進展停滯；少數官員曾認為12月一次升2碼有道理，另有少數表示若通膨未見令人信服的改善，未來升幅超過1碼也可能適當。市場公布前已估1月再升1碼機率約85%、點陣圖顯示2027年再升2–3碼，屬鷹派確認而非新決策。對現行答案：利空風險資產、反彈上方壓力更重，支持1月下旬後轉折、2月起回落的大方向；不改劇本硬條件，UNI主目標5.02–5.15與跌破4.42認錯不變，不因紀要追賣。",
+      "source": "FOMC 12/8–9會議紀要（台北2026-12-31 03:00公布）；Odaily引金十數據12/31 03:05、BriefMe引聯準會紀要交叉一致",
+      "direction": "oppose",
+      "level": "重大"
     },
     {
       "ts": 1798520820000,
@@ -16189,7 +16198,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -16201,7 +16210,7 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
@@ -16211,17 +16220,17 @@
       "fetchedAt": 1798652076042,
       "source": "CoinGecko global",
       "count": 1,
-      "stale": false
+      "stale": true
     },
     "gov": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "Snapshot",
       "count": 77,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798652076042,
-      "source": "公告多來源：Cointelegraph／The Block／Binance 公告／Uniswap 治理／OKX 公告／Solana 治理／SEC 監管",
+      "fetchedAt": 1798657782969,
+      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／Solana 治理／OKX 公告／Uniswap 治理／SEC 監管",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -16233,22 +16242,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798652040718
+      "latestTs": 1798657753846
     },
     "cryptoNews": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 15,
+        "金十快訊・重要": 3,
+        "金十快訊": 12,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798651998000,
+      "latestTs": 1798657484000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "經濟日曆多源合併",
       "count": 31,
       "stale": false,
@@ -16262,7 +16272,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "經濟日曆累積合併",
       "count": 1275,
       "stale": false,
@@ -16273,19 +16283,19 @@
       "latestTs": 1800489000000
     },
     "uniBurn": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798652076042,
+      "fetchedAt": 1798657782969,
       "source": "Solana status",
       "count": 1,
       "stale": false
@@ -16293,11 +16303,12 @@
     "majorNews": {
       "fetchedAt": 1798183840615,
       "source": "未知（舊鏡像無逐欄紀錄）",
-      "count": 20,
+      "count": 21,
       "stale": true,
       "sourceCounts": {
         "管家山寨監控紀錄": 6,
         "管家山寨審核（地雷）": 1,
+        "FOMC 12/8–9會議紀要（台北2026-12-31 03:00公布）；Odaily引金十數據12/31 03:05、BriefMe引聯準會紀要交叉一致": 1,
         "Farside Investors（Coincamps／Lookonchain 交叉一致）": 1,
         "The Times／USA Today／Le Temps 2026-12-28 晚間（台北）交叉一致；川普 Mar-a-Lago 記者會台北 22:30": 1,
         "川普 Truth Social 宣布，Reuters／BBC／Odaily 2026-12-28 15:11（台北）交叉一致；戰果未獨立證實": 1,
