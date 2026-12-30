@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798659279860,
+  "publishedAt": 1798666418751,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.22285752676703,
-    "ethPct": 10.619104820283166,
-    "totalMcapUsd": 1788822010259.2517,
-    "totalMcapChange24hPct": -2.2772188882930458
+    "btcPct": 54.372771995033474,
+    "ethPct": 10.617808984880819,
+    "totalMcapUsd": 1804907471740.8032,
+    "totalMcapChange24hPct": -1.6125507690409828
   },
   "gov": [
     {
@@ -1056,62 +1056,74 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798659246874,
+      "ts": 1798666396291,
       "source": "Binance 公告"
+    },
+    {
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798661065000,
+      "source": "Cointelegraph"
+    },
+    {
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798659507000,
+      "source": "Cointelegraph"
     },
     {
       "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -1186,22 +1198,10 @@
       "source": "OKX 公告"
     },
     {
-      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": 1798624866000,
-      "source": "Cointelegraph"
-    },
-    {
       "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
       "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
       "ts": 1798621262000,
       "source": "The Block"
-    },
-    {
-      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-      "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": 1798618175000,
-      "source": "Cointelegraph"
     },
     {
       "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
@@ -1428,21 +1428,99 @@
   ],
   "cryptoNews": [
     {
-      "title": "【美联储会议纪要：市场隐含的近期政策利率预期路径有所上移】金十数据12月31日讯，美联储12月会议纪要显示，公开市场操作负责人指出，自10月会议以来，市场隐含的利率预期路径总体变化不大，大致对应从此次会议至2027年末累计加息三次，每次25个基点。工作人员指出，市场隐含的近期政策利率预期路径有所上移，市场认为12月和次年1月会议最有可能的结果均为加息25个基点，但对1月加息的判断存在更大不确定性。该部门的市场预期调查显示，受访者预测的利率路径略低于市场定价所隐含的路径。调查中出现频率最高的预期为，2026年12月和2027年3月各加息一次。受访者的预测中值显示，2028年和2029年期间将累计降息三次。",
-      "url": "https://flash.jin10.com/detail/20261231033158931800",
-      "ts": 1798659118000,
+      "title": "当地时间12月30日，厄瓜多尔空军一架比奇“空中国王”350i型飞机在准备降落时报告紧急情况，随后坠毁在厄瓜多尔南部城市昆卡一处居民区。",
+      "url": "https://flash.jin10.com/detail/20261231053225042800",
+      "ts": 1798666345000,
       "source": "金十快訊"
     },
     {
-      "title": "WTI原油期货结算价为每桶76.36美元，下跌2.57美元，跌幅3.26%。",
-      "url": "https://flash.jin10.com/detail/20261231033114425800",
-      "ts": 1798659074000,
+      "title": "据美联社：乌干达总统表示，将于1月开始出口原油。",
+      "url": "https://flash.jin10.com/detail/20261231052103731800",
+      "ts": 1798665663000,
       "source": "金十快訊"
     },
     {
-      "title": "【美联储会议纪要：金融条件有所收紧，但整体尚不具有限制性】金十数据12月31日讯，美联储12月会议纪要显示，与会者普遍认为，近几个月金融条件有所收紧，主要反映出私营部门借贷利率上升、金融市场波动加剧以及美元走强。投资者重新评估AI相关企业的风险，以及市场对更高政策利率路径的预期，也是推动金融条件收紧的重要因素。在就金融条件对经济活动影响发表评论的与会者中，没有人认为当前金融条件整体上已具有限制性。数名与会者认为，金融条件收紧有助于放缓需求增长并缓解通胀压力。两名与会者指出，高抵押贷款利率导致住房市场和非AI相关商业地产领域持续疲软。数名与会者还讨论了近期金融条件收紧将在多大程度上影响经济前景及适宜的货币政策立场。",
-      "url": "https://flash.jin10.com/detail/20261231032130589800",
-      "ts": 1798658490000,
+      "title": "美股收盘三大股指集体收跌，道指跌 0.98%，BlackBerry 涨 11.60%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151793",
+      "ts": 1798665588921,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "金十图示：2026年12月30日（周三）全球股市指数-美洲市场（收盘）",
+      "url": "https://flash.jin10.com/detail/20261231051109760800",
+      "ts": 1798665069000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月30日（周三）美股热门股票行情一览（美股收盘）",
+      "url": "https://flash.jin10.com/detail/20261231051022431800",
+      "ts": 1798665022000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "古巴副外长：目前古巴与美国之间不存在任何谈判或结构化的对话进程。双方确实保持着沟通——这向来如此，也是很自然的事，因为古巴愿意通过对话来解决分歧。",
+      "url": "https://flash.jin10.com/detail/20261231051019448800",
+      "ts": 1798665019000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月30日（周三）热门中概股行情一览（美股收盘）",
+      "url": "https://flash.jin10.com/detail/20261231051004034800",
+      "ts": 1798665004000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "巴西石油公司称，已收到与巴西柴油补贴计划相关的148亿雷亚尔。",
+      "url": "https://flash.jin10.com/detail/20261231050943917800",
+      "ts": 1798664983000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "道琼斯指数12月30日（周三）收盘下跌493.43点，跌幅0.98%，报49962.51点；<br/>标普500指数12月30日（周三）收盘下跌61.96点，跌幅0.84%，报7331.44点；<br/>纳斯达克综合指数12月30日（周三）收盘下跌206.51点，跌幅0.83%，报24729.82点。",
+      "url": "https://flash.jin10.com/detail/20261231050923299800",
+      "ts": 1798664963000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月30日（周三）华尔街恐惧与贪婪指数（美盘后）",
+      "url": "https://flash.jin10.com/detail/20261231050919279800",
+      "ts": 1798664959000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【俄国防部宣布第二阶段临时停火开始】金十数据12月31日讯，当地时间12月31日，俄罗斯国防部发布公告称，根据俄罗斯武装力量最高统帅的决定，自莫斯科时间2026年12月31日0时01分至2027年1月2日0时01分，俄军在特别军事行动区域实行为期48小时的停火。本月14日，俄罗斯国防部发布消息称，俄军联合部队集群司令部已下达指令，要求俄军在以下三个时段停止在整条交战接触线上的军事行动，并停止对乌克兰纵深地区实施打击：莫斯科时间2026年12月24日0时01分至26日0时01分；莫斯科时间2026年12月31日0时01分至2027年1月2日0时01分；莫斯科时间2027年1月6日0时01分至8日0时01分。",
+      "url": "https://flash.jin10.com/detail/20261231050707389800",
+      "ts": 1798664827000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据Axios：消息人士称，特朗普正在权衡未来几天是否恢复在伊朗的重大作战行动。",
+      "url": "https://flash.jin10.com/detail/20261231050347531800",
+      "ts": 1798664627000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据Axios：两位美国官员表示，预计特朗普将于周三晚间与其国家安全团队就伊朗问题举行会议。副总统万斯、国务卿鲁比奥、国防部长赫格斯思、参谋长联席会议主席凯恩将军、中央情报局局长拉特克利夫以及其他官员预计将在海湖庄园出席此次会议。",
+      "url": "https://flash.jin10.com/detail/20261231050312690800",
+      "ts": 1798664592000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美股收盘：三大股指收跌 英伟达跌超2%】金十数据12月31日讯，美股周三收盘，道指初步收跌0.98%，标普500指数跌0.84%、纳指跌0.83%。Anthropic(ANT.O)涨2%，英伟达(NVDA.O)跌2.4%，美国稀土公司(USAR.O)跌8.4%，Cloudflare(NET.N)涨4.9%。纳斯达克中国金龙指数收跌0.89%，哔哩哔哩(BILI.O)涨4%。",
+      "url": "https://flash.jin10.com/detail/20261231050123431800",
+      "ts": 1798664483000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "乌克兰与俄罗斯之间的新年停火开始生效。",
+      "url": "https://flash.jin10.com/detail/20261231050041529800",
+      "ts": 1798664441000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据沙特通讯社：沙特阿拉伯国王邀请阿曼苏丹出席定于2027年1月7日在沙特首都利雅得举行的海合会第47届最高理事会例行会议。",
+      "url": "https://flash.jin10.com/detail/20261231045748131800",
+      "ts": 1798664268000,
       "source": "金十快訊"
     },
     {
@@ -1450,18 +1528,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151792",
       "ts": 1798658323414,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "恒指期货夜盘收跌0.74%，报22599点，低水125点。",
-      "url": "https://flash.jin10.com/detail/20261231031710398800",
-      "ts": 1798658230000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美股三大指数延续此前跌势，均跌超1%，英伟达(NVDA.O)扩大跌幅至3%。",
-      "url": "https://flash.jin10.com/detail/20261231031708706800",
-      "ts": 1798658228000,
-      "source": "金十快訊"
     },
     {
       "title": "特朗普签署法案，禁止受监管预测市场提供战争及死亡合约",
@@ -1474,66 +1540,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151790",
       "ts": 1798657962618,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "“美联储传声筒”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者讨论了如何最好地传达委员会从会议间期收到的数据中获得的认识，并指出在会后声明中提及相关动态有助于阐明采取政策行动的依据。”",
-      "url": "https://flash.jin10.com/detail/20261231030930781800",
-      "ts": 1798657770000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【美联储会议纪要显示进一步加息的强烈倾向 对通胀的担忧加剧】金十数据12月31日讯，美联储12月会议纪要显示，绝大多数与会官员认为2027年有必要进一步加息。其理由在于：通胀仍处于高位，经济预计将持续增长，且当前的货币政策尚未紧缩到足以抑制需求的程度。会议纪要指出：“几乎所有与会者都认为，根据他们的基准预测，进一步提高联邦基金利率目标区间可能是合适的。”这反映出决策者之间正逐渐形成共识：通胀之所以持续，更多是源于经济的强劲表现，尤其是企业在人工智能技术领域的大规模投资，而非仅仅是此前油价波动或关税冲击等暂时性因素所致。纪要还提到，<b>有几位与会者表示，如果通胀未能显示出向2%目标迈进的令人信服的进展，他们准备支持以超过25个基点的幅度进行加息</b>。这份纪要进一步强化了投资者对美联储12月会议“相对鹰派”的解读。市场普遍预期，美联储将在1月会议上再次加息，并可能在3月或4月继续加息。",
-      "url": "https://flash.jin10.com/detail/20261231030444031800",
-      "ts": 1798657484000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "美联储会议纪要：官员们认为整体而言金融条件并不紧缩。",
-      "url": "https://flash.jin10.com/detail/20261231030348031800",
-      "ts": 1798657428000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美元指数维持此前涨幅，最新上涨0.13%，报106.93。",
-      "url": "https://flash.jin10.com/detail/20261231030325168800",
-      "ts": 1798657405000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要公布后，现货黄金变动不大，最新下跌0.46%，报每盎司3,526.86美元。",
-      "url": "https://flash.jin10.com/detail/20261231030304858800",
-      "ts": 1798657384000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要：美联储工作人员的通胀预测高于为10月会议准备的预测；对2026年和2027年GDP增长的展望略强。",
-      "url": "https://flash.jin10.com/detail/20261231030230032800",
-      "ts": 1798657350000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要：几位与会者指出，近期价格压力已在各行业变得更加普遍。",
-      "url": "https://flash.jin10.com/detail/20261231030213754800",
-      "ts": 1798657333000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要：许多官员担心高企的通胀可能变得根深蒂固。",
-      "url": "https://flash.jin10.com/detail/20261231030207411800",
-      "ts": 1798657327000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要：与会者还指出，科技行业前景重新评估、金融市场波动以及地缘政治事态发展带来下行风险。",
-      "url": "https://flash.jin10.com/detail/20261231030205854800",
-      "ts": 1798657325000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美联储会议纪要：官员们表示劳动力市场接近充分就业。",
-      "url": "https://flash.jin10.com/detail/20261231030200842800",
-      "ts": 1798657320000,
-      "source": "金十快訊"
     },
     {
       "title": "Oura 从 IPO 申报文件中移除定价及发行规模",
@@ -1599,12 +1605,6 @@
       "title": "纽约州金融服务局通过稳定币监管规则，与联邦 GENIUS 法案接轨",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151779",
       "ts": 1798644190321,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美国财政部 GENIUS 法案新规生效，稳定币州级监管门槛定为 100 亿美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151778",
-      "ts": 1798643037062,
       "source": "TechFlow 快訊"
     }
   ],
@@ -15978,31 +15978,31 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116469734.57028441,
-    "netSupply": 883530265.4297156,
+    "deadBalance": 116473734.57028443,
+    "netSupply": 883526265.4297156,
     "burnPrevDay": 47999.9999999851,
     "burn7d": 216000,
     "burn30d": 1674153.3564814627,
-    "annualPct": 2.3053953706140993,
+    "annualPct": 2.305405807860668,
     "circulating": null
   },
   "uniProto": {
     "fees": {
-      "total24h": 2155068.68,
+      "total24h": 2154773.68,
       "total7d": 9284171.18,
       "total30d": 50741318.480000004
     },
     "revenue": {
-      "total24h": 186142,
+      "total24h": 177139,
       "total7d": 806881,
       "total30d": 6368176
     },
     "volume": {
-      "total24h": 1265973194,
+      "total24h": 1283441972,
       "total7d": 7355713709.01,
       "total30d": 49278277327.59
     },
-    "tvlUsd": 2654365184
+    "tvlUsd": 2654372787
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -16198,7 +16198,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -16210,27 +16210,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-29"
     },
     "dominance": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "Snapshot",
       "count": 77,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798659279860,
-      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／OKX 公告／Uniswap 治理／Solana 治理／SEC 監管",
+      "fetchedAt": 1798666418751,
+      "source": "公告多來源：Cointelegraph／Binance 公告／The Block／OKX 公告／Uniswap 治理／SEC 監管／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -16242,10 +16242,10 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798659246874
+      "latestTs": 1798666396291
     },
     "cryptoNews": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
@@ -16254,11 +16254,11 @@
         "TechFlow 快訊": 15,
         "金十快訊・重要": 1
       },
-      "latestTs": 1798659118000,
+      "latestTs": 1798666345000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "經濟日曆多源合併",
       "count": 31,
       "stale": false,
@@ -16272,7 +16272,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "經濟日曆累積合併",
       "count": 1275,
       "stale": false,
@@ -16283,19 +16283,19 @@
       "latestTs": 1800489000000
     },
     "uniBurn": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798659279860,
+      "fetchedAt": 1798666418751,
       "source": "Solana status",
       "count": 1,
       "stale": false
