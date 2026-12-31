@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798695367072,
+  "publishedAt": 1798702474683,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.92809493567786,
-    "ethPct": 10.734331021437253,
-    "totalMcapUsd": 1869464402753.6003,
-    "totalMcapChange24hPct": 2.159191241963988
+    "btcPct": 55.152973279179896,
+    "ethPct": 10.381602498743927,
+    "totalMcapUsd": 1867361955912.0767,
+    "totalMcapChange24hPct": 0.541509369637717
   },
   "gov": [
     {
@@ -1056,62 +1056,74 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798695347533,
+      "ts": 1798702447206,
       "source": "Binance 公告"
+    },
+    {
+      "title": "OKX to support CTC crypto migration",
+      "url": "https://www.okx.com/en-us/help/okx-to-support-ctc-crypto-migration",
+      "ts": 1798700412345,
+      "source": "OKX 公告"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": 1798696800000,
+      "source": "Cointelegraph"
     },
     {
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
@@ -1195,12 +1207,6 @@
       "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
       "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": 1798635780000,
-      "source": "Cointelegraph"
-    },
-    {
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": 1798631063000,
       "source": "Cointelegraph"
     },
     {
@@ -1418,194 +1424,188 @@
       "url": "https://www.okx.com/en-us/help/okx-to-support-velodrome-crypto-migration",
       "ts": 1792751410619,
       "source": "OKX 公告"
-    },
-    {
-      "title": "2026 Year-End Gift Announcement",
-      "url": "https://www.okx.com/en-us/help/2026",
-      "ts": 1790942784190,
-      "source": "OKX 公告"
     }
   ],
   "cryptoNews": [
     {
-      "title": "消息人士：印度央行可能动用了50亿美元外汇掉期以缓解现金紧张和对冲成本。",
-      "url": "https://flash.jin10.com/detail/20261231133042838800",
-      "ts": 1798695042000,
+      "title": "金十数据整理：A股每日市场要闻回顾（2026-12-31）",
+      "url": "https://flash.jin10.com/detail/20261231153359041800",
+      "ts": 1798702439000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【国防部回应中印两军关系问题】金十数据12月31日讯，国防部今日召开新闻发布会，针对藏南地区和中印两军关系的问题，国防部新闻发言人张晓刚大校今天表示，藏南地区是中国领土，2026年中印双方通过外交、军事渠道保持着沟通。希望印方同中方相向而行，共同落实两国领导人达成的重要共识，以实际行动维护地区和平安宁，推动两国两军关系行稳致远。",
+      "url": "https://flash.jin10.com/detail/20261231153255342800",
+      "ts": 1798702375000,
       "source": "金十快訊"
     },
     {
-      "title": "2027 加密世界三大预测",
-      "url": "https://www.techflowpost.com/zh-CN/article/36503",
-      "ts": 1798694910057,
+      "title": "【零跑第二品牌独立渠道将于明年招商，具体模式暂未定】金十数据12月31日讯，日前，零跑汽车创始人、董事长朱江明发布全员信称，很多同事正在全力以赴开展这个项目（第二品牌），希望可以呈现给大家一个与众不同的零跑第二品牌的产品，给大家带来“智能手机时代代替功能手机时代”的感觉。从知情人士处获悉，零跑第二品牌独立渠道目前还没开始招商，差不多将在明年年中、下半年开启。至于会否采取“直营+经销商”模式，该人士称，还没确定，但肯定会聚焦招有豪华品牌经验的等。其并指出，第二品牌首款车定位为“新物种”。对于有消息称零跑高端车型在评估换电方案可行性一事，其也辟谣称是不实消息。",
+      "url": "https://flash.jin10.com/detail/20261231153042422800",
+      "ts": 1798702242000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "上海黄金交易所黄金T+D 12月31日（周四）收盘上涨0.11%报766.5元/克；<br/>上海黄金交易所白银T+D 12月31日（周四）收盘上涨2.72%报10116.0元/千克。",
+      "url": "https://flash.jin10.com/detail/20261231153038345800",
+      "ts": 1798702238000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【中海地产溢价超53%竞得郑州1宗宅地】金十数据12月31日讯，今日，郑州1宗宅地出让，土地出让面积37428.3平方米，规划建筑面积74856.6平方米，起始价5.75亿元，起始楼面价7681元/平方米。最终中海地产以8.8亿元竞得该地块，成交楼面价11756元/平方米，溢价率53.04%。",
+      "url": "https://flash.jin10.com/detail/20261231152912942800",
+      "ts": 1798702152000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "鲸鱼 ZEC 空单被清算亏损约 257 万美元，随后重新开空",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151860",
+      "ts": 1798702014618,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【西非股市2026年上涨逾40%，创19年最大涨幅】金十数据12月31日讯，西非地区股市2026年上涨逾40%，创2007年以来最大年度涨幅，股市上涨部分得益于IPO热潮。但分析师预计，受全球金融环境收紧及债券收益率上升影响，2027年涨势可能放缓。西非区域基准指数BRVM综合指数预计明年涨幅不超过2%。随着美联储释放2027年进一步加息信号，非洲各国政府可能提高本币债券收益率以吸引资金，削弱股票相对吸引力。分析师预计，西非股市股息收益率为3.3%至5.5%，低于政府债券至少6%的平均收益率。",
+      "url": "https://flash.jin10.com/detail/20261231152548313800",
+      "ts": 1798701948000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "老牌比特币钱包比太宣布 2027 年 1 月 1 日起停止运营及安全维护",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151859",
+      "ts": 1798701901075,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示】金十数据12月31日讯，近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助人工智能等攻击工具，利用暴露在公共互联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统API接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金，危害严重。建议相关单位及时排查并采取防范措施。一是全面排查修复办公系统、财务系统、银企直联系统，以及Windows操作系统等基础软件安全漏洞，并关注相关厂商安全公告，及时更新产品版本。二是全面排查银企直联相关系统API接口鉴权和认证机制，确保使用强口令并定期轮换。同时，可采取增加API接口限流、非工作时段停用等安全策略。三是全面收敛互联网暴露面，非必要禁止将办公系统、财务系统、银企直联系统等直接接入公共互联网，或采取VPN接入、限制源IP地址访问等安全隔离措施。",
+      "url": "https://flash.jin10.com/detail/20261231152444535800",
+      "ts": 1798701884000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "Crypto.com：ScyllaDB 安全事件可能影响交易所客户交易数据，资金安全",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151858",
+      "ts": 1798701833741,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【外交部：人工智能发展得越快，越需要解决好如何发展、如何治理的问题】金十数据12月31日讯，外交部发言人毛宁主持例行记者会，临近年底许多国内外辞典期刊和机构评审的年度词汇都与AI有关，聚焦AI发展的机遇风险以及AI时代的人的主体性，认为AI逼近技术起点和失控拐点。同时，近期美国AI头部企业却曝出通过批量采购图书和破坏性扫描训练自身大模型，但限制外部用户使用大模型，这一做法在国际上遭致大量批评和抵制，发言人有何评论？毛宁表示，人工智能发展得越快，越需要解决好如何发展、如何治理的问题。中方一贯主张人工智能应当以人为本、向上向善，始终受控于人，造福于民。人工智能不是少数国家和企业的专属，人工智能的红利应由全人类共享，构筑排他性壁垒，谋求技术垄断，只会限制创新空间，加剧数字鸿沟。各方应当在联合国和世界人工智能合作组织的框架下，加强对话合作，共同探索公正合理的治理体系，确保人工智能普惠包容、安全有序地发展。",
+      "url": "https://flash.jin10.com/detail/20261231152159340800",
+      "ts": 1798701719000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【土耳其11月贸易逆差同比扩大30.1%】金十数据12月31日讯，土耳其统计局周四公布的数据显示，土耳其11月贸易逆差同比扩大30.1%，达到104.2亿美元，主要由于进口增速快于出口。数据显示，11月土耳其出口额同比增长9.1%，达到245.7亿美元；进口额同比增长14.6%，达到349.9亿美元。",
+      "url": "https://flash.jin10.com/detail/20261231151823211800",
+      "ts": 1798701503000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "全国人大常委会表决通过金融法及修订后的人民银行法、银行业监督管理法",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151857",
+      "ts": 1798701498960,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "2026年收官日金油上攻预期分化，美油冲击80美元押注显著升温｜市场赔率数据表",
+      "url": "https://flash.jin10.com/detail/20261231151741855800",
+      "ts": 1798701461000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【外交部：中俄在航天领域保持着密切的合作，为国际航天事业作出积极贡献】金十数据12月31日讯，12月31日，外交部发言人毛宁主持例行记者会。据报道，俄罗斯和中国最近在航天领域开展了积极合作，请问从国家和民间外交的角度来看，中俄在这个领域的联合项目前景如何？两国的这些努力能否有助于维护和平与安全、推进在2027年及可预见的未来在外国国际多边合作？毛宁表示，中俄两国在航天领域保持着密切的合作，为国际航天事业作出积极贡献。探索浩瀚宇宙是人类共同的事业和梦想，中方愿在平等互利、和平利用、包容发展的基础上，同包括俄罗斯在内的各国开展航天合作。",
+      "url": "https://flash.jin10.com/detail/20261231151724925800",
+      "ts": 1798701444000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【国债期货午盘收盘】2年期国债期货（TS）主力合约跌0.05%，5年期国债期货（TF）主力合约跌0.13%，10年期国债期货（T）主力合约跌0.21%，30年期国债期货（TL）主力合约跌0.59%。",
+      "url": "https://flash.jin10.com/detail/20261231151627222800",
+      "ts": 1798701387000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对】金十数据12月31日讯，外交部发言人毛宁主持例行记者会，据彭博社援引知情人士报道，美国总统特朗普已于周三签署了《联网汽车安全法案》，该法案将禁止中国汽车进入美国市场。外交部对此有何评论？毛宁表示，美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，中方对此强烈不满，坚决反对。毛宁指出，这种保护主义措施，损害美国消费者的利益，无助于美国产业发展，破坏全球产供链稳定。中方将坚决维护自身的正当合法权益。",
+      "url": "https://flash.jin10.com/detail/20261231151557322800",
+      "ts": 1798701357000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【机票燃油附加费即将大幅下调】金十数据12月31日讯，从去哪儿旅行获悉，其接到多家航空公司通知，自2027年1月5日（出票日期）起，成人旅客800公里以上航线每位旅客收取90元燃油附加费，800公里(含)以下航线每位旅客收取50元燃油附加费。相较于调整前分别降低了60元、30元。去哪儿大数据研究院分析，元旦过后，即将进入春节购票高峰期，1月5日及以后购票最多便宜60元，燃油附加费下调有利于降低用户春运购票成本。",
+      "url": "https://flash.jin10.com/detail/20261231151526437800",
+      "ts": 1798701326000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美联储鹰声难撑美元 国际金银筹码结构开始向多头转化？ | Live分析更新中",
+      "url": "https://flash.jin10.com/detail/20261231151510402800",
+      "ts": 1798701310000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "中国外交部回应美国禁止中国汽车：违反市场经济规则，将坚决维护本国产业",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151856",
+      "ts": 1798700849484,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Bithumb 将终止 FLUX、PUMPBTC 交易支持",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151855",
+      "ts": 1798700411192,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "WTI 原油日内涨幅达 3%，现报 79.76 美元/桶",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151854",
+      "ts": 1798700143272,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美国现货比特币 ETF 周三净流入 5315 万美元，以太坊 ETF 净流入 2200 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151853",
+      "ts": 1798700050719,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "乌克兰调查数字化转型部前副部长，其涉嫌收到约 746 万美元加密捐款未申报",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151852",
+      "ts": 1798699282272,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "韩国法院拟扩大财产查询范围，可查债务人持有的虚拟资产及预存资金",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151851",
+      "ts": 1798699244436,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "播客笔记｜做多 ZEC 爆仓后仍赚 200 万，交易员 Taiki 为何再次杠杆重仓？",
+      "url": "https://www.techflowpost.com/zh-CN/article/36507",
+      "ts": 1798698701298,
       "source": "TechFlow"
     },
     {
-      "title": "2027年能源市场看点：原油或日均过剩250万桶，柴油为何仍难降价？",
-      "url": "https://flash.jin10.com/detail/20261231132715621800",
-      "ts": 1798694835000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【中东柴油出口降至多年低位，亚洲炼油利润升至逾50美元/桶】金十数据12月31日讯，航运追踪及贸易数据显示，受航运风险上升及物流中断影响，中东2026年柴油出口降至多年低位。Kpler数据显示，出口量创8年来新低，LSEG和Vortexa数据则分别显示降至4年和6年来最低水平。中东约占全球海运柴油供应量的30%，出口受阻推动亚洲炼油利润升至每桶50美元以上，约为上年同期的2.5倍。霍尔木兹海峡内部柴油出口量仅为上年的30%，欧洲成为受供应中断影响最大的地区。分析师表示，尽管出口量同比下降，但随着中东炼油厂提高开工率，整体成品油出口量已经恢复至美伊战争爆发前水平的75%。但同时沙特炼厂仍面临反复袭击及维修进度不确定等风险。",
-      "url": "https://flash.jin10.com/detail/20261231132701938800",
-      "ts": 1798694821000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "A股减速器板块走高，宁波东力涨停，宁波华翔此前封板，长盈精密、星源卓镁、斯菱智驱涨超10%，秦川机床、五洲新春、襄阳轴承、光洋股份、金帝股份等跟涨。",
-      "url": "https://flash.jin10.com/detail/20261231132455122800",
-      "ts": 1798694695000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据港交所文件，贝莱德对洛阳钼业(03993.HK)的多头持仓比例于2026年12月28日从8.31%增至9.5%。",
-      "url": "https://flash.jin10.com/detail/20261231132103833800",
-      "ts": 1798694463000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【欧洲海上风电项目陷取消潮，32GW装机容量面临风险】金十数据12月31日讯，据英国金融时报报道，欧洲海上风电行业因融资及建设成本攀升、铜钢等原材料价格上涨、电网接入延迟及电力需求疲软，面临项目取消或延期风险。行业组织WindEurope估计，2019年以来获批开发许可或价格保障的59GW海上风电项目中，约32GW面临取消风险，占比超过一半。其中，英国石油(BP.N)的海上风电合资企业、日本最大电力公司JERANEX BP正考虑退还德国海上风电项目开发权，法国道达尔能源则要求重新竞标政府支持。德国政府正研究项目退还及价格保障机制，但补偿条件仍存在分歧。欧洲海上风电产业受阻也可能冲击当地供应链及就业，德国约2.3万个岗位面临风险。欧盟目标是到2030年将海上风电装机容量提升至至少60GW，目前约为23GW。",
-      "url": "https://flash.jin10.com/detail/20261231131734175800",
-      "ts": 1798694254000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "A股医疗服务板块午后持续走高，南模生物涨超10%，药康生物、益诺思、毕得医药、成都先导、美迪西等跟涨。",
-      "url": "https://flash.jin10.com/detail/20261231131538381800",
-      "ts": 1798694138000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据英国金融时报：英国石油(BP.N)的海上风电合资企业、日本最大电力公司JERANEX BP正考虑放弃在德国近海开发风电项目的权利。",
-      "url": "https://flash.jin10.com/detail/20261231131511658800",
-      "ts": 1798694111000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【交易商协会细化承销定价自律规则 一二级倒挂设5BP上限】金十数据12月31日讯，近日，中国银行间市场交易商协会组织召开银行间市场乱象整治暨促进债券市场高质量发展座谈会。据了解会议主要内容，包括债务融资工具发行前确定相关参照估值，一二级倒挂不超过5个基点（BP），单只债券自营、理财投资各自不超过10%等。另外，关于债务融资工具承销发行定价自律承诺有关事项的问答文件对上述内容进行了细化解释。同时问答文件还明确，<b>对于担任当期发行债务融资工具的主承销商，其银行自营、券商自营及银行理财投资本期债务融资工具，按照各自不超过10%的自律承诺执行。</b>",
-      "url": "https://flash.jin10.com/detail/20261231131338344800",
-      "ts": 1798694018000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "代币化股票钱包数增至 670 万，市值达 60 亿美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151846",
-      "ts": 1798693644566,
+      "title": "英伟达拟向三星电机投资 67.45 亿美元，扩大基板产能",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151850",
+      "ts": 1798698568019,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "柬埔寨拘留一名朝鲜男子，涉逾 12 亿美元加密货币诈骗及洗钱",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151845",
-      "ts": 1798693507724,
+      "title": "伊朗军方：周三深夜以来 7 艘油轮在霍尔木兹海峡东部触雷起火",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151849",
+      "ts": 1798698433267,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "A股金属铜板块午后再度拉升，江西铜业、北方铜业双双涨停。",
-      "url": "https://flash.jin10.com/detail/20261231130439611800",
-      "ts": 1798693479000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "德银看涨黄金与铜：2027年底金价4500美元，铜价剑指1.45万美元",
-      "url": "https://flash.jin10.com/detail/20261231130222032800",
-      "ts": 1798693342000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【印度拟出台电池储能设备本土化规定，允许进口电芯】金十数据12月31日讯，据一份政策指南草案显示，印度计划在一项总额1450亿卢比（约合15.5亿美元）的储能计划中，要求储能集装箱及关键电气设备实现高度本土化制造，但允许进口电池电芯。根据12月11日公布的草案，印度本土零部件须占储能系统总成本至少40%，同时要求项目开发商使用印度自主开发的软件，监测电池安全状况，并控制储存电力向电网输送的时间及方式。今年11月，印度批准了一项补贴计划，计划到2030/31财年建成92吉瓦时（GWh）的能源储存能力，其中包括30吉瓦时的电池储能、60吉瓦时的抽水蓄能，以及2吉瓦时的新兴技术储能项目。",
-      "url": "https://flash.jin10.com/detail/20261231125304233800",
-      "ts": 1798692784000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "某大户抛售 2000 枚 ETH，价值约 328 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151844",
-      "ts": 1798692459362,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "现货白银日内大涨4.00%，现报42.11美元/盎司。",
-      "url": "https://flash.jin10.com/detail/20261231124641521800",
-      "ts": 1798692401000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【印度央行警示家庭债务攀升，消费贷款偿还风险加大】金十数据12月31日讯，印度央行在最新《金融稳定报告》中警告，居民借贷消费趋势加剧，家庭债务截至2026年3月已升至GDP的近46%，高于2025年9月的45.5%及2015年3月的30.9%。其中，住房贷款以外的借款占家庭债务的58%，超过四分之三用于消费，黄金贷款占非住房零售贷款的比例也从2024年3月的14.9%升至2025年9月的23.2%。此外，逾半数新增无抵押消费贷款流向至少有3笔未偿贷款的借款人，显示居民杠杆压力上升。印度央行指出，利率上升、失业或收入下降均可能削弱偿债能力，并增加银行信贷风险。",
-      "url": "https://flash.jin10.com/detail/20261231124140534800",
-      "ts": 1798692100000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "富时新加坡海峡时报指数收跌0.2%，报4846.56点；2026年全年累计上涨4.3%。",
-      "url": "https://flash.jin10.com/detail/20261231123136022800",
-      "ts": 1798691496000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "Upbit 将上线 USDGO、POPCAT、TURBO 代币的韩元、BTC、USDT 交易对",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151843",
-      "ts": 1798691435060,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "OpenAI Codex 负责人 Tibo：已安排明日再次重置用户额度",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151842",
-      "ts": 1798690685385,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Bitget 开启热股合约冲榜赛，单人最高可获 4,000 USDT",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151841",
-      "ts": 1798689668322,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "某地址 14 小时内从 Binance 提取约 15750 枚 ZEC",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151840",
-      "ts": 1798689322514,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "再见，2026：做个普通人怎么就越来越难了？",
-      "url": "https://www.techflowpost.com/zh-CN/article/36502",
-      "ts": 1798688690340,
+      "title": "比特币重回5万，“抗量子联盟”主导26年最后一天的加密行情",
+      "url": "https://www.techflowpost.com/zh-CN/article/36506",
+      "ts": 1798697628488,
       "source": "TechFlow"
     },
     {
-      "title": "某巨鲸过去 21 小时累计获得约 8813 枚 ZEC",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151839",
-      "ts": 1798688596803,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "德银预计 2027 年底金价将升至 4,500 美元/盎司，铜价将达到 14,500 美元/吨",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151838",
-      "ts": 1798688265620,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "特朗普签署法案，美国至少在 2042 年前禁止中国汽车",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151837",
-      "ts": 1798687144072,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "高盛研报：预测市场周成交突破 408 亿美元，同比暴增 767%，Kalshi 独揽 75.1%份额",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151836",
-      "ts": 1798686944112,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "高盛研报解读：预测市场周成交暴增 767%，加密大盘缩量企稳",
-      "url": "https://www.techflowpost.com/zh-CN/article/36501",
-      "ts": 1798686942860,
+      "title": "比特币跌满 425 天后，机构把 2027 年的目标价从 1 万写到了 20 万",
+      "url": "https://www.techflowpost.com/zh-CN/article/36505",
+      "ts": 1798697525946,
       "source": "TechFlow"
-    },
-    {
-      "title": "某地址持有约 1403 万美元 ZEC 空头仓位，浮亏超 200 万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151835",
-      "ts": 1798686533832,
-      "source": "TechFlow 快訊"
     }
   ],
   "econ": [
@@ -16528,31 +16528,31 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116477734.57028443,
-    "netSupply": 883522265.4297156,
+    "deadBalance": 116481734.57028443,
+    "netSupply": 883518265.4297156,
     "burnPrevDay": 47999.9999999851,
     "burn7d": 216000,
     "burn30d": 1674153.3564814627,
-    "annualPct": 2.305416245201743,
+    "annualPct": 2.3054266826373246,
     "circulating": null
   },
   "uniProto": {
     "fees": {
-      "total24h": 2447275,
+      "total24h": 1920261,
       "total7d": 10176805.82,
       "total30d": 51307699.79000001
     },
     "revenue": {
-      "total24h": 247378,
+      "total24h": 201140,
       "total7d": 867615,
       "total30d": 6361762
     },
     "volume": {
-      "total24h": 1526489443,
+      "total24h": 1458715443,
       "total7d": 7595455298.01,
       "total30d": 48829650572.59
     },
-    "tvlUsd": 2712611917
+    "tvlUsd": 2744942913
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -16748,7 +16748,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "Farside 整理表 BTC＋AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -16760,56 +16760,56 @@
       "lagDays": 1
     },
     "mvrv": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-30"
     },
     "dominance": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "Snapshot",
       "count": 77,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798695367072,
-      "source": "公告多來源：Cointelegraph／The Block／Binance 公告／Uniswap 治理／Solana 治理／OKX 公告／SEC 監管",
+      "fetchedAt": 1798702474683,
+      "source": "公告多來源：The Block／Cointelegraph／Binance 公告／OKX 公告／Uniswap 治理／SEC 監管／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
         "Binance 公告": 10,
+        "OKX 公告": 10,
         "Cointelegraph": 10,
         "The Block": 10,
-        "OKX 公告": 10,
         "Uniswap 治理": 10,
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798695347533
+      "latestTs": 1798702447206
     },
     "cryptoNews": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 10,
-        "TechFlow": 3,
-        "金十快訊・重要": 5,
-        "TechFlow 快訊": 12
+        "金十快訊・重要": 7,
+        "金十快訊": 8,
+        "TechFlow 快訊": 12,
+        "TechFlow": 3
       },
-      "latestTs": 1798695042000,
+      "latestTs": 1798702439000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "經濟日曆多源合併",
       "count": 49,
       "stale": false,
@@ -16823,7 +16823,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "經濟日曆累積合併",
       "count": 1307,
       "stale": false,
@@ -16834,19 +16834,19 @@
       "latestTs": 1800574200000
     },
     "uniBurn": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798695367072,
+      "fetchedAt": 1798702474683,
       "source": "Solana status",
       "count": 1,
       "stale": false
