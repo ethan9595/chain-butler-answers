@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798745904034,
+  "publishedAt": 1798753251525,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.50060407269922,
-    "ethPct": 10.647588310818493,
-    "totalMcapUsd": 1815457239350.002,
-    "totalMcapChange24hPct": -1.480335717954492
+    "btcPct": 54.47843865061888,
+    "ethPct": 10.69505580537144,
+    "totalMcapUsd": 1823128020684.2092,
+    "totalMcapChange24hPct": -0.9940638123127353
   },
   "gov": [
     {
@@ -1044,61 +1044,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798745881699,
+      "ts": 1798753224971,
       "source": "Binance 公告"
     },
     {
@@ -1416,70 +1416,124 @@
   ],
   "cryptoNews": [
     {
-      "title": "据NBC新闻：美国总统特朗普已听取以色列情报部门通报，称古巴无人机可能将他的马阿拉戈庄园作为袭击目标。",
-      "url": "https://flash.jin10.com/detail/20270101033533796800",
-      "ts": 1798745733000,
+      "title": "美国至12月30日当周外国央行持有美国国债 -19.79亿美元，前值50.86亿美元。",
+      "url": "https://flash.jin10.com/detail/20270101053421738800",
+      "ts": 1798752861000,
       "source": "金十快訊"
     },
     {
-      "title": "法国总统马克龙： 在人工智能领域，法国走上了正确的道路，发挥了先锋作用。",
-      "url": "https://flash.jin10.com/detail/20270101033432240800",
-      "ts": 1798745672000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国天然气期货2026年累计下跌约27%，创2023年以来最差年度表现。",
-      "url": "https://flash.jin10.com/detail/20270101033417673800",
-      "ts": 1798745657000,
+      "title": "【白宫发布修订版汽车关税公告 删除此前35%加拿大汽车关税内容】金十数据1月1日讯，白宫发布修订版汽车关税公告，删除此前将加拿大乘用车及核心汽车零部件关税提高至35%的内容，改为通过投资激励鼓励企业扩大美国本土汽车及发动机产能。承诺增加本土产能的企业可获得关税优惠，包括将综合税率降至10%，或对符合美墨加协定（USMCA）条件车辆的非美国含量部分征收20%关税。<b>此前包含35%关税表述的公告页面目前已显示404错误。</b>",
+      "url": "https://flash.jin10.com/detail/20270101053334835800",
+      "ts": 1798752814000,
       "source": "金十快訊・重要"
+    },
+    {
+      "title": "墨西哥主要股指2026年累计上涨9.7%。",
+      "url": "https://flash.jin10.com/detail/20270101052439529800",
+      "ts": 1798752279000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普未明确对加拿大加征关税的生效日期。",
+      "url": "https://flash.jin10.com/detail/20270101052413368800",
+      "ts": 1798752253000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "马斯克：Grok5几乎每天都会持续快速进步。目前，我们已经明确了登顶第一的路径。目前所有表现均基于1.8万亿参数的循环式基础模型。随着持续补充训练和强化学习（RL），该模型的性能还将显著提升。性能在各方面均优于1.8万亿参数模型的3.6万亿参数循环式模型，目前训练进度已达到35%。该模型的总训练时间（即预训练时间）仅需18天！",
+      "url": "https://flash.jin10.com/detail/20270101052313777800",
+      "ts": 1798752193000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美股收盘三大股指集体收跌，纳指跌 0.96%，Freeport-McMoRan 涨 12.70%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151933",
+      "ts": 1798752158470,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "白宫：认定有必要且适宜将加拿大产乘用车及核心汽车零部件的从价关税税率提高至35%。",
+      "url": "https://flash.jin10.com/detail/20270101052109690800",
+      "ts": 1798752069000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "SOL 突破 60 美元，24 小时涨幅 1.72%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151932",
+      "ts": 1798752047570,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "白宫：加强对美国进口汽车及零部件调整措施。",
+      "url": "https://flash.jin10.com/detail/20270101051758047800",
+      "ts": 1798751878000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "纳指连续四日下跌，创下自11月17日结束的四日连跌以来最长连跌纪录，同时创11月底以来最大单周跌幅，为三周来首次周线下跌。",
+      "url": "https://flash.jin10.com/detail/20270101051410533800",
+      "ts": 1798751650000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "标普500指数录得2018年第四季度以来首次第四季度下跌。",
+      "url": "https://flash.jin10.com/detail/20270101051239718800",
+      "ts": 1798751559000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月31日（周四）华尔街恐惧与贪婪指数（美盘后）",
+      "url": "https://flash.jin10.com/detail/20270101050826963800",
+      "ts": 1798751306000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美股周线、月线及季度表现全线承压 纳指本季度跌幅近9%】金十数据1月1日讯，美股本周三大股指集体下跌，标普500指数、纳斯达克指数和道琼斯指数分别下跌2.23%、2.76%和2.02%。从月度表现看，标普500指数下跌1.08%，纳指基本持平、微涨0.06%，道指下跌2.57%。本季度美股整体表现进一步走弱，标普500指数、纳斯达克指数和道指分别下跌5.05%、8.82%和2.73%，其中纳指跌幅最大，反映科技股承受的调整压力更为明显。自标普500指数扩容至500只成分股以来，该指数首次在年度最后四个月出现下跌。整体来看，三大股指周度及季度表现均偏弱，纳指季度跌幅明显领先于另外两大指数。",
+      "url": "https://flash.jin10.com/detail/20270101050705463800",
+      "ts": 1798751225000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国总统特朗普：李·泽尔丁将出任美国驻联合国代理大使，即日起生效。",
+      "url": "https://flash.jin10.com/detail/20270101050700866800",
+      "ts": 1798751220000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月31日（周四）热门中概股行情一览（美股收盘）",
+      "url": "https://flash.jin10.com/detail/20270101050543256800",
+      "ts": 1798751143000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月31日（周四）美股热门股票行情一览（美股收盘）",
+      "url": "https://flash.jin10.com/detail/20270101050539389800",
+      "ts": 1798751139000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "金十图示：2026年12月31日（周四）全球股市指数-美洲市场",
+      "url": "https://flash.jin10.com/detail/20270101050535683800",
+      "ts": 1798751135000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Ansem：若比特币将下跌，价格不应超过今日高点",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151931",
+      "ts": 1798748009128,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "马斯克：Optimus 可全天自主执行任务",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151930",
+      "ts": 1798746584578,
+      "source": "TechFlow 快訊"
     },
     {
       "title": "2026 年加密概念股表现分化，Strategy 跌 60%",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151929",
       "ts": 1798745551195,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "WTI原油期货结算价为每桶80.87美元，上涨4.51美元，涨幅5.91%。",
-      "url": "https://flash.jin10.com/detail/20270101033101231800",
-      "ts": 1798745461000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "贝森特警告伊朗重蹈津巴布韦覆辙。",
-      "url": "https://flash.jin10.com/detail/20270101032531584800",
-      "ts": 1798745131000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国财长贝森特抨击伊朗总统佩泽希齐扬的经济政策，并指责革命卫队领导层掠夺资源型国家的财富。",
-      "url": "https://flash.jin10.com/detail/20270101032506826800",
-      "ts": 1798745106000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普否认收到并观看士兵被炸身亡影像且以此为乐的报道，称相关说法纯属虚构。",
-      "url": "https://flash.jin10.com/detail/20270101032325723800",
-      "ts": 1798745005000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件】金十数据1月1日讯，当地时间31日晚，伊朗伊斯兰革命卫队海军表示，当天早些时候，四艘油轮在霍尔木兹海峡附近发生爆炸。其中一艘油轮在盖奈姆岛以北发生爆炸并起火，另一艘在霍尔木兹海峡以西发生爆炸，另外两艘则在霍尔木兹海峡以东发生爆炸并起火。",
-      "url": "https://flash.jin10.com/detail/20270101032046812800",
-      "ts": 1798744846000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：美国正以前所未有的势头取得胜利！",
-      "url": "https://flash.jin10.com/detail/20270101031950782800",
-      "ts": 1798744790000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "乌克兰总参谋部：新年停火期间有3人遇难，俄罗斯共违反停火协议3,940次。",
-      "url": "https://flash.jin10.com/detail/20270101031705473800",
-      "ts": 1798744625000,
-      "source": "金十快訊"
     },
     {
       "title": "CryptoQuant：比特币 2027 年最高或达 9.9 万美元",
@@ -1492,36 +1546,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151927",
       "ts": 1798743848610,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "据华尔街日报：美国联邦航空管理局预计最早将于周四宣布达成协议。",
-      "url": "https://flash.jin10.com/detail/20270101030317883800",
-      "ts": 1798743797000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据华尔街日报：有关协议允许美国联邦航空管理局（FAA）在特定时间段内按固定价格购买Air Space Intelligence公司的股票。",
-      "url": "https://flash.jin10.com/detail/20270101030304860800",
-      "ts": 1798743784000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据华尔街日报：今年早些时候，股权高度集中的Air Space Intelligence估值为30亿美元。",
-      "url": "https://flash.jin10.com/detail/20270101030229173800",
-      "ts": 1798743749000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据华尔街日报：美国联邦航空管理局（FAA）敲定了一项协议，授予美国政府一项认购权，可收购总部位于波士顿的初创公司Air Space Intelligence最多10%的股权。",
-      "url": "https://flash.jin10.com/detail/20270101030208654800",
-      "ts": 1798743728000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "据华尔街日报：美国联邦航空管理局（FAA）签署协议，入股人工智能技术承包商。",
-      "url": "https://flash.jin10.com/detail/20270101030139868800",
-      "ts": 1798743699000,
-      "source": "金十快訊"
     },
     {
       "title": "WSJ：青少年正涌向体育博彩和预测市场",
@@ -1569,30 +1593,6 @@
       "title": "以太坊基金会：Hegotá 升级起将不再创建 0x00 验证者，相关存款将无法找回",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151919",
       "ts": 1798732732527,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "过去 24 小时全网爆仓 7.85 亿美元，空单爆仓占比 71.5%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151918",
-      "ts": 1798732709514,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "巨鲸 14 天内向 Coinbase 累计转入约 31.48 万枚 HYPE",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151917",
-      "ts": 1798732453354,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "SOL 突破 60 美元，24 小时跌幅 0.02%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151916",
-      "ts": 1798732373151,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "BTC 跌破 50,000 美元，24 小时涨幅 2.28%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151915",
-      "ts": 1798732326398,
       "source": "TechFlow 快訊"
     }
   ],
@@ -16482,21 +16482,21 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 1163469,
+      "total24h": 1132281,
       "total7d": 10176805.82,
       "total30d": 51307699.79000001
     },
     "revenue": {
-      "total24h": 183786,
+      "total24h": 193409,
       "total7d": 867615,
       "total30d": 6361762
     },
     "volume": {
-      "total24h": 1344796689,
+      "total24h": 1311676551.59,
       "total7d": 7216043075.01,
       "total30d": 48604305334.59
     },
-    "tvlUsd": 2688757505
+    "tvlUsd": 2671240868
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -16692,7 +16692,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -16704,27 +16704,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-30"
     },
     "dominance": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "Snapshot",
       "count": 76,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798745904034,
-      "source": "公告多來源：Binance 公告／The Block／OKX 公告／Cointelegraph／Uniswap 治理／Solana 治理／SEC 監管",
+      "fetchedAt": 1798753251525,
+      "source": "公告多來源：Binance 公告／OKX 公告／Cointelegraph／Uniswap 治理／The Block／Solana 治理／SEC 監管",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -16736,23 +16736,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798745881699
+      "latestTs": 1798753224971
     },
     "cryptoNews": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 14,
-        "金十快訊・重要": 1,
+        "金十快訊": 13,
+        "金十快訊・重要": 2,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798745733000,
+      "latestTs": 1798752861000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "經濟日曆多源合併",
       "count": 45,
       "stale": false,
@@ -16765,7 +16765,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "經濟日曆累積合併",
       "count": 1307,
       "stale": false,
@@ -16776,19 +16776,19 @@
       "latestTs": 1800574200000
     },
     "uniBurn": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798745904034,
+      "fetchedAt": 1798753251525,
       "source": "Solana status",
       "count": 1,
       "stale": false
