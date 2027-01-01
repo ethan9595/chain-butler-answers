@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798767301894,
+  "publishedAt": 1798774533023,
   "etf": [
     {
       "asset": "BTC",
@@ -105,26 +105,26 @@
   "mvrv": [
     {
       "asset": "BTC",
-      "mvrv": 1.0113413241473221,
-      "nupl": 0.01121414093988915,
-      "priceUsd": 49853.6489930684,
-      "realizedPrice": 49294.583146892364,
-      "date": "2026-12-30"
+      "mvrv": 0.9999745828576848,
+      "nupl": -0.000025417788362736005,
+      "priceUsd": 49262.8546198422,
+      "realizedPrice": 49264.10677265507,
+      "date": "2026-12-31"
     },
     {
       "asset": "ETH",
-      "mvrv": 0.833806976341191,
-      "nupl": -0.1993183415040214,
-      "priceUsd": 1588.12564021917,
-      "realizedPrice": 1904.6682089276671,
-      "date": "2026-12-30"
+      "mvrv": 0.8395732688221265,
+      "nupl": -0.19108127561391175,
+      "priceUsd": 1595.68964701344,
+      "realizedPrice": 1900.5960602486807,
+      "date": "2026-12-31"
     }
   ],
   "dominance": {
-    "btcPct": 54.448780249179606,
-    "ethPct": 10.702131522479169,
-    "totalMcapUsd": 1816075403598.715,
-    "totalMcapChange24hPct": -5.477659311796558
+    "btcPct": 54.44364064071977,
+    "ethPct": 10.704642534963586,
+    "totalMcapUsd": 1817965670909.2617,
+    "totalMcapChange24hPct": -5.298938913238193
   },
   "gov": [
     {
@@ -1044,61 +1044,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798767264743,
+      "ts": 1798774475573,
       "source": "Binance 公告"
     },
     {
@@ -1416,16 +1416,172 @@
   ],
   "cryptoNews": [
     {
-      "title": "摩根大通给出2027年贵金属押注，关键窗口或在二季度",
-      "url": "https://flash.jin10.com/detail/20270101093300361800",
-      "ts": 1798767180000,
+      "title": "微软发布网络安全模型MAI Cyber 2 Flash，推理成本仅为11%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151972",
+      "ts": 1798774315146,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【印度央行行长：加息对经济增长造成的代价有限】金十数据1月1日讯，印度储备银行行长桑贾伊·马尔霍特拉周五在接受《印度时报》采访时表示，印度经济活动依然强劲，因此央行加息对经济增长造成的代价有限。印度央行去年12月将政策回购利率上调50个基点，幅度超过市场预期，以遏制食品和燃料价格上涨带来的通胀压力。马尔霍特拉表示，价格稳定对经济增长至关重要。“我们将努力使通胀率与目标水平保持一致。”由于经济活动强劲、产能利用率较高，加息对通胀的影响有限。货币政策没有预设路径，未来将根据经济数据作出调整。在被问及央行去年10月为支撑卢比而实施的一项外汇储备措施时，马尔霍特拉表示，外汇风险储备旨在遏制过度投机，降低汇率波动有利于所有市场参与者。",
+      "url": "https://flash.jin10.com/detail/20270101112550319800",
+      "ts": 1798773950000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "供应冲击退潮却挡不住涨价趋势，美联储可能启动连续加息？",
+      "url": "https://flash.jin10.com/detail/20270101111846624800",
+      "ts": 1798773526000,
       "source": "金十快訊・重要"
     },
     {
-      "title": "【零跑汽车2026年累计交付超100万台】金十数据1月1日讯，据零跑汽车公众号，2026年，零跑全年累计交付超100万台，同比增长超68%。全球累计交付突破200万台。",
-      "url": "https://flash.jin10.com/detail/20270101092555083800",
-      "ts": 1798766755000,
+      "title": "美股2026收官：三大股指均创2022年来最差年度表现",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151971",
+      "ts": 1798773501899,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【埃及外长计划1月2日访问伊朗，将与阿拉格齐会谈】金十数据1月1日讯，据伊朗学生通讯社（ISNA）报道，埃及外交部长巴德尔·阿卜杜勒阿提计划于当地时间1月2日访问伊朗首都德黑兰，并在访问期间与伊朗外长阿拉格齐会面并举行会谈。双方预计将讨论最新地区及国际局势、两国共同关心的问题，以及加强双边关系的途径。",
+      "url": "https://flash.jin10.com/detail/20270101111757913800",
+      "ts": 1798773477000,
       "source": "金十快訊"
+    },
+    {
+      "title": "Brasil Bitcoin更新安全事件进展：未给客户造成损失，平台仍处于服务不可用状态",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151970",
+      "ts": 1798773372497,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【法国发生新年篝火爆燃致20人受伤】金十数据1月1日讯，据法国媒体报道，法国北部瓦兹省2026年12月31日发生新年篝火爆燃事故，已造成20人受伤，其中6人伤势严重。",
+      "url": "https://flash.jin10.com/detail/20270101111612827800",
+      "ts": 1798773372000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美股2026收官：三大股指均创2022年来最差年度表现！",
+      "url": "https://flash.jin10.com/detail/20270101111432777800",
+      "ts": 1798773272000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "Anthropic：Claude 自 2024 年 6 月起误将聊天标题共享给反欺诈服务商 Sift",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151969",
+      "ts": 1798772907382,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【元旦假期第一天 全国铁路预计发送旅客1888万人次】金十数据1月1日讯，2027年铁路元旦假期运输为期5天，今天预计会迎来客流最高峰，全国铁路预计发送旅客1888万人次，计划加开旅客列车1552列。从铁路12306售票情况了解到，热门出发和到达城市高度重合，截至目前，北京、广州、上海、深圳、成都、杭州、郑州，这些既是主要出发地，也是主要目的地；热门区间主要集中在深圳至香港、北京至郑州、广州至南宁等方向。",
+      "url": "https://flash.jin10.com/detail/20270101110712824800",
+      "ts": 1798772832000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "RoboStrategy CEO Andrew Kang 新文：2027，新的机器人经济",
+      "url": "https://www.techflowpost.com/zh-CN/article/36515",
+      "ts": 1798772648032,
+      "source": "TechFlow"
+    },
+    {
+      "title": "中国地震台网正式测定：01月01日10时56分在新疆博尔塔拉州温泉县（北纬45.06度，东经80.54度）发生3.1级地震，震源深度11千米。",
+      "url": "https://flash.jin10.com/detail/20270101110224064800",
+      "ts": 1798772544000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "利率期货押注美联储上半年加息三次，1 月和 3 月加息预期升温",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151968",
+      "ts": 1798772287735,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "10x Research：山寨币反弹信号重现，但行情仍呈明显分化",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151967",
+      "ts": 1798771995343,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【知情人士：唐华寅已离职理想汽车，将投身运动健康领域创业】金十数据1月1日讯，从多方确认，原理想汽车整车电动产品负责人唐华寅确已离职。有知情人士透露，唐华寅此次创业并非具身智能方向，而是做运动健康穿戴产品，目前还在早期阶段。",
+      "url": "https://flash.jin10.com/detail/20270101105259253800",
+      "ts": 1798771979000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国能源部长赖特：而这一切才刚刚开始。",
+      "url": "https://flash.jin10.com/detail/20270101105223918800",
+      "ts": 1798771943000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国能源部长赖特：在特朗普总统的领导下，我们正在兑现承诺，释放美国能源潜力，提供价格实惠、可靠且充足的能源，增强国家安全，并推动经济繁荣。",
+      "url": "https://flash.jin10.com/detail/20270101105203487800",
+      "ts": 1798771923000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国能源部长赖特：2026年是美国巩固能源主导地位的里程碑之年。",
+      "url": "https://flash.jin10.com/detail/20270101105154955800",
+      "ts": 1798771914000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系】金十数据1月1日讯，Anthropic(ANT.O)首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。Patil重申，其个人使命是让Claude成为最可靠的AI，确保用户在使用产品时不仅能够构建未来，也能感到安全和支持。为此，他列出了接下来几天到几周内用户可以期待的举措：发布一套关于用户隐私运营方式的原则供用户监督；立即审计所有供应商关系并报告发现；审计自身数据收集实践，删除不必要的数据，并就所需数据及收集方式保持透明；增加该领域的人员和基础设施投入，以避免此类问题再次发生。",
+      "url": "https://flash.jin10.com/detail/20270101104944762800",
+      "ts": 1798771784000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【习近平向瑞士新任联邦主席卡西斯致贺电】金十数据1月1日讯，1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。习近平指出，中瑞创新战略伙伴关系历经10多年发展，始终走在中欧关系前列，成为不同大小、不同社会制度国家交往合作的典范。去年10月，双方签署自贸协定升级议定书，向国际社会发出两国支持开放自由合作的明确信号，体现了中瑞携手推进普惠包容的经济全球化的坚定立场，为国际社会提供了积极示范。我高度重视中瑞关系发展，愿同卡西斯主席一道努力，不断筑牢政治互信，密切双多边协作，引领中瑞创新战略伙伴关系迈向更高水平，更好造福两国人民。",
+      "url": "https://flash.jin10.com/detail/20270101104554270800",
+      "ts": 1798771554000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【机构：2026年深圳一二手商品房网签成交12.58万套 同比增长2%】金十数据1月1日讯，据乐有家研究中心监测数据，2026年全年深圳一二手商品房合计网签约12.58万套，同比增长2%；一二手商品住宅合计网签90990套，同比微跌3%，整体成交基本盘稳固。数据显示，深圳2026年一手商品住宅预售与现售合计网签35358套，同比回落7%；其中一手商品住宅预售网签21031套，同比回落14%；现售网签14327套，同比增长7%，现售占比由35%升至41%。二手商品住宅网签55632套，同比微降1%，近3年二手商品住宅年度网签量维持在5.5万套左右。2026年二手商品住宅网签占比由53%提升至61%，占比首次超六成。",
+      "url": "https://flash.jin10.com/detail/20270101104412338800",
+      "ts": 1798771452000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "PeckShield：加密行业12月遭攻击损失2.06亿美元，环比下降25%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151966",
+      "ts": 1798771213706,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【上海口岸2026年全年出入境人员数量超4395.7万人次】金十数据1月1日讯，从上海边检机关获悉，2026年全年，上海边检机关累计查验出入境人员超4395.7万人次，同比增长2.4%；查验出入境（港）交通运输工具29.8万架（艘）次。从国际航线持续拓展、外籍人员往来日益频繁，到国际航运蓬勃发展、邮轮旅游新业态加快培育，上海口岸人员和货物跨境流动更加活跃，国际开放枢纽功能持续增强。",
+      "url": "https://flash.jin10.com/detail/20270101103938040800",
+      "ts": 1798771178000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "SOL 突破 60 美元，24 小时跌幅 1.86%",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151965",
+      "ts": 1798770967646,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Anthropic首席技术官新年致辞就近期隐私事件道歉，承诺全面审查数据收集与供应商合作",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151964",
+      "ts": 1798770961215,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "三个地址收到逾 4.6 万枚 ETH，部分资金随后转出",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151962",
+      "ts": 1798769484195,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "余烬梳理 24 个近期关停或转型的加密项目",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151961",
+      "ts": 1798768044753,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "美国国家情报总监：OpenAI 等 AI 公司已按白宫协议聘请外部安全审计",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151960",
+      "ts": 1798767886551,
+      "source": "TechFlow 快訊"
     },
     {
       "title": "某黑客开空 275 枚 BTC，价值约 1354 万美元",
@@ -1434,165 +1590,9 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "财料",
-      "url": "https://flash.jin10.com/detail/20270101092243083800",
-      "ts": 1798766563000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【医疗保障法今天正式施行】金十数据1月1日讯，今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利和义务，夯实多层次医疗保障体系，也为长期护理保险制度提供了法律支撑。",
-      "url": "https://flash.jin10.com/detail/20270101092218269800",
-      "ts": 1798766538000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "比黑天鹅更值得警惕，2027年的五只灰犀牛！丨金十高见",
-      "url": "https://flash.jin10.com/detail/20270101091559059800",
-      "ts": 1798766159000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型】金十数据1月1日讯，针对外界关于xAI旗下大模型Grok 5“蒸馏”自Anthropic模型的传闻，知名半导体与AI研究机构SemiAnalysis创始人Dylan Patel在社交平台发文反驳称，Grok 5显然并非蒸馏产物。Patel指出，Grok 5在GDPx基准测试各领域的得分分布与Anthropic截然不同，实际交互体验也存在明显差异；此外，团队所做的失效模式分析显示，两者的出错逻辑大相径庭。埃隆·马斯克随后转发该帖文并回应“确实如此”。",
-      "url": "https://flash.jin10.com/detail/20270101091546283800",
-      "ts": 1798766146000,
-      "source": "金十快訊"
-    },
-    {
       "title": "马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151958",
       "ts": 1798766068192,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "也门胡塞武装：对塔伊兹市依附于沙特的民兵而言，没有任何安全之处。",
-      "url": "https://flash.jin10.com/detail/20270101091324293800",
-      "ts": 1798766004000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "也门胡塞武装：沙特试图将塔伊兹市居民区遭空袭的罪行归咎于胡塞武装，这一举动是失败的。",
-      "url": "https://flash.jin10.com/detail/20270101091316845800",
-      "ts": 1798765996000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "余烬：某鲸鱼通过 Bitfinex 买入 6,097 枚 ETH",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151957",
-      "ts": 1798765612215,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美股潮向（1 月 1 日）：伊朗局势推高油价，美股连跌四日收官 2026，标普全年涨 6.1%，铜矿股 Freeport 飙涨逾 12%",
-      "url": "https://www.techflowpost.com/zh-CN/article/36514",
-      "ts": 1798765468736,
-      "source": "TechFlow"
-    },
-    {
-      "title": "标普500指数2026年上涨6.1%，连续第四年收涨",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151956",
-      "ts": 1798765282146,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "分析师：720万枚BTC处于亏损状态，成本密集区集中在4.3万至4.9万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151955",
-      "ts": 1798765183494,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "韩国 12 月出口同比翻倍至 1413 亿美元创纪录，半导体出口激增 258%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151954",
-      "ts": 1798765131940,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "金十图示：2027年01月01日（周五）黄金ETF持仓报告",
-      "url": "https://flash.jin10.com/detail/20270101085818992800",
-      "ts": 1798765098000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【横琴口岸单日出入境车流首破1.5万辆次】金十数据1月1日讯，从珠海边检总站横琴边检站获悉，2026年12月31日，横琴口岸单日出入境车流突破1.5万辆次，创下口岸启用以来单日车流的历史新高。据了解，2026年以来，横琴口岸车流持续高位运行。横琴边检站数据显示，2026年全年，横琴边检站共查验出入境车辆超468万辆次，同比增长34.0%，出入境车流总量位居全国口岸第三。",
-      "url": "https://flash.jin10.com/detail/20270101085525976800",
-      "ts": 1798764925000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "特斯拉首次展示第三代人形机器人Optimus实机动作",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151953",
-      "ts": 1798764915725,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "余烬：某地址近 9 天累计收到约 123.6 万枚 UNI",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151952",
-      "ts": 1798764748555,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【特斯拉首次展示第三代人形机器人Optimus实机动作】金十数据1月1日讯，特斯拉(TSLA.O)当地时间周四首次展示了第三代人形机器人Optimus的实际运行画面，较公司原计划的发布时间推迟了九个月。特斯拉发布的视频显示，Optimus V3能够踢足球、搬运沙发以及将杂货放入收纳箱。特斯拉称，这些操作均未经过远程人工控制。特斯拉原计划于2026年第一季度发布Optimus V3，这是首个专为大规模量产设计的版本。马斯克在10月财报电话会议上表示，希望在一两个月内发布一段视频，展示Optimus执行“未经预先编程的任务”。但本月早些时候，特斯拉股东在参加公司年度股东大会后仍未看到这款新机器人，也没有获得具体的发布日期。特斯拉曾于10月表示，已在加州弗里蒙特工厂启动Optimus的早期生产。不过开始生产并不意味着产品已经具备交付客户的条件。目前特斯拉仍在完善机器人的硬件和人工智能系统。马斯克预计，要到2027年末才会开始向外部企业交付机器人。",
-      "url": "https://flash.jin10.com/detail/20270101085104805800",
-      "ts": 1798764664000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "“华尔街神算子”Tom Lee看好美股再迎两位数涨幅，美联储立场或不会过于强硬",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151951",
-      "ts": 1798764654882,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "ZEC 兑 BTC 汇率创 2018 年以来最高日收盘，ZEC 2026 年涨超 100%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151950",
-      "ts": 1798764613612,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "某ZEC巨鲸加仓空单至近2,000万美元，昨日刚因爆仓亏损257万美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151949",
-      "ts": 1798764499096,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "法国汽车行业协会：法国2026年12月新车注册量同比增长18.31%，达到204,596辆。2026年新车注册量较2025年增长6.55%。",
-      "url": "https://flash.jin10.com/detail/20270101084304717800",
-      "ts": 1798764184000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美军空袭古巴后万斯持续沉默，共和党2028年提名之争添变数",
-      "url": "https://flash.jin10.com/detail/20270101084230873800",
-      "ts": 1798764150000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【英国家庭能源价格上限上调26% 约2000万户家庭受影响】金十数据1月1日讯，当地时间2027年1月1日，英国能源监管机构设定的新一季度家庭能源价格上限正式生效，较上一季度上调26%，预计约2000万户家庭将受到影响。根据英国天然气和电力市场办公室此前发布的公告，2027年1月1日至3月31日，英国家庭用电和用气年化费用上限将从此前的1723英镑升至2166英镑，上调443英镑。英国能源监管机构表示，中东地区持续冲突导致国际天然气价格上涨，是此次能源价格上限大幅上调的主要原因。英国天然气和电力市场办公室每三个月调整一次能源价格上限。此次调整正值英国冬季能源消费高峰，为缓解能源价格上涨带来的压力，英国政府此前宣布，将从2027年1月起向受影响家庭提供补助。",
-      "url": "https://flash.jin10.com/detail/20270101083955028800",
-      "ts": 1798763995000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "Coinbase将58种股票及ETF永续合约改为2036年12月固定到期",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151948",
-      "ts": 1798763740412,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "Pump.fun年度总结：跨链交易、永续合约及预测市场多线增长，PUMP回购超5亿美元",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151947",
-      "ts": 1798763652940,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【美国俄亥俄州将数据中心销售税减免比例降至50% 要求运营商承担全部供电成本】金十数据1月1日讯，美国俄亥俄州共和党籍州长迈克·德温周四签署州众议院第176号法案，收紧数据中心税收优惠，禁止开发商与政府官员签署保密协议，并要求运营商承担为数据中心提供电力等公用服务所需的全部费用，以应对电力供应紧张。新法将数据中心销售税减免比例从100%降至50%。凡符合规定条件的项目，州政府必须给予50%的减免，不再享有自由裁量权。德温此前已于5月暂停全额免税政策。涉及财产税减免的数据中心须与地方政府签订社区受益协议，确保地方政府获得收入，用于抵消当地居民的房产税负担。俄亥俄州是全美增长最快的数据中心市场之一，此前该州18个社区以压倒性多数投票支持限制或禁止建设数据中心。德温表示，新法将使当地纳税人成为数据中心落户的主要受益者。民主党议员批评法案内容及其仓促通过的过程。行业组织数据中心联盟警告，新规可能导致项目转向其他州。",
-      "url": "https://flash.jin10.com/detail/20270101083309133800",
-      "ts": 1798763589000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "比特币和以太坊2026年录得历史级年度跌幅，全年回报率分别为-43.64%和-46.15%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151946",
-      "ts": 1798763283445,
       "source": "TechFlow 快訊"
     }
   ],
@@ -16933,21 +16933,21 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 1057608,
-      "total7d": 9549010.85,
-      "total30d": 50497886.79
+      "total24h": 876050.36,
+      "total7d": 9534786.85,
+      "total30d": 50483662.79
     },
     "revenue": {
-      "total24h": 164105,
+      "total24h": 143100,
       "total7d": 871951,
       "total30d": 6350381
     },
     "volume": {
-      "total24h": 1211228571.59,
+      "total24h": 1058099028,
       "total7d": 7204347568.59,
       "total30d": 47994095975.06999
     },
-    "tvlUsd": 2722191744
+    "tvlUsd": 2722177398
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -17143,7 +17143,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -17156,27 +17156,27 @@
       "pendingDate": "2026-12-31"
     },
     "mvrv": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
-      "latestDate": "2026-12-30"
+      "latestDate": "2026-12-31"
     },
     "dominance": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "Snapshot",
       "count": 76,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798767301894,
-      "source": "公告多來源：Binance 公告／Uniswap 治理／The Block／Cointelegraph／Solana 治理／OKX 公告／SEC 監管",
+      "fetchedAt": 1798774533023,
+      "source": "公告多來源：Uniswap 治理／Solana 治理／The Block／OKX 公告／Binance 公告／Cointelegraph／SEC 監管",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -17188,24 +17188,24 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798767264743
+      "latestTs": 1798774475573
     },
     "cryptoNews": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊・重要": 3,
-        "金十快訊": 12,
         "TechFlow 快訊": 14,
+        "金十快訊": 13,
+        "金十快訊・重要": 2,
         "TechFlow": 1
       },
-      "latestTs": 1798767180000,
+      "latestTs": 1798774315146,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -17218,7 +17218,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "經濟日曆累積合併",
       "count": 1333,
       "stale": false,
@@ -17229,19 +17229,19 @@
       "latestTs": 1800649800000
     },
     "uniBurn": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798767301894,
+      "fetchedAt": 1798774533023,
       "source": "Solana status",
       "count": 1,
       "stale": false
