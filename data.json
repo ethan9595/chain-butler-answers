@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798789288162,
+  "publishedAt": 1798796565972,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.4465035107375,
-    "ethPct": 10.72214682635914,
-    "totalMcapUsd": 1820072263111.7617,
-    "totalMcapChange24hPct": -5.131487201372828
+    "btcPct": 54.45615966932462,
+    "ethPct": 10.753481640403043,
+    "totalMcapUsd": 1827459811395.7441,
+    "totalMcapChange24hPct": -4.749611471687073
   },
   "gov": [
     {
@@ -1044,61 +1044,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798789190726,
+      "ts": 1798796512848,
       "source": "Binance 公告"
     },
     {
@@ -1416,10 +1416,154 @@
   ],
   "cryptoNews": [
     {
-      "title": "乌克兰方面称，俄罗斯违反停火协议致6人死亡。",
-      "url": "https://flash.jin10.com/detail/20270101153555787800",
-      "ts": 1798788955000,
+      "title": "乌克兰第一副总理兼能源部长什梅加尔：乌克兰的天然气储存设施构成欧洲大陆规模最大的地下储气系统，储气能力超过300亿立方米。这些设施有望成为欧洲天然气市场额外的战略储备。乌克兰拥有本土天然气和生物甲烷资源。2025年，乌克兰已首次向欧盟出口生物甲烷。这不仅是一项潜在机遇，也已经成为具有实际合作基础的领域。",
+      "url": "https://flash.jin10.com/detail/20270101173558734800",
+      "ts": 1798796158000,
       "source": "金十快訊"
+    },
+    {
+      "title": "乌克兰第一副总理兼能源部长什梅加尔：自今日起，欧盟正式全面禁止进口俄罗斯液化天然气。我们欢迎这一历史性决定。这是欧洲最终摆脱对俄罗斯能源依赖的重要一步，也将削弱俄罗斯提供资金的能力。",
+      "url": "https://flash.jin10.com/detail/20270101173348980800",
+      "ts": 1798796028000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【伊朗外交部：伊朗从未干涉任何其他国家的内政】金十数据1月1日讯，伊朗外交部：伊朗从未干涉任何国家的内政，但与此同时，伊朗也发挥着启发和示范作用。没有哪个国家愿意看到自身的安全、稳定与和平受到外国势力的侵犯。我们始终尊重各国的国家主权，这与美国和以色列政权不断干涉黎巴嫩及其他国家内政的做法截然不同。同时，我们也始终明确表达自己的立场。我们对此毫不怀疑：解除各国的防御能力、解除各国人民的武装，只会为美国和以色列的侵略与觊觎创造条件。我们希望，地区各国以及黎巴嫩、伊拉克的不同政治派别，能够从过去两年发生的局势变化中吸取经验。我们相信，这些国家和政治力量对此已有充分认识，也希望它们能够通过彼此对话，作出最有利的决定，确保自身的安全、实力以及国家主权不受美国和以色列政权的侵犯。",
+      "url": "https://flash.jin10.com/detail/20270101173303548800",
+      "ts": 1798795983000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "世界黄金协会展望2027年：金价上行空间或大于下行风险",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/152002",
+      "ts": 1798795725540,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "投行齐看空2027年油价至70美元，低库存与和谈成变数｜原油头条",
+      "url": "https://flash.jin10.com/detail/20270101172841221800",
+      "ts": 1798795721000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "秘鲁12月消费者物价指数上涨1.37%。",
+      "url": "https://flash.jin10.com/detail/20270101172825669800",
+      "ts": 1798795705000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【比亚迪李云飞：比亚迪2026年销售超460万辆】金十数据1月1日讯，比亚迪李云飞宣布，比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5%。",
+      "url": "https://flash.jin10.com/detail/20270101172801322800",
+      "ts": 1798795681000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "【伊朗外交部：以色列虽已更换政府 但本性难移】金十数据1月1日讯，伊朗外交部：遗憾的是，过去两三周以来，我们看到一些欧洲国家及其他方面试图为以色列政权洗白，试图让外界相信其新一届领导层与前任有所不同。但请看看实际数据：加沙的遇难者人数、针对黎巴嫩的侵略行动，以及各类暗杀事件，将这些情况放在一起考察，就会发现相关暗杀事件的数量和统计数据实际上都在增加。这说明，以色列政权的本质就是追求扩张和支配，其本质具有种族主义倾向，并且始终试图破坏地区国家的和平与稳定。我们必须将这一问题视为整个地区乃至更广泛范围内各国共同面临的担忧和威胁。",
+      "url": "https://flash.jin10.com/detail/20270101172510566800",
+      "ts": 1798795510000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【伊朗外交部：地区国家已看清谁真正追求和平与外交】金十数据1月1日讯，伊朗外交部：你们是否曾设想过，在最高统帅、革命卫队司令和国防部长相继遇害，多名国防、军事及行政领域的顶尖人才遭到袭击的情况下，我们竟然能够在不到一两个小时内作出如此有力的反击，使所有参与对伊朗发动侵略的基地以及袭击的源头和起点，都遭到伊朗国防力量的猛烈打击？这一切都离不开人民的支持，这种支持在某种程度上堪称奇迹。从第一天晚上开始，民众就走上街头，并一直坚持至今。试图阻止外交进程，是美以迄今采取的行动之一。但这只会让他们进一步暴露自身行径，也将证明究竟哪一方真正追求和平与外交，哪一方从根本上排斥外交与和平。地区国家已经吸取了必要的教训，也已经看清，究竟哪些方面根本不重视地区国家之间的和平。以色列政权是唯一能够从地区缺乏外交中获益的一方，也是地区最大的不安全因素。这一点所有人都看得见，无须我们反复强调。",
+      "url": "https://flash.jin10.com/detail/20270101172416793800",
+      "ts": 1798795456000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Flop Labs：已向2042名测试网矿工退还费用差额，下一轮区块奖励将照常发放",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/152001",
+      "ts": 1798795414046,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "俄罗斯国防部：乌克兰违反停火协议4007次。",
+      "url": "https://flash.jin10.com/detail/20270101171930865800",
+      "ts": 1798795170000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "俄罗斯国防部：俄军严格遵守在乌克兰实施的停火安排。",
+      "url": "https://flash.jin10.com/detail/20270101171926947800",
+      "ts": 1798795166000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【国务院安委办等三部门调度元旦假期安全防范工作】金十数据1月1日讯，1月1日，国务院安委办、国家防减救灾办、应急管理部视频调度元旦假期安全防范工作，部署各地各有关部门抓实抓细安全防范责任措施，确保安全形势持续稳定，为人民群众欢度节日营造平安祥和的社会环境。",
+      "url": "https://flash.jin10.com/detail/20270101171902693800",
+      "ts": 1798795142000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "摩根士丹利：特朗普政府面临政策分歧，预计美联储2027年连续三次加息",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/152000",
+      "ts": 1798794949762,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "【伊朗外交部：伊朗谈判期间两度遭袭 到底谁应感到羞愧？】金十数据1月1日讯，伊朗外交部：<b>目前，我们计划在未来一周及接下来的几天内，在德黑兰举行一次会议，邀请地区国家参加</b>。事实上，你们最近看到的这些喧嚣，以及以色列政权和美国近几天散布的不良言论，其目的之一就是阻止伊朗地区外交进程继续推进。我们必须认识到这一点，所有伊朗人都应当始终牢记：伊朗作为伊朗文明和历史传统的凝聚与体现，作为一个源自人民意愿的政治体制，始终将外交作为基本立场。我们从未逃避外交，因为我们有自己的逻辑，也有充分的自信；因为我们知道自己所追求的是正当权利，也清楚地知道，绝不会允许谈判桌变成迫使伊朗投降的桌子。正因如此，我们始终欢迎外交，并以诚意参与外交进程。美国和以色列政权曾两次在我们进行谈判期间对我们发动袭击。试问，我们应该为此感到羞愧，还是对方应该感到羞愧？",
+      "url": "https://flash.jin10.com/detail/20270101171434791800",
+      "ts": 1798794874000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伊朗外交部：我们一直反复强调，伊朗采取的防御性打击绝不能被视为对邻国的攻击。根据国际法，我们有权在自卫过程中打击发动袭击的源头和起点。",
+      "url": "https://flash.jin10.com/detail/20270101171257544800",
+      "ts": 1798794777000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "油价上涨重新搅动市场，美联储上半年要加息三次？",
+      "url": "https://flash.jin10.com/detail/20270101171251197800",
+      "ts": 1798794771000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "巴基斯坦统计局：12月CPI同比上涨10.0%。",
+      "url": "https://flash.jin10.com/detail/20270101171244899800",
+      "ts": 1798794764000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "Relay Protocol回应攻击事件：已暂停所有链上服务，用户资金安全",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151999",
+      "ts": 1798794273121,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "观点：比特币重返6万美元上方或需等待至2027年一季度末至二季度初",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151998",
+      "ts": 1798794030134,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Grok 5评测成绩大幅提升，综合智能指数达60分、排名全球第四",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151997",
+      "ts": 1798792823990,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "Garrett Jin回应其观点被部分媒体错误翻译引发市场误解：2027年应看涨加密市场",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151996",
+      "ts": 1798792564648,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "ZachXBT：跨链桥Relay Protocol疑似遭攻击，损失约1090万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151995",
+      "ts": 1798792430977,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "某地址平仓 800 枚 BTC 多单，获利约 107 万美元",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151994",
+      "ts": 1798791234273,
+      "source": "TechFlow 快訊"
+    },
+    {
+      "title": "巴西加密资产转账新规生效，超 1 万美元须接受 24 小时审查",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/151993",
+      "ts": 1798789241831,
+      "source": "TechFlow 快訊"
     },
     {
       "title": "SK集团会长崔泰源提出新年愿景：瞄准AI模型与Token经济",
@@ -1434,30 +1578,6 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【华尔街警惕2027年多重风险：AI投资泡沫、债务危机与油价冲击】金十数据1月1日讯，华尔街投资者正警惕2027年可能出现的多重市场风险，包括AI投资热潮逆转、债务危机、美联储独立性受损及油价大幅下跌等。Rathbones首席投资官罗伯特·西尔斯指出，历史性资本开支热潮可能接近转折点，地缘政治风险上升也将令市场波动加剧。Tuttle Capital Management首席执行官马特·塔特尔警告，下一轮熊市可能比以往来得更快、跌幅更深。其他潜在风险还包括AI冲击银行业、供应过剩推动油价跌破每桶30美元，以及围绕美联储独立性的危机。投资者认为，2027年市场可能更容易受到意外事件冲击，而通胀压力也可能限制美联储在市场动荡时提供支持的空间。",
-      "url": "https://flash.jin10.com/detail/20270101153021684800",
-      "ts": 1798788621000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "加息预期仍在压制国际金银 关键节点将在二季度？| Live分析更新中",
-      "url": "https://flash.jin10.com/detail/20270101152952984800",
-      "ts": 1798788592000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【美国的橱柜和浴室柜关税将提高一倍至50%】金十数据1月1日讯，美国对进口橱柜和浴室柜征收的关税定于1月1日翻倍至50%，比原定时间晚一年。某些软体木制品的关税将从25%提高到30%。美国商务部于2025年7月认定，木材、木料及其衍生产品的进口可能损害国家安全。自2025年秋季以来，相关产品被征收25%的关税。美国总统唐纳德·特朗普最初计划从2026年1月1日起提高关税，但在生效日前一天发布公告，以仍在与贸易伙伴进行谈判为由推迟一年。美国商务部未在相关截止时间前回应置评请求。",
-      "url": "https://flash.jin10.com/detail/20270101152948005800",
-      "ts": 1798788588000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【今天全社会跨区域人员流动量预计20553万人次】金十数据1月1日讯，从交通运输部了解到，预计今天全社会跨区域人员流动量20553万人次。其中：铁路客运量预计1888万人次，环比增长9.6%，同比增长1.7%。公路人员流动量预计18423万人次，环比增长1.4%。水路客运量预计63万人次，环比增长11.2%。民航客运量预计179万人次。",
-      "url": "https://flash.jin10.com/detail/20270101152815669800",
-      "ts": 1798788495000,
-      "source": "金十快訊"
-    },
-    {
       "title": "分析：比特币2026年经历67.6%最大回撤，但做空交易者依然遭受重创",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151990",
       "ts": 1798788252351,
@@ -1470,129 +1590,9 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "【胡塞武装称沙特空袭也门北部 致10人死亡】金十数据1月1日讯，当地时间2027年1月1日，也门胡塞武装控制的马西拉电视台报道称，沙特阿拉伯当天对也门北部阿姆兰省发动空袭，造成10人死亡。据悉，阿姆兰省的阿姆兰水泥厂附近一处住宅区被击中，已造成至少10人死亡、15人受伤。该住宅区居住着水泥厂12户工人家庭。沙特方面对此暂无回应。",
-      "url": "https://flash.jin10.com/detail/20270101151424681800",
-      "ts": 1798787664000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "阿联酋总统外交顾问安瓦尔·加尔加什：外交、灵活性和现实主义是解决与伊朗分歧的基本途径。",
-      "url": "https://flash.jin10.com/detail/20270101151404130800",
-      "ts": 1798787644000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "阿联酋总统外交顾问安瓦尔·加尔加什：对话、相互理解和政治意愿是地区安全与稳定的保障。",
-      "url": "https://flash.jin10.com/detail/20270101151354729800",
-      "ts": 1798787634000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "阿联酋总统外交顾问安瓦尔·加尔加什：升级冲突和针对民用设施及船只的攻击无法解决危机。",
-      "url": "https://flash.jin10.com/detail/20270101151338290800",
-      "ts": 1798787618000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "阿联酋总统外交顾问安瓦尔·加尔加什：阿拉伯海湾国家正展现出应对挑战的能力。",
-      "url": "https://flash.jin10.com/detail/20270101151327141800",
-      "ts": 1798787607000,
-      "source": "金十快訊"
-    },
-    {
       "title": "AI网络安全威胁催生高薪岗位，顶尖CISO年薪突破270万美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/151988",
       "ts": 1798787052862,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "知情人士：元戎启行调整研发架构，前DeepSeek核心研究员阮翀职责扩大",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151987",
-      "ts": 1798786761546,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "2026年A股主动权益基金无一“翻倍基”，年度冠军收益达96.93%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151986",
-      "ts": 1798786711139,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "经济学家调查：主要经济体预计2027年将经受住AI就业冲击",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151985",
-      "ts": 1798786559195,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "印度政府：印度12月征收商品及服务税2.16万亿卢比，同比增长24%。",
-      "url": "https://flash.jin10.com/detail/20270101145151912800",
-      "ts": 1798786311000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "Adam Back：警惕部分山寨币项目宣称技术优于比特币，却引入额外密码学风险",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151984",
-      "ts": 1798786302497,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【以军空袭加沙地带北部和中部 致多人死亡】金十数据1月1日讯，当地时间1月1日自巴勒斯坦方面获悉，据加沙地带医院消息，自当天黎明以来，以军先后对加沙地带北部加沙城和加沙地带中部的代尔拜拉赫发动空袭，目前已造成包括1名儿童和1名妇女在内的多人死亡。以色列方面尚未对此作出回应。",
-      "url": "https://flash.jin10.com/detail/20270101144716685800",
-      "ts": 1798786036000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "金十数据整理：每日全球外汇市场要闻速递（2027-01-01）",
-      "url": "https://flash.jin10.com/detail/20270101144555146800",
-      "ts": 1798785955000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【知情人士：元戎启行调整研发架构，前DeepSeek核心研究员阮翀职责扩大】金十数据1月1日讯，从知情人士处获悉，元戎启行新一轮研发架构调整的消息属实。据知情人士透露，内部信中，元戎启行管理层认为，随着自动驾驶模型逐步走向统一，数据和算力需求不断增长，维持多条相对独立的研发路线将造成重复投入，影响模型迭代和量产交付效率。合并后的两个团队将共同承担现有产品的量产交付和下一代模型研发，后续工作分工不再以原有团队为界，员工贡献也将按照统一标准进行评价。",
-      "url": "https://flash.jin10.com/detail/20270101144305483800",
-      "ts": 1798785785000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【欧元区通胀降温乏力，拉加德或将通胀难题留给继任者】金十数据1月1日讯，欧洲央行行长拉加德似乎很可能将尚未解决的通胀问题留给继任者。经济学家预测中值显示，下周三公布的欧元区消费者价格涨幅在2026年末达到3.6%，略低于前一个月的3.7%，但仍明显高于欧洲央行2%的通胀目标。12月通胀数据将在德国、法国和意大利公布相关数据后出炉。预计这三个国家的通胀数据将与前几个月大致持平。这意味着，尽管燃料成本有所回落，但欧元区三大经济体的整体通胀尚未出现明显降温。德国央行行长纳格尔上月表示，欧元区通胀可能在第一季度见顶。为控制通胀压力，欧洲央行已于12月第三次加息。欧洲央行官员并未排除进一步加息的可能性，下一次行动可能在明年3月。这将是新任行长埃尔南德斯于2月上任后的首次利率决议。",
-      "url": "https://flash.jin10.com/detail/20270101144156091800",
-      "ts": 1798785716000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "Hyperliquid公布2026年成绩单：未平仓合约峰值180亿美元，用户增至370万",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151983",
-      "ts": 1798785141755,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "从交易到投资，OneBullEx 宣布全面品牌升级，以 OneInvest 加速布局 AI 策略投资",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151982",
-      "ts": 1798783410402,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "大摩最新预测：2027年AI领域芯片融资规模将突破3500亿美元，同比暴涨135%",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151981",
-      "ts": 1798782305184,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "巨鲸平仓 1511 枚 BTC 获利约 897 万美元，转做多 ETH",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151980",
-      "ts": 1798780481855,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "River AI 发布 2.66 万亿参数开放权重模型 River-1-Base",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151979",
-      "ts": 1798780284066,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "“1011内幕巨鲸”代理人Garrett Jin从币安提取100枚黄金代币PAXG",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/151978",
-      "ts": 1798779527105,
       "source": "TechFlow 快訊"
     }
   ],
@@ -2043,7 +2043,7 @@
       "ts": 1799328600000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "185",
       "previous": "188",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -2076,7 +2076,7 @@
       "ts": 1799334000000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "-0.9%",
       "previous": "1%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -13649,7 +13649,7 @@
       "ts": 1799328600000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "185",
       "previous": "188",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -13682,7 +13682,7 @@
       "ts": 1799334000000,
       "impact": "中",
       "star": 3,
-      "forecast": "—",
+      "forecast": "-0.9%",
       "previous": "1%",
       "actual": "—",
       "source": "FXStreet 日曆"
@@ -16923,31 +16923,31 @@
     }
   ],
   "uniBurn": {
-    "deadBalance": 116517734.57028441,
-    "netSupply": 883482265.4297156,
+    "deadBalance": 116529734.57028441,
+    "netSupply": 883470265.4297156,
     "burnPrevDay": 44000.0000000149,
     "burn7d": 222000,
     "burn30d": 1672153.3564814925,
-    "annualPct": 2.3027663712030275,
+    "annualPct": 2.302797649218299,
     "circulating": null
   },
   "uniProto": {
     "fees": {
-      "total24h": 866054.22,
+      "total24h": 850371.76,
       "total7d": 9534786.85,
       "total30d": 50483662.79
     },
     "revenue": {
-      "total24h": 133285,
+      "total24h": 123142,
       "total7d": 871951,
       "total30d": 6350381
     },
     "volume": {
-      "total24h": 975383902,
+      "total24h": 886730639,
       "total7d": 7204347568.59,
       "total30d": 47994095975.06999
     },
-    "tvlUsd": 2718885765
+    "tvlUsd": 2722354850
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -17143,7 +17143,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -17156,27 +17156,27 @@
       "pendingDate": "2026-12-31"
     },
     "mvrv": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2026-12-31"
     },
     "dominance": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "Snapshot",
       "count": 76,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798789288162,
-      "source": "公告多來源：Binance 公告／Solana 治理／SEC 監管／Cointelegraph／The Block／OKX 公告／Uniswap 治理",
+      "fetchedAt": 1798796565972,
+      "source": "公告多來源：Binance 公告／Uniswap 治理／Solana 治理／The Block／OKX 公告／Cointelegraph／SEC 監管",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -17188,23 +17188,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798789190726
+      "latestTs": 1798796512848
     },
     "cryptoNews": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 13,
+        "金十快訊": 12,
         "TechFlow 快訊": 15,
-        "金十快訊・重要": 2
+        "金十快訊・重要": 3
       },
-      "latestTs": 1798788955000,
+      "latestTs": 1798796158000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -17217,7 +17217,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "經濟日曆累積合併",
       "count": 1333,
       "stale": false,
@@ -17228,19 +17228,19 @@
       "latestTs": 1800649800000
     },
     "uniBurn": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798789288162,
+      "fetchedAt": 1798796565972,
       "source": "Solana status",
       "count": 1,
       "stale": false
