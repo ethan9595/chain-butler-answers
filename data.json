@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798882697513,
+  "publishedAt": 1798883609534,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 54.789466760478234,
-    "ethPct": 10.81339553179214,
-    "totalMcapUsd": 1724892986242.4033,
-    "totalMcapChange24hPct": -8.049065996770858
+    "btcPct": 54.802591572677606,
+    "ethPct": 10.807987401322915,
+    "totalMcapUsd": 1722725543682.8896,
+    "totalMcapChange24hPct": -8.063016116350836
   },
   "gov": [
     {
@@ -1042,66 +1042,6 @@
   ],
   "news": [
     {
-      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
-      "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
-      "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
-      "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
-      "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
-      "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
-      "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
-      "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
-      "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
-      "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
-      "title": "Binance Will Resume Listing of Predict (PREDICT)",
-      "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798882687602,
-      "source": "Binance 公告"
-    },
-    {
       "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
       "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": 1798879860000,
@@ -1416,6 +1356,54 @@
   ],
   "cryptoNews": [
     {
+      "title": "阿布扎比媒体办公室称，阿联酋萨姆哈地区拦截无人机后有一人受伤。",
+      "url": "https://flash.jin10.com/detail/20270102175138863800",
+      "ts": 1798883498000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "约旦国家危机管理中心称，该国东部和南部地区未来几分钟内可能面临坠落碎片或残骸风险。",
+      "url": "https://flash.jin10.com/detail/20270102174712267800",
+      "ts": 1798883232000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "卡塔尔内政部称，一架无人机袭击了教育城的一栋建筑，未报告有人员受伤。",
+      "url": "https://flash.jin10.com/detail/20270102174504241800",
+      "ts": 1798883104000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "比利时外交部长普雷沃：伊朗针对那些努力保持对话渠道开放的国家，这是不可接受的。",
+      "url": "https://flash.jin10.com/detail/20270102174501142800",
+      "ts": 1798883101000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "比利时外交部长普雷沃：当与德黑兰对话的条件不复存在时，恢复这些条件是集体责任。",
+      "url": "https://flash.jin10.com/detail/20270102174454642800",
+      "ts": 1798883094000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "比利时外交部长普雷沃：对美国、以色列与伊朗之间再度爆发的敌对行动深表关切，并呼吁国际社会协调应对。",
+      "url": "https://flash.jin10.com/detail/20270102174447741800",
+      "ts": 1798883087000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "阿联酋外交部：在任何情况下都将毫不犹豫地维护自身安全与主权。",
+      "url": "https://flash.jin10.com/detail/20270102173854301800",
+      "ts": 1798882734000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "韩国财政部：若金融市场波动大幅加剧，将迅速采取一切必要措施。",
+      "url": "https://flash.jin10.com/detail/20270102173822442800",
+      "ts": 1798882702000,
+      "source": "金十快訊・重要"
+    },
+    {
       "title": "分析师：SpaceX完成Grok 5训练仅用11天，或为Anthropic等前沿实验室创造算力租赁需求",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/152087",
       "ts": 1798882627441,
@@ -1464,58 +1452,10 @@
       "source": "金十快訊"
     },
     {
-      "title": "德国总理府发言人表示，德国安全内阁会议定于今天上午晚些时候举行。",
-      "url": "https://flash.jin10.com/detail/20270102171834022800",
-      "ts": 1798881514000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【伊朗驳斥美方化武与暗杀说法】金十数据1月2日讯，伊朗伊斯兰革命卫队2日发表声明说，美国有关伊朗制造化学武器和密谋暗杀美国人的说法是谎言。美国一如既往毫无正当理由地发动了对伊朗的战争，并编造新的谎言来为这场非法战争辩护。（新华社）",
-      "url": "https://flash.jin10.com/detail/20270102171642852800",
-      "ts": 1798881402000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【阿富汗外交部长：已将阿境内极端组织“伊斯兰国”彻底摧毁】金十数据1月2日讯，当地时间2日，阿富汗政府外交部长穆塔基向当地媒体表示，在阿政府控制阿富汗全境后，已将境内极端组织“伊斯兰国”（ISIS）彻底摧毁。",
-      "url": "https://flash.jin10.com/detail/20270102171559702800",
-      "ts": 1798881359000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "伊拉克武装部队总司令办公室：巴格达卡齐米亚区发生袭击，造成多人死亡、另有多人受伤。",
-      "url": "https://flash.jin10.com/detail/20270102171417017800",
-      "ts": 1798881257000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "伊朗革命卫队表示，美国关于伊朗正在研发化学武器并策划暗杀美国人士的指控不实。",
-      "url": "https://flash.jin10.com/detail/20270102171325453800",
-      "ts": 1798881205000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【外交部发言人就美国、以色列再次打击伊朗答记者问】金十数据1月2日讯，问：1月2日，美国和以色列对伊朗德黑兰、马什哈德、伊斯法罕等多地发动新一轮军事打击。伊朗予以反击，打击了美军在地区的军事基地。中方对此有何评论？答：美国和以色列罔顾国际社会促和努力、无视地区国家期盼和平的共同愿望，再次发动对伊朗的大规模军事打击，中方对此表示反对和谴责。事实已经反复证明，军事手段解决不了问题，对话谈判是唯一的正确道路。中方敦促立即停止军事行动，避免局面进一步恶化。中方将继续积极致力于促和止战，为缓和局势紧张发挥建设性作用。（新华社）",
-      "url": "https://flash.jin10.com/detail/20270102170752934800",
-      "ts": 1798880872000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "Hyperliquid 巨鲸持有约 2456 万美元多单，历史累计亏损 1030 万美元",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/152086",
       "ts": 1798880786181,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【以色列防长称美以联合行动旨在消除威胁 已部署接返海外以公民】金十数据1月2日讯，以色列国防部长利伯曼2日发表声明称，鉴于伊朗试图重建核计划、发展大规模杀伤性武器，以军与美军展开联合行动，旨在消除以色列面临的“生存威胁”。利伯曼表示，过去数小时已与安全部门进行多轮形势评估，并与后方事务协调机制举行讨论，以确保战争期间民事领域持续运转。他要求减少官僚程序，迅速回应民众需求。利伯曼还表示，将与交通部合作，负责安排身处海外的以色列人返回。利伯曼同时向以军总参谋长、指挥官、士兵及安全部门人员表示支持，并称以色列不会允许敌方增强实力，将在威胁萌芽阶段予以消除。",
-      "url": "https://flash.jin10.com/detail/20270102170406346800",
-      "ts": 1798880646000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "市场消息：以色列将实行天然气配给供应，以保障基本服务运转。",
-      "url": "https://flash.jin10.com/detail/20270102170348032800",
-      "ts": 1798880628000,
-      "source": "金十快訊"
     },
     {
       "title": "Replicas遭攻击者入侵，GitHub App被用于修改客户仓库并收集工作流密钥",
@@ -16990,6 +16930,15 @@
       "ts": 1799193600000
     },
     {
+      "ts": 1798883520000,
+      "symbol": "BTC",
+      "title": "重大消息：美駐利雅德大使館遭無人機擊中起火，巴格達大使館亦遭多次無人機攻擊",
+      "body": "西方外交人士向 AFP 表示，美駐沙烏地首都利雅德大使館週六遭無人機三度擊中、館舍起火，目擊者見濃煙；AP 引兩名官員稱至少被擊中兩次、建築起火，傷亡未明；Reuters 引 WSJ 報導稱疑似空中攻擊後起火、初步無傷亡通報，館舍週末大多無人（AFP、AP、Reuters／WSJ、Business Times 交叉一致，屬報導面、美沙官方未正式證實攻擊來源）。韓聯社台北約16:33引伊拉克當局稱，美駐巴格達大使館當日上午亦遭五次無人機攻擊。此為08:07美以空襲伊朗、14:37 IRGC油輪禁令、17:37美軍暫停荷姆茲護航之外的新擴散事實：報復已打到美國外交設施，衝突長期化與能源風險再拉高。對現行答案：利空再加重，維持「反彈結束、回調進行中」，不接刀、不死抱等5.15–5.38，UNI先減碼防守；BTC站回48,183才解除改判。油市週末休市，最高領袖 Mojtaba Khamenei 狀況仍未證實。",
+      "source": "AFP引西方外交人士、AP引官員、Reuters引WSJ（2027-01-02報導）；韓聯社台北約16:33引伊拉克當局稱巴格達大使館遭五次無人機攻擊",
+      "direction": "oppose",
+      "level": "重大"
+    },
+    {
       "ts": 1798882620000,
       "symbol": "BTC",
       "title": "重大消息：美軍暫停荷姆茲海峽船舶安全支援，警告無法保證船員與船舶安全",
@@ -17253,7 +17202,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -17265,31 +17214,30 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2027-01-01"
     },
     "dominance": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "Snapshot",
       "count": 76,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798882697513,
-      "source": "公告多來源：The Block／Cointelegraph／OKX 公告／Binance 公告／Solana 治理／Uniswap 治理／SEC 監管",
-      "count": 62,
+      "fetchedAt": 1798883609534,
+      "source": "公告多來源：Cointelegraph／The Block／OKX 公告／SEC 監管／Solana 治理／Uniswap 治理",
+      "count": 52,
       "stale": false,
       "sourceCounts": {
-        "Binance 公告": 10,
         "Cointelegraph": 10,
         "The Block": 10,
         "OKX 公告": 10,
@@ -17297,23 +17245,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798882687602
+      "latestTs": 1798879860000
     },
     "cryptoNews": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "TechFlow 快訊": 15,
         "金十快訊": 14,
-        "金十快訊・重要": 1
+        "金十快訊・重要": 1,
+        "TechFlow 快訊": 15
       },
-      "latestTs": 1798882627441,
+      "latestTs": 1798883498000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -17327,7 +17275,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "經濟日曆累積合併",
       "count": 1334,
       "stale": false,
@@ -17338,19 +17286,19 @@
       "latestTs": 1800649800000
     },
     "uniBurn": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798882697513,
+      "fetchedAt": 1798883609534,
       "source": "Solana status",
       "count": 1,
       "stale": false
@@ -17358,11 +17306,12 @@
     "majorNews": {
       "fetchedAt": 1798183840615,
       "source": "未知（舊鏡像無逐欄紀錄）",
-      "count": 32,
+      "count": 33,
       "stale": true,
       "sourceCounts": {
         "管家山寨監控紀錄": 6,
         "管家山寨審核（地雷）": 1,
+        "AFP引西方外交人士、AP引官員、Reuters引WSJ（2027-01-02報導）；韓聯社台北約16:33引伊拉克當局稱巴格達大使館遭五次無人機攻擊": 1,
         "Bloomberg引荷姆茲油氣運輸人士（Reuters、Hindu BusinessLine、Ynet、Odaily台北2027-01-02 16:13、經濟日報16:35交叉一致；CENTCOM未立即回應）": 1,
         "IRGC 經 IRIB 國營電視台聲明（台北 2027-01-02 約 13:07 起報導）；Reuters、Al Jazeera、Gulf News、Ynet 交叉一致": 1,
         "巴林國防軍總司令部官方聲明（台北2027-01-02中午，SCMP／Khaleej Times／Roya News交叉）": 1,
