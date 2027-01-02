@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798882456285,
+  "publishedAt": 1798882697513,
   "etf": [
     {
       "asset": "BTC",
@@ -1044,61 +1044,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798882446000,
+      "ts": 1798882687602,
       "source": "Binance 公告"
     },
     {
@@ -1416,6 +1416,12 @@
   ],
   "cryptoNews": [
     {
+      "title": "分析师：SpaceX完成Grok 5训练仅用11天，或为Anthropic等前沿实验室创造算力租赁需求",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/152087",
+      "ts": 1798882627441,
+      "source": "TechFlow 快訊"
+    },
+    {
       "title": "卡塔尔航空官网显示，卡塔尔航空取消飞往伊拉克、科威特、巴林、大马士革、安曼和贝鲁特所有目的地的航班。",
       "url": "https://flash.jin10.com/detail/20270102173306441800",
       "ts": 1798882386000,
@@ -1587,12 +1593,6 @@
       "title": "DWF Labs：加密市场结构持续转变，永续合约、代币化传统资产及抗量子技术成2027年重点方向",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/152072",
       "ts": 1798866601923,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "伊朗革命卫队宣布禁止油轮停靠波斯湾及阿曼湾石油码头，违规码头将成打击目标",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/152071",
-      "ts": 1798866479224,
       "source": "TechFlow 快訊"
     }
   ],
@@ -16944,7 +16944,7 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 810164,
+      "total24h": 819075,
       "total7d": 8748488.78,
       "total30d": 49159623.7
     },
@@ -16988,6 +16988,15 @@
       "symbol": "全市場",
       "title": "未來事件：HYPE 解質押（1/6）",
       "ts": 1799193600000
+    },
+    {
+      "ts": 1798882620000,
+      "symbol": "BTC",
+      "title": "重大消息：美軍暫停荷姆茲海峽船舶安全支援，警告無法保證船員與船舶安全",
+      "body": "Bloomberg 引參與荷姆茲油氣運輸人士報導，美軍週六已通知航商暫停為穿越荷姆茲海峽船舶提供安全支援，不建議通行、無法保證船員與船舶安全，未說明何時恢復（Reuters、Hindu BusinessLine、Ynet、Odaily 台北16:13、經濟日報16:35交叉一致；CENTCOM 未立即回應，屬報導面、非美軍正式公告）。美軍自去年6月起提供空中掩護、建議與情報，12月底美方支援通行達每日39艘次、波灣出口才恢復接近戰前水準；另有船東取消當日航程，荷姆茲外 Sohar、Fujairah 等主要港口裝載可能暫停（報導面）。這是14:37已報 IRGC 油輪靠泊禁令之外的新事實：護航實質撤下，能源出口中斷風險再拉高。對現行答案：利空再加重，維持「反彈結束、回調進行中」，不接刀、不死抱等5.15–5.38，UNI先減碼防守；BTC站回48,183才解除改判。油市週末休市，最高領袖 Mojtaba Khamenei 狀況仍未證實。",
+      "source": "Bloomberg引荷姆茲油氣運輸人士（Reuters、Hindu BusinessLine、Ynet、Odaily台北2027-01-02 16:13、經濟日報16:35交叉一致；CENTCOM未立即回應）",
+      "direction": "oppose",
+      "level": "重大"
     },
     {
       "ts": 1798871820000,
@@ -17244,7 +17253,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -17256,27 +17265,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2027-01-01"
     },
     "dominance": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "Snapshot",
       "count": 76,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798882456285,
-      "source": "公告多來源：The Block／OKX 公告／Binance 公告／Cointelegraph／Uniswap 治理／Solana 治理／SEC 監管",
+      "fetchedAt": 1798882697513,
+      "source": "公告多來源：The Block／Cointelegraph／OKX 公告／Binance 公告／Solana 治理／Uniswap 治理／SEC 監管",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -17288,23 +17297,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798882446000
+      "latestTs": 1798882687602
     },
     "cryptoNews": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
+        "TechFlow 快訊": 15,
         "金十快訊": 14,
-        "金十快訊・重要": 1,
-        "TechFlow 快訊": 15
+        "金十快訊・重要": 1
       },
-      "latestTs": 1798882386000,
+      "latestTs": 1798882627441,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -17318,7 +17327,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "經濟日曆累積合併",
       "count": 1334,
       "stale": false,
@@ -17329,19 +17338,19 @@
       "latestTs": 1800649800000
     },
     "uniBurn": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798882456285,
+      "fetchedAt": 1798882697513,
       "source": "Solana status",
       "count": 1,
       "stale": false
@@ -17349,11 +17358,12 @@
     "majorNews": {
       "fetchedAt": 1798183840615,
       "source": "未知（舊鏡像無逐欄紀錄）",
-      "count": 31,
+      "count": 32,
       "stale": true,
       "sourceCounts": {
         "管家山寨監控紀錄": 6,
         "管家山寨審核（地雷）": 1,
+        "Bloomberg引荷姆茲油氣運輸人士（Reuters、Hindu BusinessLine、Ynet、Odaily台北2027-01-02 16:13、經濟日報16:35交叉一致；CENTCOM未立即回應）": 1,
         "IRGC 經 IRIB 國營電視台聲明（台北 2027-01-02 約 13:07 起報導）；Reuters、Al Jazeera、Gulf News、Ynet 交叉一致": 1,
         "巴林國防軍總司令部官方聲明（台北2027-01-02中午，SCMP／Khaleej Times／Roya News交叉）": 1,
         "伊朗原子能組織國營電視台聲明（台北2027-01-02約11:25，民視／Reuters、SCMP、Times of Israel、Channel NewsAsia交叉）；卡達國防部官方聲明（AFP／Al Jazeera／Gulf News／WSJ交叉）": 1,
