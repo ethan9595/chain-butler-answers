@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798859318537,
+  "publishedAt": 1798860935859,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.80633233864577,
-    "ethPct": 10.700155867389553,
-    "totalMcapUsd": 1762469551083.639,
-    "totalMcapChange24hPct": -5.799941307260768
+    "btcPct": 53.826219348680304,
+    "ethPct": 10.703611915765418,
+    "totalMcapUsd": 1767190389111.0479,
+    "totalMcapChange24hPct": -5.671474032250929
   },
   "gov": [
     {
@@ -1044,61 +1044,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798859308587,
+      "ts": 1798860925413,
       "source": "Binance 公告"
     },
     {
@@ -1416,39 +1416,93 @@
   ],
   "cryptoNews": [
     {
-      "title": "美国驻科威特大使馆：由于敌对行动升级，所有美国大使馆人员已被要求就地避险。",
-      "url": "https://flash.jin10.com/detail/20270102110758407800",
-      "ts": 1798859278000,
+      "title": "【元旦假期第二天 全国铁路预计发送旅客1251万人次】金十数据1月2日讯，进入元旦假期第二天，交通出行保持高位。交通等部门增加运力投放，细化服务保障，确保平安有序出行。全国铁路今天预计发送旅客1251万人次，计划加开旅客列车1264列。公路方面，今天仍以中短途自驾出行为主，主要城市周边以及热门景区周边车流量相对较大。受寒潮天气影响，部分地区出现雨雪或大雾天气。出行前，请司机朋友及时了解天气情况，合理选择出行时间、出行路线。水路方面，今天预计全国水路发送旅客95万人次，同比增长11%。今天凌晨2时起，昨天停航的鲁辽省际客运航线全面复航。海事部门全程强化现场监管与服务保障，确保航线安全、有序运行。今天全国民航预计运输旅客168万人次，较昨天有所回落。",
+      "url": "https://flash.jin10.com/detail/20270102113301242800",
+      "ts": 1798860781000,
       "source": "金十快訊"
     },
     {
-      "title": "以色列军方：已第十次识别到从伊朗发射的导弹。",
-      "url": "https://flash.jin10.com/detail/20270102110749870800",
-      "ts": 1798859269000,
+      "title": "据伊朗国家电视台：伊朗阿瓦士传出爆炸声。",
+      "url": "https://flash.jin10.com/detail/20270102113241330800",
+      "ts": 1798860761000,
       "source": "金十快訊"
     },
     {
-      "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
-      "url": "https://flash.jin10.com/detail/20270102110644653800",
-      "ts": 1798859204000,
+      "title": "迪拜机场：在阿联酋空域临时部分关闭后，迪拜机场和马克图姆机场的部分航班出现延误或取消。",
+      "url": "https://flash.jin10.com/detail/20270102113148641800",
+      "ts": 1798860708000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【以防长利伯曼证实以美对伊朗发起代号“真正同盟”的联合军事行动】金十数据1月2日讯，以色列国防部长利伯曼在美国与以色列单方面对伊朗发起代号为“真正同盟”的联合军事行动后发表首次声明。利伯曼声称，以色列国防军与美国军队正一道行动，旨在消除以色列的所谓“生存性威胁”。他还声称，以色列拥有完成这一任务的能力和耐力，能够支撑相关军事行动持续推进。利伯曼同时向以色列公众发出提醒说，以色列接下来将面临充满挑战的日子。他表示，以色列防空防御体系目前正在全力运转，但防御并非密不透风，无法保证拦截全部来袭目标。",
+      "url": "https://flash.jin10.com/detail/20270102112627034800",
+      "ts": 1798860387000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【伊朗伊斯兰革命卫队称摧毁以色列国防部建筑】金十数据1月2日讯，伊朗媒体报道，伊朗伊斯兰革命卫队2日称，伊朗反击摧毁了以色列国防部建筑。此外，美军位于阿联酋、卡塔尔的空军基地的雷达设施和燃料库等也被摧毁。目前尚无法证实伊朗方面的说法。",
+      "url": "https://flash.jin10.com/detail/20270102112450484800",
+      "ts": 1798860290000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【以军称打击伊朗境内数百个军事目标】金十数据1月2日讯，以色列军方2日发表声明说，以军打击了伊朗境内西部和中部包括发射阵地、武器存储设施、防空系统在内的数百个军事目标。以空军正在对伊朗展开持续打击。",
+      "url": "https://flash.jin10.com/detail/20270102112413020800",
+      "ts": 1798860253000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "据伊朗梅赫尔通讯社：德黑兰传出爆炸声，防空系统短暂重新启动。",
+      "url": "https://flash.jin10.com/detail/20270102112255712800",
+      "ts": 1798860175000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国驻阿曼大使馆：因敌对行动升级，所有美国大使馆人员已被要求就地避险。",
+      "url": "https://flash.jin10.com/detail/20270102112222230800",
+      "ts": 1798860142000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "沙特外交部：针对沙特王国的袭击发生之际，沙特近期一直在努力避免地区局势重新升级。",
+      "url": "https://flash.jin10.com/detail/20270102112215177800",
+      "ts": 1798860135000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "沙特外交部：谴责伊朗对沙特哈吉的袭击。",
+      "url": "https://flash.jin10.com/detail/20270102112208012800",
+      "ts": 1798860128000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "伊朗红新月会发言人：红新月会救援队已在伊朗全国各地进入全面戒备状态，一旦接到袭击地点的通知，将立即派遣救援人员赶赴相关地区。目前尚无遇难者和伤者人数的准确信息。",
+      "url": "https://flash.jin10.com/detail/20270102112003330800",
+      "ts": 1798860003000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "市场消息：截至目前，伊朗27个省份今天遭遇了159次空袭。",
+      "url": "https://flash.jin10.com/detail/20270102111944144800",
+      "ts": 1798859984000,
       "source": "金十快訊・重要"
     },
     {
-      "title": "【特朗普承认未发现伊朗试图获取库存核材料的证据】金十数据1月2日讯，当地时间1月1日晚，美国总统特朗普承认，美方没有发现伊朗试图获取其库存中约2万磅（约9.07吨）核材料的证据，也没有发现伊朗纳坦兹附近被称为“镐山”的地下设施有太多活动。据悉，国际核查显示，伊朗可能在该设施内存放先进离心机，但并未在那里生产新的核燃料。特朗普称，相关核燃料仍被埋在地下。特朗普表示，美国已切断伊朗几乎所有石油收入，但他认为，仅依靠经济制裁结束冲突所需时间过长。并表示自己更倾向于采取军事打击等直接军事手段，而非单纯依赖经济施压。当被问及当前对伊朗的空袭将持续多久时，特朗普称行动没有时间限制，将持续“直到获得我们所需要的结果”。",
-      "url": "https://flash.jin10.com/detail/20270102110533984800",
-      "ts": 1798859133000,
+      "title": "靛蓝航空：鉴于中东和西亚局势不断演变，以及由此导致的空域限制，部分国际航班运营受到影响。",
+      "url": "https://flash.jin10.com/detail/20270102111910653800",
+      "ts": 1798859950000,
       "source": "金十快訊"
     },
     {
-      "title": "【以色列告知美国：如果穆杰塔巴在受袭的建筑里，那他就已经死了】金十数据1月2日讯，据AXIOS网站报道，三名了解相关情况的人士透露，以色列曾试图在伊朗东北部城市马什哈德暗杀伊朗最高领袖穆杰塔巴·哈梅内伊。一名以色列高级官员表示，以方在袭击结束后通知美国，称有“强烈迹象”表明，穆杰塔巴当时就在遭到轰炸的建筑群内。一名美国高级官员表示，以色列告知美国，以方认为穆杰塔巴已在此次袭击中身亡，但尚未能够确认。该官员称：“但如果他当时在那栋建筑里，那他就已经死了。整栋建筑都被夷为平地。”此次暗杀行动标志着伊朗战争局势进一步升级。这是不到一年内针对伊朗最高领袖的第二次暗杀行动。此次暗杀行动还表明，美以联合军事行动的打击范围并不局限于伊朗的核设施和能源基础设施。",
-      "url": "https://flash.jin10.com/detail/20270102110417856800",
-      "ts": 1798859057000,
-      "source": "金十快訊・重要"
+      "title": "【伊媒说伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡】金十数据1月2日讯，据伊朗法尔斯通讯社2日报道，伊斯兰革命领袖高级顾问赛义德·贾利利的亲属已证实，贾利利及其妻子和儿子在美以袭击中遇难。",
+      "url": "https://flash.jin10.com/detail/20270102111900266800",
+      "ts": 1798859940000,
+      "source": "金十快訊"
     },
     {
-      "title": "伊朗驻阿塞拜疆大使馆：伊朗的回应将让侵略者追悔莫及。",
-      "url": "https://flash.jin10.com/detail/20270102110229130800",
-      "ts": 1798858949000,
+      "title": "迪拜航空发言人表示，该地区临时空域关闭导致部分航班受到影响。",
+      "url": "https://flash.jin10.com/detail/20270102111651540800",
+      "ts": 1798859811000,
       "source": "金十快訊"
     },
     {
@@ -1456,60 +1510,6 @@
       "url": "https://www.techflowpost.com/zh-CN/newsletter/152069",
       "ts": 1798858848340,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "【伊朗革命卫队：美以发动袭击的基地遭到猛烈打击】金十数据1月2日讯，伊朗伊斯兰革命卫队发表声明称，作为“征服者行动”后续行动的一部分，革命卫队航空航天部队动用弹道导弹和大量无人机，对美国和以色列发动袭击的军事基地实施打击。声明称，以色列帕尔马希姆空军基地和海法基地遭到袭击并被摧毁。此外，位于科威特阿里·萨利姆空军基地的西方联盟控制雷达，以及美国驻沙特阿拉伯哈立德国王空军基地的军事阵地也遭到打击并被摧毁。",
-      "url": "https://flash.jin10.com/detail/20270102110043658800",
-      "ts": 1798858843000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "哈马斯方面谴责美国和以色列对伊朗的攻击。",
-      "url": "https://flash.jin10.com/detail/20270102105848241800",
-      "ts": 1798858728000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "卡塔尔向公众通报，安全威胁已被消除。",
-      "url": "https://flash.jin10.com/detail/20270102105743630800",
-      "ts": 1798858663000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【伊朗外长：美国是一个“流氓国家”】金十数据1月2日讯，伊朗外交部长阿拉格齐表示，过去的战争以及当前的战争均违反国际规则，暴露了美国的“流氓国家”行径。他称，如今各国已经意识到，美国才是世界和平面临的主要威胁。阿拉格齐强调，伊朗将坚定地依据自卫权采取行动，并再次证明伊朗人民除了全能的真主，不会依靠其他力量。他还表示，与上一次战争中伊朗在间隔两小时后开始回应不同，此次伊朗将把反击启动时间缩短至最多间隔10分钟。",
-      "url": "https://flash.jin10.com/detail/20270102105716476800",
-      "ts": 1798858636000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【伊朗最高安全官员：将沉重打击所有参战方利益】金十数据1月2日讯，伊朗最高国家安全委员会秘书雷扎伊2日在社交媒体上表示，伊朗武装力量将对美国、以色列及所有参战方在中东地区乃至更广范围内的利益实施沉重打击。伊朗将给敌人一个“历史性的、难以忘记的教训”。",
-      "url": "https://flash.jin10.com/detail/20270102105623070800",
-      "ts": 1798858583000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "<b>据伊朗国家电视台：伊朗外长阿拉格齐表示，这场战争证明，美国是一个流氓国家，对世界和平构成威胁。</b>",
-      "url": "https://flash.jin10.com/detail/20270102105557668800",
-      "ts": 1798858557000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【今日长三角铁路预计发送旅客】金十数据1月2日讯，248万人次据上铁集团，2027年元旦假期首日，长三角铁路发送旅客367.9万人次。2日，长三角铁路预计发送旅客248万人次，在启用高峰线运行图的基础上，精准灵活加大对重点时段和热门方向的运力投放，计划增开旅客列车137列，组织动车组列车重联283列、加挂车辆29列，全力满足旅客出行需要。",
-      "url": "https://flash.jin10.com/detail/20270102105533502800",
-      "ts": 1798858533000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国国务院提醒在伊拉克的美国公民就地避险。",
-      "url": "https://flash.jin10.com/detail/20270102105456644800",
-      "ts": 1798858496000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国驻巴林大使馆：对所有人员实施就地避险要求。",
-      "url": "https://flash.jin10.com/detail/20270102105412196800",
-      "ts": 1798858452000,
-      "source": "金十快訊"
     },
     {
       "title": "SpaceX Super Intelligence澄清Grok 5使用条款：允许开发自有AI模型及产品",
@@ -17206,7 +17206,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "Farside 整理表 BTC＋AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -17218,27 +17218,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2027-01-01"
     },
     "dominance": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "Snapshot",
       "count": 76,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798859318537,
-      "source": "公告多來源：The Block／Binance 公告／OKX 公告／Cointelegraph／SEC 監管／Uniswap 治理／Solana 治理",
+      "fetchedAt": 1798860935859,
+      "source": "公告多來源：Binance 公告／The Block／Cointelegraph／SEC 監管／OKX 公告／Uniswap 治理／Solana 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -17250,23 +17250,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798859308587
+      "latestTs": 1798860925413
     },
     "cryptoNews": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 12,
-        "金十快訊・重要": 3,
+        "金十快訊": 14,
+        "金十快訊・重要": 1,
         "TechFlow 快訊": 15
       },
-      "latestTs": 1798859278000,
+      "latestTs": 1798860781000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -17279,7 +17279,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "經濟日曆累積合併",
       "count": 1333,
       "stale": false,
@@ -17290,19 +17290,19 @@
       "latestTs": 1800649800000
     },
     "uniBurn": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798859318537,
+      "fetchedAt": 1798860935859,
       "source": "Solana status",
       "count": 1,
       "stale": false
