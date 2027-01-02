@@ -1,5 +1,5 @@
 {
-  "publishedAt": 1798901662501,
+  "publishedAt": 1798904132513,
   "etf": [
     {
       "asset": "BTC",
@@ -121,10 +121,10 @@
     }
   ],
   "dominance": {
-    "btcPct": 53.81320920898397,
-    "ethPct": 10.570889557589176,
-    "totalMcapUsd": 1748707993860.5557,
-    "totalMcapChange24hPct": -7.245049352454171
+    "btcPct": 54.75738531424733,
+    "ethPct": 10.75636040161361,
+    "totalMcapUsd": 1718555197239.4106,
+    "totalMcapChange24hPct": -8.086417799526263
   },
   "gov": [
     {
@@ -1044,61 +1044,61 @@
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/6ab64c7ee5a64b669ace680e9ec652ce",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New Kuaishou Technology, Meituan, and GraniteShares 2x Long NVDA ETF bStocks Trading Pairs on Binance Spot/Convert - 2026-12-23",
       "url": "https://www.binance.com/en/support/announcement/dcff9afdd5564e5fb81b12de68dcf9c3",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)",
       "url": "https://www.binance.com/en/support/announcement/0e19c1abd2b744f08b6be784a6484dc8",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)",
       "url": "https://www.binance.com/en/support/announcement/90f7cb4e9bbb44b68611c6cd3e257b26",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)",
       "url": "https://www.binance.com/en/support/announcement/345f8f7f1f024beba91ca112fc3ace7d",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/026dbe76b4b54807b7b0d24f280fefa9",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Exchange Adds New BYD Company Limited, GigaDevice Semiconductor Inc, and Pop Mart International Group Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-16",
       "url": "https://www.binance.com/en/support/announcement/76891cfccabb4c3fa3072eac817fddce",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contract (2026-12-18)",
       "url": "https://www.binance.com/en/support/announcement/fb1d142e0ac148b29bfde744e5f50928",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
       "url": "https://www.binance.com/en/support/announcement/3e410365968b47348e988ea97ccfc9f4",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
       "title": "Binance Will Resume Listing of Predict (PREDICT)",
       "url": "https://www.binance.com/en/support/announcement/4fb175c80b8240c2aa9155c2d0ee3db2",
-      "ts": 1798901652802,
+      "ts": 1798904122678,
       "source": "Binance 公告"
     },
     {
@@ -1416,10 +1416,100 @@
   ],
   "cryptoNews": [
     {
-      "title": "【特朗普称不会放弃战争】金十数据1月2日讯，美国总统特朗普在海湖庄园举行的记者会上称“美国正在赢得战争”，并表示，尽管民主党人反对继续对伊朗采取军事行动，他“仍将继续这场战争”。民主党将于1月3日掌控国会参众两院多数席位。特朗普在谈及民主党人的反对时说：“我们不会放弃任何一场战争。”他还批评美国政府内部主张结束军事行动的声音。",
-      "url": "https://flash.jin10.com/detail/20270102225204431800",
-      "ts": 1798901524000,
+      "title": "法国总统马克龙：已下令防空护卫舰前往塞浦路斯地区；防空护卫舰将协助保护塞浦路斯和欧洲。",
+      "url": "https://flash.jin10.com/detail/20270102233424443800",
+      "ts": 1798904064000,
       "source": "金十快訊"
+    },
+    {
+      "title": "白宫新闻秘书沃尔兹：（关于伊朗最高领袖穆杰塔巴）以色列已确认将其列为打击目标，目前没有任何可以确认的信息。",
+      "url": "https://flash.jin10.com/detail/20270102233351043800",
+      "ts": 1798904031000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "白宫新闻秘书沃尔兹：伊朗发动袭击后，目前尚无美方人员伤亡。",
+      "url": "https://flash.jin10.com/detail/20270102233136950800",
+      "ts": 1798903896000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "美国中央情报局局长拉特克利夫：伊朗持续增加其导弹和无人机的射程，以便针对更多国家。",
+      "url": "https://flash.jin10.com/detail/20270102233049573800",
+      "ts": 1798903849000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国中央情报局局长拉特克利夫：伊朗“不应将”善意的外交尝试“误认为是软弱”。",
+      "url": "https://flash.jin10.com/detail/20270102232825136800",
+      "ts": 1798903705000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国中央情报局局长拉特克利夫：伊朗从未真正参与谈判，只是利用谈判来争取时间以建立威慑力。",
+      "url": "https://flash.jin10.com/detail/20270102232808732800",
+      "ts": 1798903688000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国中央情报局局长拉特克利夫：伊朗在谈判中有着悠久的拖延历史。",
+      "url": "https://flash.jin10.com/detail/20270102232720331800",
+      "ts": 1798903640000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国中央情报局局长拉特克利夫：情报显示伊朗“故意误导谈判人员”以争取时间。",
+      "url": "https://flash.jin10.com/detail/20270102232707340800",
+      "ts": 1798903627000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美防长称已使用“炸弹之母”打击伊朗革命卫队海军总部】金十数据1月2日讯，当地时间1月2日，美国国防部长赫格塞思在佛罗里达州海湖庄园举行的新闻发布会上表示，美军前一晚向伊朗法尔斯岛上的伊斯兰革命卫队海军总部投下了一枚“炸弹之母”（大型空爆炸弹）。爆炸后，美军出动MQ-9无人机打击伊朗导弹发射装置及操作这些装置的伊朗伊斯兰革命卫队海军人员。他表示，美方将继续与以色列国防军展开联合行动，直至消除美方所称的威胁。赫格塞思说，特朗普此前曾提出与伊朗谈判，但谈判阶段已经结束。赫格塞思表示，美方将“按照自己的条件”结束对伊朗的战争。",
+      "url": "https://flash.jin10.com/detail/20270102232614160800",
+      "ts": 1798903574000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "<span class=\"section-news\">【金十数据整理：周六重要消息汇总】</span><br/><span class=\"section-news\"><b>国内新闻</b></span><br/><span class=\"section-news\">1. 中方敦促美以立即停止军事行动。</span><br/><span class=\"section-news\"><b>国际新闻</b></span><br/><span class=\"section-news\">1. 中东局势—</span><br/><span class=\"section-news\"><b>美方：</b></span><br/><span class=\"section-news\">①美以联合对伊朗发动大规模军事打击，再袭伊朗三大核设施，“镐山”设施暂未发现遭袭证据。</span><br/><span class=\"section-news\">②特朗普称对伊打击远未结束，规模远超“史诗怒火”行动初期，将继续对伊朗进行军事行动。</span><br/><span class=\"section-news\">②美军使用“炸弹之母”打击伊朗法尔西岛，航母“罗斯福号”和“布什号”参与对伊行动。</span><br/><span class=\"section-news\">③美媒称美以对伊军事行动预计持续3至7天。</span><br/><span class=\"section-news\"><b>伊朗：</b></span><br/><span class=\"section-news\">①伊朗启动代号“明确胜利”的反击行动，战火波及多个海湾国家，伊朗称美以侵略基地已被摧毁。</span><br/><span class=\"section-news\">②美以均未确认穆杰塔巴生死，伊朗称其安然无恙。据悉伊朗安全层准备主导战局，雷扎伊或成主导。</span><br/><span class=\"section-news\">③伊朗方面确认：最高国家安全委员会副秘书、前最高安全官员、前科学部长、前国防部副部长身亡。</span><br/><span class=\"section-news\">④伊朗指示政府官员为长期战争做好准备。伊朗官员：如果袭击持续，伊朗已决定扩大其袭击范围。</span><br/><span class=\"section-news\">⑤伊朗革命卫队：袭击沙特和阿联酋境内3处炼油及石化设施。</span><br/><span class=\"section-news\"><b>以方：</b></span><br/><span class=\"section-news\">①以总理：行动才刚开始。与伊朗的外交努力已走到尽头，军事行动可能持续较长时间。</span><br/><span class=\"section-news\">②以军：不会在伊朗问题上给自己设定时间限制。</span><br/><span class=\"section-news\">③以官员称伊朗纳坦兹和福尔多核设施遭到“重大破坏”。</span><br/><span class=\"section-news\"><b>海峡情况</b></span><br/><span class=\"section-news\">①美军暂停为过境霍尔木兹海峡船只提供安全保障。</span><br/><span class=\"section-news\">②伊朗外长阿拉格齐：霍尔木兹海峡现已关闭。</span><br/><span class=\"section-news\">③Kpler：霍尔木兹海峡石油运输量可能已接近于零。</span><br/><span class=\"section-news\">④伊朗革命卫队海军指挥部：所有油轮禁止停靠、必须驶离波斯湾和阿曼湾的码头。</span><br/><span class=\"section-news\"><b>能源情况</b></span><br/><span class=\"section-news\">①以色列：宣布天然气紧急状态，部分海上气田暂停运营。将实行天然气配给供应。暂停向埃及供应天然气。</span><br/><span class=\"section-news\">②卡塔尔：卡塔尔能源公司暂停所有港口运营。</span><br/><span class=\"section-news\">③伊朗：沙赞德石化综合体、阿巴丹和马赫沙赫尔的石化设施遭到袭击。</span><br/><span class=\"section-news\">④阿联酋：富查伊拉港的装货作业已暂停。达纳天然气公司已暂停天然气生产。</span><br/><span class=\"section-news\">⑤沙特：拉斯塔努拉炼油厂、塔纳吉布天然气厂遭伊朗袭击。</span><br/><span class=\"section-news\">⑥阿曼：希纳斯港宣布停止全部船对船转运作业。暂停苏哈尔港、马斯喀特港两大港口的船对船石油运输相关作业。苏哈尔港已通知船舶驶离港口，前往国际水域。</span><br/><span class=\"section-news\">2. 津巴布韦已将原定于1月1日实施的锂精矿出口禁令推迟至9月。</span><br/><span class=\"section-news\">3. 特斯拉年末汽车销量强劲，全年销量创历史新高。</span>",
+      "url": "https://flash.jin10.com/detail/20270102232351245800",
+      "ts": 1798903431000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "市场消息：以色列特拉维夫及被占领土上其他119个地点响起警报。",
+      "url": "https://flash.jin10.com/detail/20270102232257143800",
+      "ts": 1798903377000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "中国地震台网正式测定：01月02日23时13分在四川成都市崇州市（北纬30.80度，东经103.22度）发生3.0级地震，震源深度11千米。",
+      "url": "https://flash.jin10.com/detail/20270102232240431800",
+      "ts": 1798903360000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "【美军称对伊朗军事行动“第一枪”是发动太空和网络攻击】金十数据1月2日讯，美军参谋长联席会议主席凯恩2日称，美军此次对伊朗军事行动的“第一枪”，是发动太空和网络攻击，干扰了伊朗通信、港口作业和国防工业设施。（新华社）",
+      "url": "https://flash.jin10.com/detail/20270102232222011800",
+      "ts": 1798903342000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国中央情报局局长拉特克利夫：伊朗领导层意图重建核武器设施。",
+      "url": "https://flash.jin10.com/detail/20270102232025432800",
+      "ts": 1798903225000,
+      "source": "金十快訊"
+    },
+    {
+      "title": "美国中央情报局局长拉特克利夫：我方情报显示，伊朗仍在继续谋求核武器。",
+      "url": "https://flash.jin10.com/detail/20270102231947656800",
+      "ts": 1798903187000,
+      "source": "金十快訊・重要"
+    },
+    {
+      "title": "特朗普关于伊朗问题最新表态汇总：战争将持续至取得胜利，实施打击为“保护美国”",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/152127",
+      "ts": 1798902040517,
+      "source": "TechFlow 快訊"
     },
     {
       "title": "特朗普：美国军方将继续行动，直到摧毁伊朗的战争机器",
@@ -1428,100 +1518,16 @@
       "source": "TechFlow 快訊"
     },
     {
-      "title": "沙特国防部：拉斯塔努拉炼油厂遭伊朗袭击。",
-      "url": "https://flash.jin10.com/detail/20270102225018942800",
-      "ts": 1798901418000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【特朗普称重创伊朗核计划及军工】金十数据1月2日讯，美国总统特朗普在佛罗里达州海湖庄园举行的记者会上表示，美军已对伊朗核计划、武器库存和军事工业基础造成严重破坏。特朗普批评此前美国在对伊朗政策上作出让步，称伊朗因此获得了数十亿美元现金。特朗普援引情报称，伊朗曾策划暗杀美国政府官员，并将“暗杀美国总统”列为主要目标之一。据他称，伊朗曾追踪包括国会议员在内的美国高级官员的日常行踪，相关图谋涉及雇佣杀手、安装爆炸装置和发射武装无人机。他还称，去年在土耳其举行的北约峰会和在法国举行的七国集团峰会也曾被列为目标。",
-      "url": "https://flash.jin10.com/detail/20270102225003440800",
-      "ts": 1798901403000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "阿联酋内政部称，阿联酋防空系统探测到导弹威胁。",
-      "url": "https://flash.jin10.com/detail/20270102224905754800",
-      "ts": 1798901345000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：胜利就是伊朗永远不会拥有核武器。",
-      "url": "https://flash.jin10.com/detail/20270102224808743800",
-      "ts": 1798901288000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：将持续推进，直至实现所有军事目标。",
-      "url": "https://flash.jin10.com/detail/20270102224722832800",
-      "ts": 1798901242000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "【特朗普宣称美军将继续打击伊朗】金十数据1月2日讯，美国总统特朗普：美国军方将继续行动，直到我们摧毁伊朗的战争机器。",
-      "url": "https://flash.jin10.com/detail/20270102224707435800",
-      "ts": 1798901227000,
-      "source": "金十快訊・重要"
-    },
-    {
       "title": "巨鲸过去 4 小时做多约 2680 万美元 CL",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/152125",
       "ts": 1798901200028,
       "source": "TechFlow 快訊"
     },
     {
-      "title": "美国总统特朗普：与埃森科特保持密切联系。",
-      "url": "https://flash.jin10.com/detail/20270102224639315800",
-      "ts": 1798901199000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "巴林发布解除警报通知。",
-      "url": "https://flash.jin10.com/detail/20270102224635272800",
-      "ts": 1798901195000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：（关于伊朗）我们不会离开。",
-      "url": "https://flash.jin10.com/detail/20270102224539647800",
-      "ts": 1798901139000,
-      "source": "金十快訊・重要"
-    },
-    {
-      "title": "【特朗普举行记者会 称再袭伊朗规模远超去年】金十数据1月2日讯，当地时间1月2日，美国总统特朗普在佛罗里达州海湖庄园举行记者会，介绍对伊朗军事打击的有关情况。特朗普表示，前一晚美军对伊朗发动的打击，规模远超“史诗怒火”行动的首轮打击。特朗普称，“首轮打击已给伊朗造成严重且永久性的损害，使此次行动更易展开”。他表示，美军在最新一轮行动中动用了大量军机、导弹和无人机以及太空和海上作战力量。",
-      "url": "https://flash.jin10.com/detail/20270102224532243800",
-      "ts": 1798901132000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：美国将解密更多有关伊朗化学、核及生物武器的文件。",
-      "url": "https://flash.jin10.com/detail/20270102224507449800",
-      "ts": 1798901107000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：他们（伊朗）现在最好的武器就是民主党。",
-      "url": "https://flash.jin10.com/detail/20270102224424497800",
-      "ts": 1798901064000,
-      "source": "金十快訊"
-    },
-    {
       "title": "特朗普：伊朗将刺杀美国总统视为主要目标，差点抓到我两次",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/152124",
       "ts": 1798901049007,
       "source": "TechFlow 快訊"
-    },
-    {
-      "title": "美国总统特朗普：伊朗一旦获得核武器，“将在24小时内使用”。",
-      "url": "https://flash.jin10.com/detail/20270102224324436800",
-      "ts": 1798901004000,
-      "source": "金十快訊"
-    },
-    {
-      "title": "美国总统特朗普：伊朗核事务负责人誓言继续开展核活动，且力度将“比以往更强”。",
-      "url": "https://flash.jin10.com/detail/20270102224256399800",
-      "ts": 1798900976000,
-      "source": "金十快訊"
     },
     {
       "title": "特朗普就伊朗行动举行新闻发布会：美国“反击取胜”",
@@ -1587,12 +1593,6 @@
       "title": "马斯克：Grok 5 正向 Ultra 订阅用户推出",
       "url": "https://www.techflowpost.com/zh-CN/newsletter/152113",
       "ts": 1798894840731,
-      "source": "TechFlow 快訊"
-    },
-    {
-      "title": "以色列政府发言人称目前无法确定伊朗最高领袖穆杰塔巴·哈梅内伊的生死",
-      "url": "https://www.techflowpost.com/zh-CN/newsletter/152112",
-      "ts": 1798894290974,
       "source": "TechFlow 快訊"
     }
   ],
@@ -16944,7 +16944,7 @@
   },
   "uniProto": {
     "fees": {
-      "total24h": 823909,
+      "total24h": 812530.29,
       "total7d": 8748488.78,
       "total30d": 49159623.7
     },
@@ -16954,11 +16954,11 @@
       "total30d": 6308973
     },
     "volume": {
-      "total24h": 910873789,
+      "total24h": 881147362,
       "total7d": 6440693869.59,
       "total30d": 45389004995.06999
     },
-    "tvlUsd": 2599376519
+    "tvlUsd": 2599355530
   },
   "solStatus": "All Systems Operational",
   "majorNews": [
@@ -17325,7 +17325,7 @@
   ],
   "fieldMeta": {
     "etf": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "AlgoSys/TFTC BTC（CC BY 4.0）",
       "count": 20,
       "stale": false,
@@ -17337,27 +17337,27 @@
       "lagDays": 2
     },
     "mvrv": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "Coin Metrics",
       "count": 2,
       "stale": false,
       "latestDate": "2027-01-01"
     },
     "dominance": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "CoinGecko global",
       "count": 1,
       "stale": false
     },
     "gov": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "Snapshot",
       "count": 76,
       "stale": false
     },
     "news": {
-      "fetchedAt": 1798901662501,
-      "source": "公告多來源：The Block／Binance 公告／Cointelegraph／SEC 監管／OKX 公告／Uniswap 治理／Solana 治理",
+      "fetchedAt": 1798904132513,
+      "source": "公告多來源：Cointelegraph／SEC 監管／Binance 公告／The Block／OKX 公告／Solana 治理／Uniswap 治理",
       "count": 62,
       "stale": false,
       "sourceCounts": {
@@ -17369,23 +17369,23 @@
         "Solana 治理": 10,
         "SEC 監管": 2
       },
-      "latestTs": 1798901652802
+      "latestTs": 1798904122678
     },
     "cryptoNews": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "TechFlow／金十快訊",
       "count": 30,
       "stale": false,
       "sourceCounts": {
-        "金十快訊": 12,
-        "TechFlow 快訊": 15,
-        "金十快訊・重要": 3
+        "金十快訊": 11,
+        "金十快訊・重要": 4,
+        "TechFlow 快訊": 15
       },
-      "latestTs": 1798901524000,
+      "latestTs": 1798904064000,
       "jin10Count": 15
     },
     "econ": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "經濟日曆多源合併",
       "count": 60,
       "stale": false,
@@ -17399,7 +17399,7 @@
       "jin10Raw": 0
     },
     "econHistory": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "經濟日曆累積合併",
       "count": 1334,
       "stale": false,
@@ -17410,19 +17410,19 @@
       "latestTs": 1800649800000
     },
     "uniBurn": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "Ethereum 公共 RPC",
       "count": 1,
       "stale": false
     },
     "uniProto": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "DefiLlama",
       "count": 1,
       "stale": false
     },
     "solStatus": {
-      "fetchedAt": 1798901662501,
+      "fetchedAt": 1798904132513,
       "source": "Solana status",
       "count": 1,
       "stale": false
